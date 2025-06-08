@@ -15,15 +15,15 @@ const InteractiveDiagrams: React.FC = () => {
   const [hoveredComponent, setHoveredComponent] = useState<string | null>(null);
   const [activeView, setActiveView] = useState<'overview' | 'cam-teardown'>('overview');
   const [camBolts, setCamBolts] = useState<BoltSpec[]>([
-    { id: 'A', position: { x: '25%', y: '20%' }, torque: '15 ft-lbs Final 24 ft-lbs', removed: false, sequence: 1 },
-    { id: 'B', position: { x: '15%', y: '35%' }, torque: '15 ft-lbs Final 24 ft-lbs', removed: false, sequence: 2 },
-    { id: 'C', position: { x: '45%', y: '15%' }, torque: '90-120 in/lbs x8', removed: false, sequence: 3 },
-    { id: 'D', position: { x: '55%', y: '25%' }, torque: '15 ft-lbs 90-120 in/lbs x4', removed: false, sequence: 4 },
-    { id: 'cam-cover-1', position: { x: '70%', y: '30%' }, torque: '25-45 in/lbs', removed: false },
-    { id: 'cam-cover-2', position: { x: '75%', y: '45%' }, torque: '90-120 in/lbs x9', removed: false },
-    { id: 'lower-1', position: { x: '20%', y: '70%' }, torque: '132-152 in/lbs x4', removed: false },
+    { id: 'A', position: { x: '20%', y: '25%' }, torque: '15 ft-lbs Final 24 ft-lbs', removed: false, sequence: 1 },
+    { id: 'B', position: { x: '15%', y: '40%' }, torque: '15 ft-lbs Final 24 ft-lbs', removed: false, sequence: 2 },
+    { id: 'C', position: { x: '35%', y: '20%' }, torque: '90-120 in/lbs x8', removed: false, sequence: 3 },
+    { id: 'D', position: { x: '50%', y: '30%' }, torque: '15 ft-lbs 90-120 in/lbs x4', removed: false, sequence: 4 },
+    { id: 'cover-1', position: { x: '70%', y: '25%' }, torque: '25-45 in/lbs', removed: false },
+    { id: 'cover-2', position: { x: '75%', y: '40%' }, torque: '90-120 in/lbs x9', removed: false },
+    { id: 'lower-1', position: { x: '25%', y: '70%' }, torque: '132-152 in/lbs x4', removed: false },
     { id: 'lower-2', position: { x: '45%', y: '75%' }, torque: '90-120 in/lbs x6', removed: false },
-    { id: 'lower-3', position: { x: '70%', y: '70%' }, torque: '132-152 in/lbs', removed: false },
+    { id: 'lower-3', position: { x: '65%', y: '70%' }, torque: '132-152 in/lbs', removed: false },
   ]);
 
   const toggleBoltRemoval = (boltId: string) => {
@@ -341,65 +341,66 @@ const InteractiveDiagrams: React.FC = () => {
 
             {/* Interactive Teardown Diagram */}
             <div className="technical-callout">
-              <div className="relative h-96 bg-harley-steel/10 rounded-lg overflow-hidden">
+              <div className="relative h-[500px] bg-harley-steel/10 rounded-lg overflow-hidden border border-harley-orange/20">
                 {/* Background grid */}
                 <div className="absolute inset-0 opacity-5">
                   <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                       <pattern id="teardownGrid" width="30" height="30" patternUnits="userSpaceOnUse">
-                        <path d="M 30 0 L 0 0 0 30" fill="none" stroke="currentColor" strokeWidth="1"/>
+                        <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ff6b35" strokeWidth="1"/>
                       </pattern>
                     </defs>
                     <rect width="100%" height="100%" fill="url(#teardownGrid)" />
                   </svg>
                 </div>
 
-                {/* Engine parts outline */}
-                <svg viewBox="0 0 400 300" className="absolute inset-0 w-full h-full">
+                {/* Engine parts outline - positioned to be visible */}
+                <svg viewBox="0 0 100 100" className="absolute inset-0 w-full h-full" preserveAspectRatio="xMidYMid meet">
                   {/* Upper cam cover */}
-                  <path d="M 50 50 L 180 50 L 180 120 L 50 120 Z" fill="none" stroke="currentColor" strokeWidth="2" className="text-harley-orange/30" />
-                  {/* Lower case */}
-                  <path d="M 30 150 L 200 150 L 200 250 L 30 250 Z" fill="none" stroke="currentColor" strokeWidth="2" className="text-harley-orange/30" />
-                  {/* Right side cover */}
-                  <path d="M 220 80 L 350 80 L 350 200 L 220 200 Z" fill="none" stroke="currentColor" strokeWidth="2" className="text-harley-orange/30" />
+                  <rect x="10" y="10" width="35" height="20" fill="none" stroke="#ff6b35" strokeWidth="0.5" opacity="0.6" />
+                  <text x="27.5" y="8" className="text-harley-orange text-xs" textAnchor="middle" fontSize="3">Cam Cover</text>
                   
-                  {/* Labels */}
-                  <text x="115" y="40" className="text-harley-chrome text-xs" textAnchor="middle">Cam Cover</text>
-                  <text x="115" y="270" className="text-harley-chrome text-xs" textAnchor="middle">Lower Case</text>
-                  <text x="285" y="70" className="text-harley-chrome text-xs" textAnchor="middle">Side Cover</text>
+                  {/* Side cover */}
+                  <rect x="55" y="15" width="35" height="30" fill="none" stroke="#ff6b35" strokeWidth="0.5" opacity="0.6" />
+                  <text x="72.5" y="13" className="text-harley-orange text-xs" textAnchor="middle" fontSize="3">Side Cover</text>
+                  
+                  {/* Lower case */}
+                  <rect x="15" y="55" width="45" height="25" fill="none" stroke="#ff6b35" strokeWidth="0.5" opacity="0.6" />
+                  <text x="37.5" y="85" className="text-harley-orange text-xs" textAnchor="middle" fontSize="3">Lower Case</text>
                 </svg>
 
                 {/* Interactive bolt positions */}
                 {camBolts.map((bolt) => (
                   <div
                     key={bolt.id}
-                    className="absolute transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group"
+                    className="absolute transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group z-10"
                     style={{ left: bolt.position.x, top: bolt.position.y }}
                     onClick={() => toggleBoltRemoval(bolt.id)}
                   >
-                    <div className={`relative w-6 h-6 rounded-full border-2 transition-all duration-300 ${
+                    <div className={`relative w-8 h-8 rounded-full border-2 transition-all duration-300 flex items-center justify-center ${
                       bolt.removed 
-                        ? 'bg-harley-chrome border-harley-chrome shadow-md' 
-                        : 'bg-harley-orange border-harley-orange hover:scale-110'
+                        ? 'bg-harley-chrome border-harley-chrome shadow-lg' 
+                        : 'bg-harley-orange border-harley-orange hover:scale-110 shadow-md'
                     }`}>
                       {bolt.removed && (
-                        <Check className="w-4 h-4 text-harley-carbon absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" />
+                        <Check className="w-5 h-5 text-harley-carbon" />
                       )}
                       {bolt.sequence && !bolt.removed && (
-                        <span className="text-xs font-bold text-harley-carbon absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                        <span className="text-sm font-bold text-harley-carbon">
                           {bolt.sequence}
                         </span>
                       )}
                     </div>
                     
                     {/* Bolt label */}
-                    <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 text-xs font-bold text-harley-orange">
+                    <div className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 text-sm font-bold text-harley-orange bg-harley-carbon px-2 py-1 rounded">
                       {bolt.id}
                     </div>
 
                     {/* Hover tooltip */}
-                    <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 bg-harley-carbon border border-harley-orange/50 rounded px-2 py-1 text-xs text-harley-chrome whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                    <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 bg-harley-carbon border border-harley-orange/50 rounded px-3 py-2 text-sm text-harley-chrome whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none min-w-max z-20">
                       {bolt.torque}
+                      <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-harley-carbon"></div>
                     </div>
                   </div>
                 ))}
