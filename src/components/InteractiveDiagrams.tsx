@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Settings, Droplet, Wrench, AlertCircle, Engine, Gauge, Zap, Thermometer } from 'lucide-react';
+import { Settings, Droplet, Wrench, AlertCircle, Cog, Gauge, Zap, Thermometer } from 'lucide-react';
 
 const InteractiveDiagrams: React.FC = () => {
   const [selectedComponent, setSelectedComponent] = useState<string | null>(null);
@@ -12,7 +12,7 @@ const InteractiveDiagrams: React.FC = () => {
       name: 'Milwaukee-Eight Engine',
       torqueSpecs: '95-105 ft-lbs (head bolts)',
       fluidCapacity: '4.0 quarts (oil)',
-      icon: Settings,
+      icon: Cog,
       description: 'Main powerplant with detailed specifications',
       position: { x: '40%', y: '30%' },
       details: {
