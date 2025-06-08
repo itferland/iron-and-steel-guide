@@ -1,9 +1,10 @@
 
 import React, { useState } from 'react';
-import { Play, Book, AlertTriangle, CheckCircle } from 'lucide-react';
+import { Play, Book, AlertTriangle, CheckCircle, Star } from 'lucide-react';
 
 const ServiceProcedures: React.FC = () => {
   const [selectedProcedure, setSelectedProcedure] = useState<string | null>(null);
+  const [selectedStage, setSelectedStage] = useState<string>('maintenance');
 
   const procedures = [
     {
@@ -58,14 +59,121 @@ const ServiceProcedures: React.FC = () => {
     }
   ];
 
+  const stagedUpgrades = {
+    'stage-1': [
+      {
+        id: 'stage-1-intake',
+        title: 'Stage 1: High-Flow Air Cleaner',
+        duration: '60 minutes',
+        difficulty: 'Basic',
+        steps: [
+          'Remove stock air cleaner assembly',
+          'Install high-flow air cleaner backing plate',
+          'Mount new filter element',
+          'Connect breather line to new fitting',
+          'Install outer cover and secure',
+          'Check for proper seal and clearance'
+        ],
+        tools: ['Basic hand tools', 'Torque wrench'],
+        safety: 'Ensure engine is completely cool before starting',
+        performance: '+5-8 HP, improved throttle response'
+      },
+      {
+        id: 'stage-1-exhaust',
+        title: 'Stage 1: Slip-On Exhaust',
+        duration: '45 minutes',
+        difficulty: 'Basic',
+        steps: [
+          'Remove stock mufflers',
+          'Clean exhaust header pipes',
+          'Install new slip-on mufflers with clamps',
+          'Tighten to 25-30 ft-lbs',
+          'Check alignment and clearance',
+          'Start engine and check for leaks'
+        ],
+        tools: ['Socket set', 'Torque wrench', 'Anti-seize compound'],
+        safety: 'Allow exhaust system to cool completely',
+        performance: '+3-5 HP, enhanced sound'
+      }
+    ],
+    'stage-2': [
+      {
+        id: 'stage-2-cam',
+        title: 'Stage 2: Performance Cam Install',
+        duration: '4-6 hours',
+        difficulty: 'Advanced',
+        steps: [
+          'Remove fuel tank and console',
+          'Remove rocker covers and pushrods',
+          'Remove timing cover and old cam',
+          'Install new cam with proper timing',
+          'Replace all gaskets and seals',
+          'Reassemble with torque specs',
+          'Prime oil system and check timing'
+        ],
+        tools: ['Complete socket set', 'Torque wrench', 'Timing light', 'Oil pump primer'],
+        safety: 'Professional installation recommended',
+        performance: '+15-20 HP, aggressive idle'
+      },
+      {
+        id: 'stage-2-heads',
+        title: 'Stage 2: CNC Ported Heads',
+        duration: '6-8 hours',
+        difficulty: 'Advanced',
+        steps: [
+          'Remove intake manifold and exhaust',
+          'Remove cylinder heads completely',
+          'Install ported heads with new gaskets',
+          'Torque head bolts to specification',
+          'Install performance valve springs',
+          'Reassemble intake and exhaust systems',
+          'Perform compression test'
+        ],
+        tools: ['Engine hoist', 'Torque wrench', 'Compression tester'],
+        safety: 'Engine rebuild experience required',
+        performance: '+25-30 HP, improved flow'
+      }
+    ],
+    'stage-3': [
+      {
+        id: 'stage-3-big-bore',
+        title: 'Stage 3: Big Bore Kit (114" to 124")',
+        duration: '8-12 hours',
+        difficulty: 'Expert',
+        steps: [
+          'Complete engine teardown',
+          'Machine cases for larger cylinders',
+          'Install big bore cylinders and pistons',
+          'Balance rotating assembly',
+          'Install performance cam and heads',
+          'Tune fuel management system',
+          'Break-in procedure'
+        ],
+        tools: ['Complete machine shop', 'Dynamometer', 'Fuel tuner'],
+        safety: 'Professional shop installation only',
+        performance: '+40-50 HP, significant torque increase'
+      }
+    ]
+  };
+
+  const stageDescriptions = {
+    'maintenance': 'Basic maintenance procedures',
+    'stage-1': 'Bolt-on performance upgrades (5-15 HP)',
+    'stage-2': 'Internal engine modifications (15-30 HP)',
+    'stage-3': 'Major engine rebuild (30+ HP)'
+  };
+
   const getDifficultyColor = (difficulty: string) => {
     switch (difficulty) {
       case 'Basic': return 'text-green-400';
       case 'Intermediate': return 'text-yellow-400';
       case 'Advanced': return 'text-red-400';
+      case 'Expert': return 'text-purple-400';
       default: return 'text-harley-chrome';
     }
   };
+
+  const currentProcedures = selectedStage === 'maintenance' ? procedures : stagedUpgrades[selectedStage] || [];
 
   return (
     <section className="py-16">
@@ -79,8 +187,34 @@ const ServiceProcedures: React.FC = () => {
           </p>
         </div>
 
+        {/* Stage Selection Tabs */}
+        <div className="flex flex-wrap justify-center mb-8 gap-2">
+          {Object.entries(stageDescriptions).map(([stage, description]) => (
+            <button
+              key={stage}
+              onClick={() => {
+                setSelectedStage(stage);
+                setSelectedProcedure(null);
+              }}
+              className={`px-4 py-2 rounded-md transition-all duration-300 ${
+                selectedStage === stage
+                  ? 'bg-harley-orange text-harley-carbon'
+                  : 'bg-harley-steel/20 text-harley-chrome hover:bg-harley-orange/20'
+              }`}
+            >
+              <div className="flex items-center space-x-2">
+                {stage !== 'maintenance' && <Star className="w-4 h-4" />}
+                <span className="font-medium">
+                  {stage === 'maintenance' ? 'Maintenance' : stage.replace('-', ' ').toUpperCase()}
+                </span>
+              </div>
+              <div className="text-xs opacity-80">{description}</div>
+            </button>
+          ))}
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {procedures.map((procedure, index) => (
+          {currentProcedures.map((procedure, index) => (
             <div
               key={procedure.id}
               className="technical-callout cursor-pointer hover:border-harley-orange/60 transition-all duration-300 animate-slide-up"
@@ -104,6 +238,13 @@ const ServiceProcedures: React.FC = () => {
                   </p>
                 </div>
               </div>
+
+              {procedure.performance && (
+                <div className="mb-4 p-2 bg-harley-orange/10 rounded-md">
+                  <span className="text-xs text-harley-orange font-bold">Performance Gain: </span>
+                  <span className="text-xs text-harley-chrome">{procedure.performance}</span>
+                </div>
+              )}
 
               {selectedProcedure === procedure.id && (
                 <div className="space-y-4 animate-slide-up">
