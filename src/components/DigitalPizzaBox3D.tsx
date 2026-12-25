@@ -1,9 +1,8 @@
-import React, { useEffect, useRef, useState, useCallback } from "react";
+import React, { useEffect, useRef, useState, useCallback, lazy, Suspense } from "react";
 import type {
   BoltSpec,
   BoltStatus,
   PlateLayout,
-  ProjectAssembly,
   TorqueUnit,
 } from "../types/service";
 import {
@@ -13,11 +12,14 @@ import {
   nextBoltStatus,
 } from "../utils/torque";
 import { CubeIcon, PrintIcon } from "./Icons";
-import { PartsAssembly3D } from "./PartsAssembly3D";
+
+const PartsAssembly3D = lazy(() =>
+  import("./PartsAssembly3D").then((m) => ({ default: m.PartsAssembly3D }))
+);
 
 interface DigitalPizzaBox3DProps {
+  projectId: string;
   plate: PlateLayout;
-  assembly?: ProjectAssembly;
   boltStatuses: Record<string, BoltStatus>;
   selectedBoltId: string | null;
   jumpCounter?: number;
@@ -88,8 +90,8 @@ function projectPoint(
 }
 
 export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
+  projectId,
   plate,
-  assembly,
   boltStatuses,
   selectedBoltId,
   jumpCounter = 0,
@@ -697,12 +699,14 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
           </span>
           <div className="min-w-0">
             <h3 className="text-sm sm:text-base font-bold text-white truncate">
-              {viewMode === "assembly" && assembly
-                ? `3D Parts View — ${assembly.title}`
+              {viewMode === "assembly"
+                ? `3D Parts Diagram — ${plate.title}`
                 : `3D Digital Pizza Box — ${plate.title}`}
             </h3>
             <p className="text-xs text-garage-muted truncate">
-              {viewMode === "assembly" && assembly ? assembly.subtitle : plate.subtitle}
+              {viewMode === "assembly"
+                ? "Simplified 3D exploded mechanical stack · Drag to orbit · Tap any layer"
+                : plate.subtitle}
             </p>
           </div>
         </div>
@@ -710,19 +714,17 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
         <div className="flex flex-wrap items-center gap-1.5">
           {/* 3-Way View Mode Toggle: 3D Parts / 3D Bolts / Flat Pizza Box */}
           <div className="inline-flex rounded-lg bg-garage-bg p-0.5 border border-garage-border">
-            {assembly && (
-              <button
-                type="button"
-                onClick={() => toggleViewMode("assembly")}
-                className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition ${
-                  viewMode === "assembly"
-                    ? "bg-orange-500 text-black"
-                    : "text-orange-200 hover:text-white"
-                }`}
-              >
-                3D Parts View
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => toggleViewMode("assembly")}
+              className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition ${
+                viewMode === "assembly"
+                  ? "bg-orange-500 text-black"
+                  : "text-orange-200 hover:text-white"
+              }`}
+            >
+              3D Parts View
+            </button>
             <button
               type="button"
               onClick={() => toggleViewMode("3d")}
@@ -793,9 +795,17 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
         </div>
       </div>
 
-      {/* Mode A: 3D Exploded Parts Assembly View */}
-      {viewMode === "assembly" && assembly ? (
-        <PartsAssembly3D assembly={assembly} />
+      {/* Mode A: 3D Exploded Parts Assembly View (lazy-loaded on demand) */}
+      {viewMode === "assembly" ? (
+        <Suspense
+          fallback={
+            <div className="h-[360px] flex items-center justify-center text-xs text-garage-muted bg-garage-bg">
+              Loading 3D parts diagram…
+            </div>
+          }
+        >
+          <PartsAssembly3D projectId={projectId} />
+        </Suspense>
       ) : (
         <>
           {/* Main Split: 3D Canvas + Live Bolt Inspector */}

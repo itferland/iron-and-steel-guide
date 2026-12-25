@@ -252,7 +252,11 @@ export type AssemblyPrimitiveKind =
   | "ring"
   | "gear"
   | "coil"
-  | "pipe";
+  | "pipe"
+  | "extrude"
+  | "revolve"
+  | "cam-lobe"
+  | "chain";
 
 export type PartMaterialTone =
   | "aluminum"
@@ -265,7 +269,9 @@ export type PartMaterialTone =
   | "red"
   | "blue"
   | "rubber"
-  | "fluid";
+  | "fluid"
+  | "porcelain"
+  | "brass";
 
 export interface AssemblyShape {
   kind: AssemblyPrimitiveKind;
@@ -273,6 +279,10 @@ export interface AssemblyShape {
   x?: number;
   y?: number;
   z?: number;
+  /** Optional local Euler rotations (radians) for V-twin 45° angles, angled O2 bungs, etc. */
+  rotX?: number;
+  rotY?: number;
+  rotZ?: number;
   /** Dimensions depending on kind */
   w?: number;
   h?: number;
@@ -283,6 +293,17 @@ export interface AssemblyShape {
   teeth?: number;
   turns?: number;
   axis?: "x" | "y" | "z";
+  /** Extruded 2D polygon contour in XY (for contoured Harley covers, plates, calipers, tanks) */
+  polygon?: Array<[number, number]>;
+  /** Optional bevel inset for extruded cast/CNC parts (0..0.3) */
+  bevel?: number;
+  /** Turned lathe profile: [axialPos, radius] pairs (spark plugs, O2 sensors, filters, mufflers) */
+  profile?: Array<[number, number]>;
+  /** Cam lobe nose phase angle (rad) & extra lift */
+  phase?: number;
+  lift?: number;
+  /** Closed chain / belt loop wrapping two sprocket centers [x1, y1, r1, x2, y2, r2] */
+  loop?: [number, number, number, number, number, number];
   /** Pipe path waypoints in local coords */
   points?: Array<[number, number, number]>;
   tone: PartMaterialTone;

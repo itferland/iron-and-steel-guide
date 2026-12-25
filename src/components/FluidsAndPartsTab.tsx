@@ -101,10 +101,15 @@ export const FluidsAndPartsTab: React.FC<FluidsAndPartsTabProps> = ({
 
       {/* Fluid Capacity Cards */}
       <div className="space-y-2.5">
-        <h3 className="text-xs font-bold uppercase tracking-wider text-garage-muted flex items-center gap-1.5">
-          <DropletIcon className="w-4 h-4 text-orange-400" />
-          Fluid Capacities &amp; Recommended Lubricants
-        </h3>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-garage-muted flex items-center gap-1.5">
+            <DropletIcon className="w-4 h-4 text-orange-400" />
+            Fluid Capacities &amp; Recommended Lubricants
+          </h3>
+          <span className="text-[11px] text-amber-300 font-semibold">
+            Wet refill ≠ Dry capacity — NEVER pour full dry spec on a routine drain!
+          </span>
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           <div className="rounded-xl border border-garage-border bg-garage-card p-4 print-surface">
             <div className="text-xs uppercase tracking-wider text-orange-400 font-bold">

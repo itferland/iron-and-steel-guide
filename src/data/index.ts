@@ -37,8 +37,6 @@ export function getEngineById(id: string): EngineVariant | undefined {
   return ENGINES.find((e) => e.id === id);
 }
 
-export { getAssemblyForProject, PROJECT_ASSEMBLIES } from "./assemblies";
-
 export function getBulletinsForBike(bike: BikeModel): ServiceBulletin[] {
   return BULLETINS.filter((b) => bike.bulletinIds.includes(b.id));
 }

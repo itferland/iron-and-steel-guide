@@ -47,7 +47,7 @@
       "Per Bulletin M1510 (Mar 2020), ALL 2017+ M8s use the longer upgraded filter 62700296A (Black) / 62700297A (Chrome) replacing early 63731-99A.",
       "Hand-tighten the new oil filter ONLY 1/2 to 3/4 turn after the oiled gasket touches the adapter — NEVER tighten with a wrench!",
       "Always replace all 3 drain plug O-rings (11105) and torque all 3 plugs gently to 14–21 ft-lbs (aluminum pans strip easily!).",
-      "Check engine oil HOT on the jiffy stand (watch M1681 early '25 Softail overfill & M1697 '26 Softail revised dipstick check); check primary level UPRIGHT & LEVEL at the bottom edge of the clutch diaphragm spring."
+      "Always check wet drain-and-refill vs full dry capacity — NEVER pour the full dry capacity (e.g., 35 oz Touring / 40 oz Softail Std / 46 oz Softail Wide) into a primary on a routine drain! Fill upright until lube kisses the bottom edge of the clutch diaphragm spring."
     ],
     "steps": [
       "Warm engine briefly (5–10 min ride) so fluids drain smoothly and carry out suspended debris.",
@@ -181,7 +181,7 @@
     "parts": [
       {
         "name": "Spark Plugs (×4 Required!)",
-        "specOrPart": "H-D 31600106 / NGK CR9EB ref (gap 0.031–0.035\")",
+        "specOrPart": "H-D 31600012 (10 mm / RG6HCC) · NGK CR9EB / CR9EIX (gap 0.031–0.035\")",
         "bikeAwareKey": "sparkPlugs"
       }
     ],
@@ -317,7 +317,7 @@
     "parts": [
       {
         "name": "H-D Genuine Extended Life Antifreeze & Coolant (Pre-Mixed 50/50)",
-        "specOrPart": "0.8 qt (~25.6 oz) — silicate/nitrite/phosphate-free",
+        "specOrPart": "0.82 qt (~26.2 oz) — silicate/nitrite/phosphate-free",
         "bikeAwareKey": "coolant"
       },
       {
