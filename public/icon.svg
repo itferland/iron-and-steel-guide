@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b0d10"/>
+  <polygon points="442,148 442,364 256,472 70,364 70,148 256,40" fill="#f97316" stroke="#fed7aa" stroke-width="14"/>
+  <circle cx="256" cy="256" r="128" fill="#12161c"/>
+  <text x="256" y="294" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="900" font-size="112" fill="#f3f5f8">M8</text>
+</svg>

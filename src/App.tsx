@@ -249,10 +249,11 @@ export function App() {
             <strong className="text-slate-200">
               Always verify critical safety fasteners against the official Harley-Davidson Service
               Manual for your exact VIN and model year.
-            </strong>
+            </strong>{" "}
+            Independent DIY reference — not affiliated with Harley-Davidson Motor Company.
           </p>
           <span className="font-mono text-[11px] shrink-0 text-slate-400">
-            Offline-Ready · LocalStorage Saved
+            Offline PWA · LocalStorage Saved
           </span>
         </div>
       </footer>
