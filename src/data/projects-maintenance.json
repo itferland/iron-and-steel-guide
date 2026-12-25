@@ -505,7 +505,8 @@
         { "id": "aln-adj-l", "order": 3, "group": "Belt Adjusters", "label": "Left Adjuster / Locknut", "x": 0.24, "y": -0.34, "shankRatio": 0.9, "shankNote": "Match right side equally", "socket": "1/2\" / 13 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 96, "max": 144, "displayNote": "Softail locknut; Touring uses cam" } },
         { "id": "aln-adj-r", "order": 4, "group": "Belt Adjusters", "label": "Right Adjuster / Locknut", "x": 0.24, "y": 0.34, "shankRatio": 0.9, "shankNote": "Match left side equally", "socket": "1/2\" / 13 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 96, "max": 144 } },
         { "id": "aln-guard-1", "order": 5, "group": "Belt Guard", "label": "Upper Belt Guard Front", "x": -0.58, "y": -0.32, "shankRatio": 0.75, "shankNote": "Guard mounting bolt", "socket": "7/16\" / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 120 } },
-        { "id": "aln-guard-2", "order": 6, "group": "Belt Guard", "label": "Upper Belt Guard Rear", "x": -0.08, "y": -0.38, "shankRatio": 0.75, "shankNote": "Guard mounting bolt", "socket": "7/16\" / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 120 } }
+        { "id": "aln-guard-2", "order": 6, "group": "Belt Guard", "label": "Upper Belt Guard Rear", "x": -0.08, "y": -0.38, "shankRatio": 0.75, "shankNote": "Guard mounting bolt", "socket": "7/16\" / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 120 } },
+        { "id": "aln-trike-lug", "order": 7, "group": "Trike Rear Wheels", "label": "Rear Wheel Lug Nuts (Trike)", "x": 0.56, "y": 0.38, "shankRatio": 0.85, "shankNote": "Star pattern — re-check after 50–100 mi", "socket": "3/4\" (19 mm)", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 90, "max": 100, "displayNote": "Trike models (FLHTCUTG / FLRT / FLTRT) only" } }
       ]
     }
   },

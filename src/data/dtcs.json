@@ -235,6 +235,19 @@
     ]
   },
   {
+    "code": "P0263",
+    "module": "ECM",
+    "title": "Rear Cylinder Fuel Injector Low / Open",
+    "likelyCauses": [
+      "Unplugged rear injector connector under fuel tank",
+      "Open injector coil or damaged harness wire near cylinder heads"
+    ],
+    "quickChecks": [
+      "Verify rear injector connector is fully latched",
+      "Check resistance across rear injector pins and inspect routing for heat/pinch damage"
+    ]
+  },
+  {
     "code": "P0264",
     "module": "ECM",
     "title": "Rear Fuel Injector Open / Low",
@@ -368,6 +381,20 @@
     "quickChecks": [
       "Test DC voltage across battery at 2,500 RPM — shut down immediately if >15.2V to protect ECM/BCM",
       "Inspect voltage regulator mounting bolts and ground"
+    ]
+  },
+  {
+    "code": "P0603",
+    "module": "ECM",
+    "title": "ECM EEPROM Memory Error",
+    "likelyCauses": [
+      "Low battery voltage during cranking or dead battery",
+      "Interrupted aftermarket tuner flash (no battery tender attached)",
+      "Internal ECM memory fault"
+    ],
+    "quickChecks": [
+      "Load-test battery and verify 60–70 in-lbs terminal torque (M-1229)",
+      "Clear code and cycle ignition; re-flash calibration on a battery tender if using a tuner"
     ]
   },
   {
