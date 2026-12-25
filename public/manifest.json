@@ -1,0 +1,9 @@
+{
+  "name": "Iron & Steel Guide — M8 Service Hub",
+  "short_name": "M8 Pizza Box",
+  "description": "Garage-ready DIY service hub & 3D Digital Pizza Box for 2017–2026 Milwaukee-Eight Harley-Davidson motorcycles.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10"
+}
