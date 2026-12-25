@@ -8,6 +8,7 @@ import type {
   ProjectProgressState,
   TorqueUnit,
 } from "../types/service";
+import { getAssemblyForProject } from "../data";
 import { loadProjectProgress, saveProjectProgress } from "../utils/storage";
 import { nextBoltStatus } from "../utils/torque";
 import { DigitalPizzaBox3D } from "./DigitalPizzaBox3D";
@@ -375,12 +376,14 @@ export const ProjectWorkspace: React.FC<ProjectWorkspaceProps> = ({
         </div>
       )}
 
-      {/* Interactive 3D Digital Pizza Box */}
+      {/* Interactive 3D Digital Pizza Box & 3D Parts Assembly */}
       <div ref={pizzaBoxRef} className="scroll-mt-24">
         <DigitalPizzaBox3D
           plate={activeProject.plate}
+          assembly={getAssemblyForProject(activeProject.id)}
           boltStatuses={progress.bolts}
           selectedBoltId={selectedBoltId}
+          jumpCounter={jumpCounter}
           torqueUnit={torqueUnit}
           onSelectBolt={onSelectBolt}
           onCycleBoltStatus={handleCycleBolt}

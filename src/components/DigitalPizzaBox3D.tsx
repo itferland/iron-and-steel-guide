@@ -1,5 +1,11 @@
 import React, { useEffect, useRef, useState, useCallback } from "react";
-import type { BoltSpec, BoltStatus, PlateLayout, TorqueUnit } from "../types/service";
+import type {
+  BoltSpec,
+  BoltStatus,
+  PlateLayout,
+  ProjectAssembly,
+  TorqueUnit,
+} from "../types/service";
 import {
   formatTorqueSpec,
   getBoltStatusMeta,
@@ -7,11 +13,14 @@ import {
   nextBoltStatus,
 } from "../utils/torque";
 import { CubeIcon, PrintIcon } from "./Icons";
+import { PartsAssembly3D } from "./PartsAssembly3D";
 
 interface DigitalPizzaBox3DProps {
   plate: PlateLayout;
+  assembly?: ProjectAssembly;
   boltStatuses: Record<string, BoltStatus>;
   selectedBoltId: string | null;
+  jumpCounter?: number;
   torqueUnit: TorqueUnit;
   onSelectBolt: (boltId: string) => void;
   onCycleBoltStatus: (boltId: string) => void;
@@ -80,8 +89,10 @@ function projectPoint(
 
 export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
   plate,
+  assembly,
   boltStatuses,
   selectedBoltId,
+  jumpCounter = 0,
   torqueUnit,
   onSelectBolt,
   onCycleBoltStatus,
@@ -92,7 +103,7 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
 
-  const [viewMode, setViewMode] = useState<"3d" | "flat">("3d");
+  const [viewMode, setViewMode] = useState<"3d" | "flat" | "assembly">("3d");
   const [seqPlaying, setSeqPlaying] = useState(false);
 
   // Camera state stored in refs for smooth 60fps drag + transition
@@ -130,9 +141,13 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
   const activeBolt: BoltSpec =
     sortedBolts.find((b) => b.id === selectedBoltId) ?? sortedBolts[0];
 
-  // Switch between 3D Orbit and Flat Pizza Box
-  const toggleViewMode = useCallback((mode: "3d" | "flat") => {
+  // Switch between 3D Orbit, Flat Pizza Box, and 3D Parts Assembly
+  const toggleViewMode = useCallback((mode: "3d" | "flat" | "assembly") => {
     setViewMode(mode);
+    if (mode === "assembly") {
+      setSeqPlaying(false);
+      return;
+    }
     if (mode === "flat") {
       camRef.current.targetYaw = 0;
       camRef.current.targetPitch = 0;
@@ -143,6 +158,13 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
       camRef.current.targetZoom = 1.0;
     }
   }, []);
+
+  // When jumping from Master Torque table to a specific bolt, ensure bolt view is visible
+  useEffect(() => {
+    if (jumpCounter > 0 && viewMode === "assembly") {
+      toggleViewMode("3d");
+    }
+  }, [jumpCounter, viewMode, toggleViewMode]);
 
   const handleZoom = (delta: number) => {
     camRef.current.targetZoom = Math.min(
@@ -176,8 +198,26 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
     return () => window.clearInterval(timer);
   }, [seqPlaying, sortedBolts, activeBolt?.id, onSelectBolt]);
 
-  // Canvas animation & rendering loop
+  // Non-passive wheel listener so zooming never logs passive preventDefault warnings
   useEffect(() => {
+    if (viewMode === "assembly") return;
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      const delta = e.deltaY > 0 ? -0.1 : 0.1;
+      camRef.current.targetZoom = Math.min(
+        1.85,
+        Math.max(0.65, camRef.current.targetZoom + delta)
+      );
+    };
+    canvas.addEventListener("wheel", onWheel, { passive: false });
+    return () => canvas.removeEventListener("wheel", onWheel);
+  }, [viewMode]);
+
+  // Canvas animation & rendering loop (runs only in bolt plate modes)
+  useEffect(() => {
+    if (viewMode === "assembly") return;
     let rafId = 0;
     let running = true;
 
@@ -634,12 +674,6 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
     }
   };
 
-  const handleWheel = (e: React.WheelEvent<HTMLCanvasElement>) => {
-    e.preventDefault();
-    const delta = e.deltaY > 0 ? -0.1 : 0.1;
-    handleZoom(delta);
-  };
-
   const torquedCount = sortedBolts.filter(
     (b) => (boltStatuses[b.id] ?? "in-bike") === "torqued"
   ).length;
@@ -663,15 +697,32 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
           </span>
           <div className="min-w-0">
             <h3 className="text-sm sm:text-base font-bold text-white truncate">
-              3D Digital Pizza Box — {plate.title}
+              {viewMode === "assembly" && assembly
+                ? `3D Parts View — ${assembly.title}`
+                : `3D Digital Pizza Box — ${plate.title}`}
             </h3>
-            <p className="text-xs text-garage-muted truncate">{plate.subtitle}</p>
+            <p className="text-xs text-garage-muted truncate">
+              {viewMode === "assembly" && assembly ? assembly.subtitle : plate.subtitle}
+            </p>
           </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5">
-          {/* 3D Orbit vs Flat Pizza Box Toggle */}
+          {/* 3-Way View Mode Toggle: 3D Parts / 3D Bolts / Flat Pizza Box */}
           <div className="inline-flex rounded-lg bg-garage-bg p-0.5 border border-garage-border">
+            {assembly && (
+              <button
+                type="button"
+                onClick={() => toggleViewMode("assembly")}
+                className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition ${
+                  viewMode === "assembly"
+                    ? "bg-orange-500 text-black"
+                    : "text-orange-200 hover:text-white"
+                }`}
+              >
+                3D Parts View
+              </button>
+            )}
             <button
               type="button"
               onClick={() => toggleViewMode("3d")}
@@ -681,7 +732,7 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
                   : "text-garage-muted hover:text-white"
               }`}
             >
-              3D Orbit
+              3D Bolts
             </button>
             <button
               type="button"
@@ -696,36 +747,40 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
             </button>
           </div>
 
-          <button
-            type="button"
-            onClick={onPullAllOut}
-            className="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-orange-500/15 hover:bg-orange-500/25 text-orange-300 border border-orange-500/40 transition"
-          >
-            Pull All Out
-          </button>
+          {viewMode !== "assembly" && (
+            <>
+              <button
+                type="button"
+                onClick={onPullAllOut}
+                className="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-orange-500/15 hover:bg-orange-500/25 text-orange-300 border border-orange-500/40 transition"
+              >
+                Pull All Out
+              </button>
 
-          <button
-            type="button"
-            onClick={() => setSeqPlaying((v) => !v)}
-            className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg border transition ${
-              seqPlaying
-                ? "bg-amber-500 text-black border-amber-400"
-                : "bg-garage-elevated hover:bg-slate-700 text-slate-100 border-garage-border"
-            }`}
-          >
-            {seqPlaying ? "⏸ Stop Seq" : "▶ Torque Seq"}
-          </button>
+              <button
+                type="button"
+                onClick={() => setSeqPlaying((v) => !v)}
+                className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg border transition ${
+                  seqPlaying
+                    ? "bg-amber-500 text-black border-amber-400"
+                    : "bg-garage-elevated hover:bg-slate-700 text-slate-100 border-garage-border"
+                }`}
+              >
+                {seqPlaying ? "⏸ Stop Seq" : "▶ Torque Seq"}
+              </button>
 
-          <button
-            type="button"
-            onClick={() => {
-              setSeqPlaying(false);
-              onResetBolts();
-            }}
-            className="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-garage-elevated hover:bg-slate-700 text-slate-300 border border-garage-border transition"
-          >
-            Reset Bolts
-          </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setSeqPlaying(false);
+                  onResetBolts();
+                }}
+                className="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-garage-elevated hover:bg-slate-700 text-slate-300 border border-garage-border transition"
+              >
+                Reset Bolts
+              </button>
+            </>
+          )}
 
           <button
             type="button"
@@ -738,8 +793,13 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
         </div>
       </div>
 
-      {/* Main Split: 3D Canvas + Live Bolt Inspector */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 no-print">
+      {/* Mode A: 3D Exploded Parts Assembly View */}
+      {viewMode === "assembly" && assembly ? (
+        <PartsAssembly3D assembly={assembly} />
+      ) : (
+        <>
+          {/* Main Split: 3D Canvas + Live Bolt Inspector */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 no-print">
         {/* Interactive Canvas Area */}
         <div className="lg:col-span-7 relative border-b lg:border-b-0 lg:border-r border-garage-border">
           <div
@@ -752,7 +812,6 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
               onPointerMove={handlePointerMove}
               onPointerUp={handlePointerUp}
               onPointerCancel={handlePointerUp}
-              onWheel={handleWheel}
               className="w-full h-full block cursor-grab active:cursor-grabbing"
               aria-label={`Interactive 3D bolt plate viewer for ${plate.title}`}
             />
@@ -982,6 +1041,8 @@ export const DigitalPizzaBox3D: React.FC<DigitalPizzaBox3DProps> = ({
           })}
         </div>
       </div>
+        </>
+      )}
 
       {/* Print-Only Shop Torque Sheet for this Plate */}
       <div className="print-only p-4">

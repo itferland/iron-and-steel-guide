@@ -245,3 +245,70 @@ export interface ProjectProgressState {
   tools: Record<string, boolean>;
   steps: Record<string, boolean>;
 }
+
+export type AssemblyPrimitiveKind =
+  | "box"
+  | "cylinder"
+  | "ring"
+  | "gear"
+  | "coil"
+  | "pipe";
+
+export type PartMaterialTone =
+  | "aluminum"
+  | "steel"
+  | "dark-iron"
+  | "copper"
+  | "gasket"
+  | "chrome"
+  | "orange"
+  | "red"
+  | "blue"
+  | "rubber"
+  | "fluid";
+
+export interface AssemblyShape {
+  kind: AssemblyPrimitiveKind;
+  /** Local offset relative to the part's assembled origin */
+  x?: number;
+  y?: number;
+  z?: number;
+  /** Dimensions depending on kind */
+  w?: number;
+  h?: number;
+  d?: number;
+  r?: number;
+  rInner?: number;
+  length?: number;
+  teeth?: number;
+  turns?: number;
+  axis?: "x" | "y" | "z";
+  /** Pipe path waypoints in local coords */
+  points?: Array<[number, number, number]>;
+  tone: PartMaterialTone;
+}
+
+export interface AssemblyPart {
+  id: string;
+  order: number;
+  name: string;
+  shortLabel: string;
+  role: string;
+  installNote: string;
+  warning?: string;
+  /** Assembled base position */
+  basePos: [number, number, number];
+  /** Offset added when explodeAmount = 1.0 */
+  explodeOffset: [number, number, number];
+  shapes: AssemblyShape[];
+}
+
+export interface ProjectAssembly {
+  projectId: string;
+  title: string;
+  subtitle: string;
+  defaultYaw?: number;
+  defaultPitch?: number;
+  explodeAxisHint: string;
+  parts: AssemblyPart[];
+}
