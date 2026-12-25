@@ -1,0 +1,728 @@
+[
+  {
+    "code": "P0107",
+    "module": "ECM",
+    "title": "MAP Sensor Failed Low / Open",
+    "likelyCauses": [
+      "Unplugged or loose MAP sensor connector on intake manifold",
+      "Pinched 5V reference wire under fuel tank or throttle body",
+      "Failed TMAP / MAP sensor"
+    ],
+    "quickChecks": [
+      "Inspect MAP connector behind air cleaner / top of intake manifold",
+      "Check for 5V reference and ground at sensor plug with key ON"
+    ]
+  },
+  {
+    "code": "P0108",
+    "module": "ECM",
+    "title": "MAP Sensor Failed High",
+    "likelyCauses": [
+      "Severe intake manifold vacuum leak",
+      "Short to voltage on MAP signal wire",
+      "Failed MAP sensor or misseated manifold O-ring after intake swap"
+    ],
+    "quickChecks": [
+      "Check intake manifold flanges and O-rings for air leaks",
+      "Compare key-on engine-off MAP reading against barometric pressure (~98–102 kPa)"
+    ]
+  },
+  {
+    "code": "P0112",
+    "module": "ECM",
+    "title": "IAT (Intake Air Temp) Sensor Low / Shorted",
+    "likelyCauses": [
+      "IAT sensor signal wire shorted to ground",
+      "Failed TMAP sensor (M8 combines IAT + MAP)"
+    ],
+    "quickChecks": [
+      "Unplug TMAP sensor; if code flips to P0113, sensor is shorted internally",
+      "Inspect wiring harness near intake manifold clamp"
+    ]
+  },
+  {
+    "code": "P0113",
+    "module": "ECM",
+    "title": "IAT (Intake Air Temp) Sensor High / Open",
+    "likelyCauses": [
+      "TMAP connector left unplugged after air cleaner or intake job",
+      "Broken wire in throttle body harness"
+    ],
+    "quickChecks": [
+      "Confirm TMAP plug is clicked fully seated",
+      "Check pins for push-out or corrosion"
+    ]
+  },
+  {
+    "code": "P0117",
+    "module": "ECM",
+    "title": "ET / ECT (Engine / Coolant Temp) Sensor Low",
+    "likelyCauses": [
+      "Engine temperature sensor signal shorted to ground",
+      "Failed ET sensor in front cylinder head (or ECT on liquid-cooled)"
+    ],
+    "quickChecks": [
+      "Inspect harness routing near front cylinder fins for melted insulation",
+      "Check sensor resistance against cold/hot spec"
+    ]
+  },
+  {
+    "code": "P0118",
+    "module": "ECM",
+    "title": "ET / ECT Sensor High / Open",
+    "likelyCauses": [
+      "Unplugged ET sensor (common after top-end or spark plug work)",
+      "Broken lead at front cylinder head sensor"
+    ],
+    "quickChecks": [
+      "Verify ET sensor plug is seated at front head",
+      "Inspect connector terminals for oil contamination or broken wire"
+    ]
+  },
+  {
+    "code": "P0122",
+    "module": "ECM",
+    "title": "TPS 1 (Throttle Position Sensor 1) Low / Open",
+    "likelyCauses": [
+      "Loose 6-pin induction module plug on throttle body",
+      "Fretted pins at TCA (Throttle Control Actuator) connector",
+      "Internal throttle body motor/sensor fault"
+    ],
+    "quickChecks": [
+      "Unplug, inspect for bent pins, and clean 6-pin throttle body plug",
+      "Perform wiggle test at induction module harness while monitoring live data"
+    ]
+  },
+  {
+    "code": "P0123",
+    "module": "ECM",
+    "title": "TPS 1 High / Shorted High",
+    "likelyCauses": [
+      "Short to 5V or battery on TPS 1 signal wire",
+      "Corroded throttle body connector or faulty TCA"
+    ],
+    "quickChecks": [
+      "Check 6-pin throttle body connector for moisture/corrosion",
+      "Check ground continuity on sensor ground circuit"
+    ]
+  },
+  {
+    "code": "P0131",
+    "module": "ECM",
+    "title": "Front O2 Sensor Low / Lean",
+    "likelyCauses": [
+      "Intake manifold flange leak (very common after M8 intake or cam swap)",
+      "Exhaust header gasket leak upstream of front O2 sensor",
+      "Wrong/swapped O2 plug or failed front O2 sensor",
+      "Fuel starvation or un-tuned cam/intake upgrade"
+    ],
+    "quickChecks": [
+      "Check front intake flange seal and exhaust port flange torque",
+      "Verify front vs rear O2 harness plugs were not swapped",
+      "Verify appropriate calibration map is flashed for cam/intake"
+    ]
+  },
+  {
+    "code": "P0132",
+    "module": "ECM",
+    "title": "Front O2 Sensor High / Rich",
+    "likelyCauses": [
+      "Front O2 sensor contaminated with oil, anti-seize, or soot",
+      "Leaking front fuel injector or overly rich tune",
+      "Signal wire shorted high"
+    ],
+    "quickChecks": [
+      "Check front spark plugs for wet fuel or heavy black carbon",
+      "Ensure anti-seize was NOT applied to O2 sensor tip",
+      "Check O2 harness routing away from hot header pipe"
+    ]
+  },
+  {
+    "code": "P0134",
+    "module": "ECM",
+    "title": "Front O2 Sensor Inactive / Open",
+    "likelyCauses": [
+      "Front O2 sensor unplugged or melted harness against exhaust",
+      "Blown O2 heater circuit or dead sensor element",
+      "Wideband/narrowband mismatch or missing heater power"
+    ],
+    "quickChecks": [
+      "Trace front O2 lead to connector near voltage regulator/frame downtube",
+      "Check O2 heater resistance across heater pins"
+    ]
+  },
+  {
+    "code": "P0151",
+    "module": "ECM",
+    "title": "Rear O2 Sensor Low / Lean",
+    "likelyCauses": [
+      "Rear intake manifold leak (composite stock M8 manifold warped or pinched O-ring)",
+      "Rear exhaust flange crush gasket leak",
+      "Swapped front/rear O2 connectors or lean tune"
+    ],
+    "quickChecks": [
+      "Inspect rear intake manifold seal (upgrade to aluminum manifold if warped)",
+      "Verify rear exhaust flange nuts are evenly torqued (100–120 in-lbs)",
+      "Confirm rear O2 connector is plugged into rear harness leg"
+    ]
+  },
+  {
+    "code": "P0152",
+    "module": "ECM",
+    "title": "Rear O2 Sensor High / Rich",
+    "likelyCauses": [
+      "Contaminated rear O2 sensor or overly rich rear cylinder map",
+      "Leaking rear fuel injector or misfire dumping unburned fuel"
+    ],
+    "quickChecks": [
+      "Pull rear spark plugs to inspect mixture",
+      "Check rear O2 wiring for chafing near transmission/frame"
+    ]
+  },
+  {
+    "code": "P0154",
+    "module": "ECM",
+    "title": "Rear O2 Sensor Inactive / Open",
+    "likelyCauses": [
+      "Rear O2 plug disconnected under seat/side cover",
+      "Melted sensor cable touching rear header pipe",
+      "Failed rear O2 sensor"
+    ],
+    "quickChecks": [
+      "Follow rear O2 wire up to chassis connector and check latch",
+      "Inspect full wire length for heat damage"
+    ]
+  },
+  {
+    "code": "P0171",
+    "module": "ECM",
+    "title": "Front Cylinder System Too Lean (Adaptive Fuel Limit)",
+    "likelyCauses": [
+      "Intake leak at front manifold flange",
+      "Exhaust leak pulling fresh air past front O2",
+      "Low fuel pressure or clogged fuel filter/in-tank hose pinhole"
+    ],
+    "quickChecks": [
+      "Check fuel pressure (55–62 psi spec on M8)",
+      "Inspect intake seals and exhaust crush gaskets"
+    ]
+  },
+  {
+    "code": "P0174",
+    "module": "ECM",
+    "title": "Rear Cylinder System Too Lean (Adaptive Fuel Limit)",
+    "likelyCauses": [
+      "Rear intake manifold flange leak",
+      "Rear exhaust header gasket leak",
+      "Low fuel pressure or improper EFI tune"
+    ],
+    "quickChecks": [
+      "Inspect rear intake manifold O-ring and flange bolts",
+      "Verify rear exhaust flange seal and clamp tightness"
+    ]
+  },
+  {
+    "code": "P0261",
+    "module": "ECM",
+    "title": "Front Fuel Injector Open / Low",
+    "likelyCauses": [
+      "Front injector connector unplugged after tank/intake work",
+      "Broken wire at tight bend on injector pigtail"
+    ],
+    "quickChecks": [
+      "Verify front injector plug clicks locked",
+      "Check battery power on injector supply pin during fuel pump prime"
+    ]
+  },
+  {
+    "code": "P0264",
+    "module": "ECM",
+    "title": "Rear Fuel Injector Open / Low",
+    "likelyCauses": [
+      "Rear injector connector loose or unseated",
+      "Damaged wire in injector harness"
+    ],
+    "quickChecks": [
+      "Verify rear injector plug seating under fuel tank",
+      "Inspect wire insulation right behind connector boot"
+    ]
+  },
+  {
+    "code": "P0300",
+    "module": "ECM",
+    "title": "Random / Multiple Cylinder Misfire",
+    "likelyCauses": [
+      "Loose spark plug boots (remember M8 has 4 plugs!)",
+      "Low fuel pressure or contaminated fuel",
+      "Intake leak or improper pushrod adjustment after cam install"
+    ],
+    "quickChecks": [
+      "Verify all 4 spark plug boots are firmly clicked onto plugs & coil",
+      "Check plug gaps (0.031–0.035\") and compression if valves were serviced"
+    ]
+  },
+  {
+    "code": "P0301",
+    "module": "ECM",
+    "title": "Front Cylinder Misfire",
+    "likelyCauses": [
+      "Loose front inner or outer spark plug wire",
+      "Fouled front spark plug or weak coil tower",
+      "Front intake leak or tight pushrod holding valve open"
+    ],
+    "quickChecks": [
+      "Inspect BOTH front spark plugs (outer + hidden inner under tank)",
+      "Verify plug wires are routed to correct coil towers"
+    ]
+  },
+  {
+    "code": "P0302",
+    "module": "ECM",
+    "title": "Rear Cylinder Misfire",
+    "likelyCauses": [
+      "Loose rear inner or outer spark plug boot",
+      "Fouled rear spark plug or failing rear injector",
+      "Rear intake manifold leak"
+    ],
+    "quickChecks": [
+      "Inspect BOTH rear spark plugs (outer + inner)",
+      "Check rear plug wire continuity and seating"
+    ]
+  },
+  {
+    "code": "P0373",
+    "module": "ECM",
+    "title": "CKP (Crankshaft Position) Sensor Intermittent",
+    "likelyCauses": [
+      "Metal fuzz/debris on magnetic CKP sensor tip",
+      "Loose CKP connector near front lower frame",
+      "Excessive crankshaft runout or failing CKP sensor"
+    ],
+    "quickChecks": [
+      "Remove CKP sensor (front lower crankcase) and wipe off metal shavings",
+      "Inspect CKP O-ring and 2-pin plug"
+    ]
+  },
+  {
+    "code": "P0374",
+    "module": "ECM",
+    "title": "CKP Sensor No Sync / No Signal",
+    "likelyCauses": [
+      "Failed CKP sensor (bike cranks but will not fire)",
+      "Unplugged or severed CKP harness"
+    ],
+    "quickChecks": [
+      "Check CKP plug and wiring behind front motor mount",
+      "Measure CKP resistance or swap known-good sensor"
+    ]
+  },
+  {
+    "code": "P0501",
+    "module": "ECM",
+    "title": "VSS (Vehicle Speed Sensor) Low / No Signal",
+    "likelyCauses": [
+      "Metal debris on VSS tip on top of transmission case",
+      "ABS wheel speed sensor fault (on ABS models using wheel speed for VSS)"
+    ],
+    "quickChecks": [
+      "Clean transmission VSS sensor tip or check for accompanying C102x ABS codes",
+      "Inspect VSS harness routing"
+    ]
+  },
+  {
+    "code": "P0505",
+    "module": "ECM",
+    "title": "Loss of Idle Speed Control",
+    "likelyCauses": [
+      "Severe intake leak raising idle above target",
+      "Sticky throttle blade or carbon buildup in throttle bore",
+      "Misadjusted throttle-by-wire twist grip sensor"
+    ],
+    "quickChecks": [
+      "Clean throttle body bore/blade with throttle body cleaner",
+      "Check for intake vacuum leaks"
+    ]
+  },
+  {
+    "code": "P0562",
+    "module": "ECM",
+    "title": "Battery / System Voltage Low",
+    "likelyCauses": [
+      "Loose battery terminals (check M-1229 torque: 60–70 in-lbs!)",
+      "Weak/sulfated battery or failing stator / voltage regulator",
+      "Poor main chassis ground strap"
+    ],
+    "quickChecks": [
+      "Check resting battery voltage (12.5–13.2V) and charging voltage at 2,000 RPM (13.2–15.0V)",
+      "Tighten battery bolts and inspect main ground stud on crankcase"
+    ]
+  },
+  {
+    "code": "P0563",
+    "module": "ECM",
+    "title": "Battery / System Voltage High",
+    "likelyCauses": [
+      "Failed voltage regulator overcharging (>15.2V)",
+      "Bad voltage regulator ground path"
+    ],
+    "quickChecks": [
+      "Test DC voltage across battery at 2,500 RPM — shut down immediately if >15.2V to protect ECM/BCM",
+      "Inspect voltage regulator mounting bolts and ground"
+    ]
+  },
+  {
+    "code": "P1019",
+    "module": "ECM",
+    "title": "ECT / Cooling System Performance (Twin-Cooled / Liquid Heads)",
+    "likelyCauses": [
+      "Air pocket trapped in coolant circuit after refill",
+      "Failed electric coolant pump or blown coolant pump fuse",
+      "Low coolant level in recovery bottle"
+    ],
+    "quickChecks": [
+      "Run built-in coolant bleed mode (Ign ON + RUN ON + >50% throttle 3 sec) and listen for pump + fans",
+      "Check coolant level in tank and inspect for leaks"
+    ]
+  },
+  {
+    "code": "P1351",
+    "module": "ECM",
+    "title": "Front Ignition Coil Driver Open / Low",
+    "likelyCauses": [
+      "Loose 4-pin ignition coil plug",
+      "Failed ignition coil primary winding"
+    ],
+    "quickChecks": [
+      "Inspect ignition coil connector under left side/tank area",
+      "Check coil primary resistance"
+    ]
+  },
+  {
+    "code": "P1354",
+    "module": "ECM",
+    "title": "Rear Ignition Coil Driver Open / Low",
+    "likelyCauses": [
+      "Loose ignition coil plug or damaged wire",
+      "Failed rear ignition coil driver circuit"
+    ],
+    "quickChecks": [
+      "Verify ignition coil connector lock tab is intact",
+      "Check power feed to coil during RUN"
+    ]
+  },
+  {
+    "code": "P1510",
+    "module": "ECM",
+    "title": "EFI Limited Performance Mode (Limp Mode)",
+    "likelyCauses": [
+      "Triggered as a companion code to TPS/TGS throttle-by-wire fault (P2122/P2135/P2138)",
+      "Damaged green TGS plug inside handlebars after bar swap!"
+    ],
+    "quickChecks": [
+      "Read companion P21xx codes — P1510 is the symptom, not root cause",
+      "If bars were just installed, inspect the green Twist Grip Sensor connector carefully"
+    ]
+  },
+  {
+    "code": "P1511",
+    "module": "ECM",
+    "title": "EFI Power Management Mode",
+    "likelyCauses": [
+      "Companion fault from throttle actuator (TCA) or twist grip sensor discrepancy"
+    ],
+    "quickChecks": [
+      "Fix accompanying P012x / P21xx throttle codes first, then clear and test"
+    ]
+  },
+  {
+    "code": "P2100",
+    "module": "ECM",
+    "title": "EFI Motor Circuit Open (Throttle Actuator)",
+    "likelyCauses": [
+      "Unplugged 6-pin throttle body connector",
+      "Broken wire in induction module harness"
+    ],
+    "quickChecks": [
+      "Reseat 6-pin throttle body plug and inspect for fretting corrosion"
+    ]
+  },
+  {
+    "code": "P2122",
+    "module": "ECM",
+    "title": "TGS 1 (Twist Grip Sensor) Low / Open",
+    "likelyCauses": [
+      "Pinched wire or separated green TGS plug inside handlebars during bar swap",
+      "Failed twist grip sensor unit"
+    ],
+    "quickChecks": [
+      "Inspect right-hand bar internal wiring and green TGS plug (or jumper harness)",
+      "Check for continuity from TGS to ECM"
+    ]
+  },
+  {
+    "code": "P2135",
+    "module": "ECM",
+    "title": "TPS 1/2 Correlation Error",
+    "likelyCauses": [
+      "Fretted terminals at 6-pin induction module plug",
+      "Internal throttle body TPS track disagreement"
+    ],
+    "quickChecks": [
+      "Clean and inspect 6-pin throttle body connector pins",
+      "Verify 5V reference stability"
+    ]
+  },
+  {
+    "code": "P2138",
+    "module": "ECM",
+    "title": "TGS 1/2 Correlation Error (Twist Grip)",
+    "likelyCauses": [
+      "Pinched or partially backed-out pins on handlebar TGS wires",
+      "Water intrusion or failing right-grip TGS unit"
+    ],
+    "quickChecks": [
+      "Check bar-swap extensions/green plug for loose pins",
+      "Key cycle and check if code returns immediately at zero throttle"
+    ]
+  },
+  {
+    "code": "B2112",
+    "module": "BCM",
+    "title": "ACC Output Shorted High",
+    "likelyCauses": [
+      "Accessory wired directly to battery + P&A circuit backfeeding",
+      "Pinched accessory wire under seat or fairing"
+    ],
+    "quickChecks": [
+      "Unplug recently added P&A accessories and retest",
+      "Inspect P&A plug under seat/side cover"
+    ]
+  },
+  {
+    "code": "B2121",
+    "module": "BCM",
+    "title": "Starter Output Open",
+    "likelyCauses": [
+      "Loose starter solenoid green trigger wire",
+      "Failed starter solenoid coil"
+    ],
+    "quickChecks": [
+      "Pull and reseat single-pin solenoid spade connector on starter",
+      "Check battery voltage under start command"
+    ]
+  },
+  {
+    "code": "B2131",
+    "module": "BCM",
+    "title": "High Beam Output Open",
+    "likelyCauses": [
+      "Burned-out headlight bulb or unseated headlight plug",
+      "Aftermarket LED headlight without compatible load/driver"
+    ],
+    "quickChecks": [
+      "Check headlight plug behind nacelle/fairing",
+      "Verify high-beam LED draws valid current"
+    ]
+  },
+  {
+    "code": "B2141",
+    "module": "BCM",
+    "title": "Left Front Turn Signal Output Open",
+    "likelyCauses": [
+      "Burned bulb or aftermarket LED turn signal installed without CAN-bus sync",
+      "Unplugged front turn signal wire after handlebar/fairing job"
+    ],
+    "quickChecks": [
+      "Run 4-way hazards for 2–3 minutes so BCM auto-learns LED load",
+      "Check turn signal plug under tank/fairing"
+    ]
+  },
+  {
+    "code": "B2151",
+    "module": "BCM",
+    "title": "Left Rear Turn Signal Output Open",
+    "likelyCauses": [
+      "Bulb out, LED swap needing BCM hazard auto-learn, or pinched wire under rear fender"
+    ],
+    "quickChecks": [
+      "Inspect rear fender wiring harness (tire rub check!)",
+      "Run 4-way hazards 2–3 min for LED learning"
+    ]
+  },
+  {
+    "code": "B2161",
+    "module": "BCM",
+    "title": "Brake Lamp Output Open",
+    "likelyCauses": [
+      "Failed tail/brake LED or bulb",
+      "Unplugged rear lighting connector under seat"
+    ],
+    "quickChecks": [
+      "Check rear fender harness plug under seat",
+      "Test both front and rear brake light switches"
+    ]
+  },
+  {
+    "code": "B2206",
+    "module": "BCM",
+    "title": "Run/Stop Switch Input Open / Shorted High",
+    "likelyCauses": [
+      "Pinched right handlebar switch wire during bar/riser install",
+      "Water intrusion in right hand control module"
+    ],
+    "quickChecks": [
+      "Inspect right switch housing pinch points at clamp seam",
+      "Check CAN-bus right switch pack plug under tank/fairing"
+    ]
+  },
+  {
+    "code": "B2223",
+    "module": "BCM",
+    "title": "Rear Brake Switch Shorted Low (Stuck ON)",
+    "likelyCauses": [
+      "Failed rear hydraulic brake pressure switch (brake light stays on, cruise won't set)",
+      "Exhaust heat cooked the rear brake switch near rear header"
+    ],
+    "quickChecks": [
+      "Unplug 2 wires at rear brake pressure switch — if brake light turns off, replace switch",
+      "Check brake pedal return clearance"
+    ]
+  },
+  {
+    "code": "B2262",
+    "module": "BCM",
+    "title": "Front Brake Switch Stuck",
+    "likelyCauses": [
+      "Missing cardboard wedge during handlebar/switch housing install broke the tiny front brake switch plunger!",
+      "Aftermarket brake lever not fully depressing plunger at rest"
+    ],
+    "quickChecks": [
+      "Check if front brake light stays on or cruise control refuses to engage",
+      "Inspect front brake switch plunger with right switch housing loose"
+    ]
+  },
+  {
+    "code": "B2271",
+    "module": "BCM",
+    "title": "BCM Voltage Low",
+    "likelyCauses": [
+      "Weak battery, loose battery terminals, or heavy cranking voltage drop"
+    ],
+    "quickChecks": [
+      "Load-test battery and torque battery terminals to 60–70 in-lbs (M-1229)"
+    ]
+  },
+  {
+    "code": "C0562",
+    "module": "ABS",
+    "title": "ABS Device Voltage Low",
+    "likelyCauses": [
+      "Low battery voltage during startup or loose ground"
+    ],
+    "quickChecks": [
+      "Charge/load-test battery and verify 12.6V+ resting"
+    ]
+  },
+  {
+    "code": "C1021",
+    "module": "ABS",
+    "title": "Front Wheel Speed Sensor (WSS) Always Zero / Open",
+    "likelyCauses": [
+      "Front ABS wheel bearing installed backwards (magnetic encoder facing wrong side!)",
+      "Pinched front WSS cable after tire/fork work or wrong spacer"
+    ],
+    "quickChecks": [
+      "Verify front ABS bearing encoder side (olive/brown seal) faces the WSS sensor",
+      "Inspect WSS wire routing along fork leg and plug under tank/fairing"
+    ]
+  },
+  {
+    "code": "C1023",
+    "module": "ABS",
+    "title": "Rear Wheel Speed Sensor (WSS) Always Zero / Open",
+    "likelyCauses": [
+      "Rear ABS wheel bearing installed backwards after tire change",
+      "Damaged rear WSS sensor or cable pinched in swingarm/caliper bracket"
+    ],
+    "quickChecks": [
+      "Confirm rear ABS bearing magnetic encoder faces the WSS sensor",
+      "Inspect sensor face for metal debris or impact marks"
+    ]
+  },
+  {
+    "code": "C1032",
+    "module": "ABS",
+    "title": "Front Wheel Speed Sensor Circuit Open / Shorted",
+    "likelyCauses": [
+      "Severed or unplugged front WSS lead",
+      "Failed front WSS sensor"
+    ],
+    "quickChecks": [
+      "Trace front WSS cable from axle to connector and inspect for pinch damage"
+    ]
+  },
+  {
+    "code": "C1095",
+    "module": "ABS",
+    "title": "ABS Front Hydraulic Control Unit / Pump Fault",
+    "likelyCauses": [
+      "Old/contaminated moisture-laden DOT 4 brake fluid seizing ABS valve",
+      "Air trapped inside ABS HCU requiring Digital Tech / ABS bleed tool"
+    ],
+    "quickChecks": [
+      "Flush fresh DOT 4 brake fluid and cycle ABS pump with an ABS bleed tool",
+      "Verify DOT 5 silicone was never mixed into the DOT 4 system"
+    ]
+  },
+  {
+    "code": "U0100",
+    "module": "SPDO",
+    "title": "Lost Communication with ECM",
+    "likelyCauses": [
+      "Main fuse pulled with ignition on, or dead battery during flash",
+      "Loose ECM plug or CAN-bus wiring interruption"
+    ],
+    "quickChecks": [
+      "Check main fuse and battery connections",
+      "Clear historic code after battery/tuner service and verify it does not return"
+    ]
+  },
+  {
+    "code": "U0121",
+    "module": "SPDO",
+    "title": "Lost Communication with ABS Module",
+    "likelyCauses": [
+      "Blown ABS fuse or unplugged ABS module connector",
+      "CAN-bus communication glitch after low battery"
+    ],
+    "quickChecks": [
+      "Check 30A ABS fuse and ABS module plug",
+      "Verify resting battery voltage is healthy"
+    ]
+  },
+  {
+    "code": "U0140",
+    "module": "SPDO",
+    "title": "Lost Communication with BCM",
+    "likelyCauses": [
+      "Weak battery, loose main fuse, or CAN-bus harness pinch near steering neck"
+    ],
+    "quickChecks": [
+      "Inspect battery terminal torque and main fuse contacts",
+      "Check neck harness for chafing"
+    ]
+  },
+  {
+    "code": "U0156",
+    "module": "RAD",
+    "title": "Lost Communication with Speedometer / Infotainment",
+    "likelyCauses": [
+      "Loose fairing harness plug after handlebar/fairing removal",
+      "Transient CAN-bus wakeup drop from weak battery"
+    ],
+    "quickChecks": [
+      "Reseat gauge/radio connectors inside fairing",
+      "Clear historic code and road test"
+    ]
+  }
+]

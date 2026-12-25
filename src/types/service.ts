@@ -1,0 +1,247 @@
+export type TorqueUnit = "ft-lbs" | "in-lbs" | "N·m";
+
+export type Displacement = 107 | 114 | 117 | 121;
+
+export type ChassisFamily = "Softail" | "Touring" | "CVO" | "Trike";
+
+export type CoolingType = "Oil-Cooled" | "Twin-Cooled" | "Liquid-Cooled Heads";
+
+export type PrimaryWidth = "Standard" | "Wide";
+
+export type ClutchType = "Hydraulic" | "Cable";
+
+export type DiagPortType = "Gray 6-Pin (CAN-bus)" | "Red 6-Pin (Euro-5 CAN-bus)";
+
+export type DashSystemType = "Classic CAN-bus / Softail" | "Skyline OS (12.3\" TFT)";
+
+export type ProjectCategory =
+  | "Engine & Power"
+  | "Exhaust & Tune"
+  | "Maintenance"
+  | "Controls & Chassis";
+
+export type ThreadlockerType =
+  | "None"
+  | "Blue 243"
+  | "Red 262"
+  | "Pipe Sealant"
+  | "Anti-Seize";
+
+export type BoltStatus = "in-bike" | "on-box" | "finger-tight" | "torqued";
+
+export type AppTab = "projects" | "fluids" | "engines" | "torque" | "dtc";
+
+export interface EngineVariant {
+  id: string;
+  name: string;
+  shortName: string;
+  displacement: Displacement;
+  cc: number;
+  boreIn: string;
+  strokeIn: string;
+  compressionRatio: string;
+  years: string;
+  chassisFamilies: ChassisFamily[];
+  cooling: CoolingType;
+  primaryWidth: PrimaryWidth;
+  vvt: boolean;
+  exampleModels: string;
+  notes: string;
+}
+
+export interface FluidCapacities {
+  engineOilRefillQt: string;
+  engineOilDryQt: string;
+  engineOilSpec: string;
+  transmissionRefillOz: string;
+  transmissionDryOz: string;
+  transmissionSpec: string;
+  primaryRefillOz: string;
+  primaryDryOz: string;
+  primarySpec: string;
+  coolantQt: string | null;
+  coolantSpec: string | null;
+  brakeFluidSpec: string;
+  hydraulicClutchFluid: string | null;
+  forkOilNote: string;
+}
+
+export interface ServiceParts {
+  oilFilterBlack: string;
+  oilFilterChrome: string;
+  drainPlugORing: string;
+  derbyGasketNote: string;
+  sparkPlugRef: string;
+  sparkPlugCount: number;
+  sparkPlugGapIn: string;
+  rearAxleTorqueNote: string;
+}
+
+export interface BikeModel {
+  id: string;
+  name: string;
+  modelCode: string;
+  yearRange: string;
+  yearStart: number;
+  yearEnd: number;
+  engineId: string;
+  displacement: Displacement;
+  chassisFamily: ChassisFamily;
+  cooling: CoolingType;
+  primaryWidth: PrimaryWidth;
+  clutchType: ClutchType;
+  diagPort: DiagPortType;
+  dashSystem: DashSystemType;
+  tireSizeFront: string;
+  tireSizeRear: string;
+  tirePsiCold: string;
+  fluids: FluidCapacities;
+  parts: ServiceParts;
+  bulletinIds: string[];
+  notes: string;
+}
+
+export interface ServiceBulletin {
+  id: string;
+  code: string;
+  title: string;
+  date: string;
+  severity: "warning" | "info" | "critical";
+  appliesSummary: string;
+  details: string;
+}
+
+export interface TorqueStage {
+  label?: string;
+  baseUnit?: "ft-lbs" | "in-lbs";
+  min?: number;
+  max?: number;
+  action?: string;
+}
+
+export interface BoltTorqueSpec {
+  baseUnit: "ft-lbs" | "in-lbs";
+  min?: number;
+  max?: number;
+  stages?: TorqueStage[];
+  displayNote?: string;
+  varianceWarning?: string;
+}
+
+export interface BoltSpec {
+  id: string;
+  order: number;
+  group: string;
+  label: string;
+  /** Normalized plate coordinates in [-1, 1] */
+  x: number;
+  y: number;
+  /** Relative shank length 0.5 (short) to 1.8 (long) for 3D rendering */
+  shankRatio: number;
+  shankNote: string;
+  socket: string;
+  threadlocker: ThreadlockerType;
+  oneTimeUse?: boolean;
+  leftHandThread?: boolean;
+  torque: BoltTorqueSpec;
+  warning?: string;
+}
+
+export interface PlateFeature {
+  type: "circle" | "ring" | "rect" | "slot" | "arc" | "tube";
+  x: number;
+  y: number;
+  r?: number;
+  rInner?: number;
+  w?: number;
+  h?: number;
+  angle?: number;
+  label?: string;
+  accent?: "bore" | "machined" | "copper" | "warning" | "dark";
+}
+
+export interface PlateLayout {
+  shape:
+    | "cam-plate"
+    | "intake-manifold"
+    | "primary-cover"
+    | "clutch-hub"
+    | "cylinder-head"
+    | "exhaust-header"
+    | "oil-pan-derby"
+    | "battery-tray"
+    | "spark-head"
+    | "coolant-pump"
+    | "clutch-perch"
+    | "rear-swingarm"
+    | "drive-sprocket"
+    | "wheel-hub"
+    | "riser-clamp"
+    | "brake-rotor"
+    | "fork-triple"
+    | "steering-neck"
+    | "shock-mount"
+    | "switch-housing";
+  title: string;
+  subtitle: string;
+  aspect: number; // width / height ratio
+  plateDepth: number; // 0.14 to 0.28
+  outline: Array<[number, number]>; // polygon vertices in [-1, 1]
+  features: PlateFeature[];
+  bolts: BoltSpec[];
+}
+
+export interface ProjectBanner {
+  severity: "critical" | "warning" | "info";
+  title: string;
+  body: string;
+  dynamicRule?: "coolant-check" | "clutch-hydraulic-check" | "trike-fallaway-check" | "rear-shock-family";
+}
+
+export interface ProjectPartItem {
+  name: string;
+  specOrPart: string;
+  bikeAwareKey?:
+    | "oilFilter"
+    | "engineOil"
+    | "transmissionOil"
+    | "primaryOil"
+    | "coolant"
+    | "sparkPlugs"
+    | "drainORings"
+    | "brakeFluid"
+    | "hydraulicClutch";
+  note?: string;
+}
+
+export interface DiyProject {
+  id: string;
+  number: number;
+  title: string;
+  shortTitle: string;
+  category: ProjectCategory;
+  difficulty: "Beginner" | "Intermediate" | "Advanced";
+  estTime: string;
+  summary: string;
+  banner?: ProjectBanner;
+  specialWidget?: "multimeter-table" | "dot-decoder";
+  tools: string[];
+  parts: ProjectPartItem[];
+  tips: string[];
+  steps: string[];
+  plate: PlateLayout;
+}
+
+export interface DtcEntry {
+  code: string;
+  module: "ECM" | "BCM" | "ABS" | "SPDO" | "RAD";
+  title: string;
+  likelyCauses: string[];
+  quickChecks: string[];
+}
+
+export interface ProjectProgressState {
+  bolts: Record<string, BoltStatus>;
+  tools: Record<string, boolean>;
+  steps: Record<string, boolean>;
+}

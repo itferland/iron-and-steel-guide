@@ -1,0 +1,158 @@
+[
+  {
+    "id": "efi-tuner-wideband-o2",
+    "number": 6,
+    "title": "EFI Tuner & Wideband O2 Setup",
+    "shortTitle": "EFI Tuner & O2",
+    "category": "Exhaust & Tune",
+    "difficulty": "Intermediate",
+    "estTime": "1–3 hrs",
+    "summary": "Safe ECU map backup, battery-tender flashing, 2017–2020 gray vs 2021+ red diagnostic port identification, and 18 mm wideband O2 bung placement & torque.",
+    "banner": {
+      "severity": "critical",
+      "title": "CRITICAL O2 BUNG GOTCHA: Stock M8 Pipes = 12 mm vs Wideband Kits = 18 mm!",
+      "body": "Stock M8 head pipes have SMALL 12 mm narrowband O2 bungs, while wideband auto-tune kits (ThunderMax, Dynojet Target Tune / Auto-Tune) require BIGGER 18 mm × 1.5 bungs! You MUST either install dual-bung head pipes OR weld 18 mm × 1.5 bungs 3–5\" below the exhaust head flange angled ABOVE horizontal (9:00–3:00 clock position) so condensation drains away from the ceramic sensor element!"
+    },
+    "tools": [
+      "Smart battery tender (CONNECTED during every ECU flash!)",
+      "22 mm (7/8\") O2 sensor wrench / crowfoot (18 mm wideband) & 14 mm / 17 mm wrench (12 mm stock)",
+      "Foot-pound torque wrench (20–60 ft-lbs)",
+      "Flash tuner + correct diag cable (Gray 6-pin for '17–'20 OR Red Euro-5 6-pin for '21+)",
+      "Nickel high-temp anti-seize (THREADS ONLY!)"
+    ],
+    "parts": [
+      {
+        "name": "Flash Tuner / Wideband Module",
+        "specOrPart": "Power Vision / Target Tune / TTS / ThunderMax — confirm '17–'20 vs '21+ cable!"
+      },
+      {
+        "name": "Dual-Bung Head Pipe OR Weld-In 18 mm × 1.5 Bungs (×2)",
+        "specOrPart": "Weld 3–5\" below head flange, angled ABOVE horizontal (9:00–3:00)"
+      },
+      {
+        "name": "12 mm or 18 mm O2 Bung Plugs (for unused ports)",
+        "specOrPart": "Copper crush washer + anti-seize on threads"
+      }
+    ],
+    "tips": [
+      "Check your bike's diagnostic connector before ordering a tuner: 2017–2020 M8s use the GRAY 6-pin CAN-bus port; 2021–2026 M8s use the RED Euro-5 6-pin port.",
+      "ALWAYS keep a battery tender hooked up during flashing and keep the bike's headlight/accessories low — a voltage drop mid-write can brick the ECM.",
+      "Back up and save your ORIGINAL stock OEM calibration map to a PC/cloud folder before flashing any aftermarket map.",
+      "Apply a tiny dab of nickel anti-seize to the O2 sensor THREADS ONLY — getting anti-seize on the louvered sensor tip ruins the O2 sensor immediately!",
+      "Route front & rear O2 cables well clear of the hot header pipes and verify front vs rear connectors are NOT swapped."
+    ],
+    "steps": [
+      "Confirm your bike's 6-pin diagnostic connector (2017–2020 Gray vs 2021+ Red Euro-5) under the left side cover.",
+      "Verify exhaust O2 bungs: if installing a wideband kit (ThunderMax / Dynojet Target Tune / Auto-Tune), confirm 18 mm × 1.5 bungs are installed 3–5\" below the head flanges and angled ABOVE horizontal (9:00–3:00) so moisture drains out.",
+      "Plug any unused 12 mm narrowband bungs with copper crush washers and a touch of anti-seize (18–22 ft-lbs).",
+      "Apply nickel anti-seize sparingly to O2 sensor threads ONLY (keep tip spotless). Thread sensors in by hand, then torque O2 sensors to 31–44 ft-lbs (confirm sensor maker spec).",
+      "Plug front O2 into the front harness lead and rear O2 into the rear lead; zip-tie slack cleanly away from exhaust heat.",
+      "Connect a smart battery tender to the battery tender lead so voltage stays >= 12.8V throughout flashing.",
+      "Connect your tuner to the 6-pin diag port, turn Ignition ON & RUN switch ON (headlight off if possible), and BACK UP your stock OEM map first.",
+      "Flash the matching base map for your exact displacement, cam, intake, and exhaust. Wait for the full key-off countdown before disconnecting.",
+      "Start engine, check for zero O2/intake DTCs (P0131/P0134/P0151/P0154), and run Auto-Tune / road-log sessions as instructed."
+    ],
+    "plate": {
+      "shape": "exhaust-header",
+      "title": "Dual-Bung M8 Head Pipes & Wideband O2",
+      "subtitle": "18 mm Wideband (3–5\" Below Flange, Above Horizontal) + 12 mm Plugs",
+      "aspect": 1.45,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.86, -0.62], [-0.36, -0.62], [0.18, -0.2], [0.84, -0.2],
+        [0.84, 0.25], [0.15, 0.25], [-0.32, 0.62], [-0.86, 0.62],
+        [-0.86, 0.18], [-0.46, 0.18], [-0.2, 0.0], [-0.46, -0.18], [-0.86, -0.18]
+      ],
+      "features": [
+        { "type": "circle", "x": -0.76, "y": -0.4, "r": 0.14, "label": "FRONT PORT", "accent": "bore" },
+        { "type": "circle", "x": -0.76, "y": 0.4, "r": 0.14, "label": "REAR PORT", "accent": "bore" },
+        { "type": "rect", "x": 0.5, "y": 0.02, "w": 0.48, "h": 0.22, "label": "COLLECTOR", "accent": "machined" },
+        { "type": "arc", "x": -0.3, "y": -0.4, "r": 0.14, "label": "9:00-3:00", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "o2-wb-front", "order": 1, "group": "18 mm Wideband O2", "label": "Front 18 mm Wideband O2", "x": -0.34, "y": -0.44, "shankRatio": 1.15, "shankNote": "18 mm × 1.5 sensor (3–5\" from flange)", "socket": "22 mm (7/8\") O2", "threadlocker": "Anti-Seize", "torque": { "baseUnit": "ft-lbs", "min": 31, "max": 44, "varianceWarning": "Anti-seize on threads ONLY — never touch sensor tip!" }, "warning": "Bung MUST be angled ABOVE horizontal (9:00–3:00)!" },
+        { "id": "o2-wb-rear", "order": 2, "group": "18 mm Wideband O2", "label": "Rear 18 mm Wideband O2", "x": -0.34, "y": 0.44, "shankRatio": 1.15, "shankNote": "18 mm × 1.5 sensor (3–5\" from flange)", "socket": "22 mm (7/8\") O2", "threadlocker": "Anti-Seize", "torque": { "baseUnit": "ft-lbs", "min": 31, "max": 44 }, "warning": "Verify front vs rear harness plugs are NOT swapped!" },
+        { "id": "o2-nb-front", "order": 3, "group": "12 mm Narrowband Port", "label": "Front 12 mm Sensor / Plug", "x": 0.08, "y": -0.14, "shankRatio": 0.75, "shankNote": "12 mm stock sensor or block-off plug", "socket": "14 mm / 17 mm", "threadlocker": "Anti-Seize", "torque": { "baseUnit": "ft-lbs", "min": 18, "max": 22, "displayNote": "OEM 12 mm sensor/plug spec; verify kit" } },
+        { "id": "o2-nb-rear", "order": 4, "group": "12 mm Narrowband Port", "label": "Rear 12 mm Sensor / Plug", "x": 0.08, "y": 0.18, "shankRatio": 0.75, "shankNote": "12 mm stock sensor or block-off plug", "socket": "14 mm / 17 mm", "threadlocker": "Anti-Seize", "torque": { "baseUnit": "ft-lbs", "min": 18, "max": 22 } },
+        { "id": "o2-clamp-col", "order": 5, "group": "Collector Clamp", "label": "Collector Clamp Bolt", "x": 0.64, "y": 0.02, "shankRatio": 1.0, "shankNote": "Exhaust band clamp", "socket": "9/16\" Deep", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 38, "max": 43 } }
+      ]
+    }
+  },
+  {
+    "id": "exhaust-header-upgrade",
+    "number": 7,
+    "title": "Exhaust & Header Upgrade",
+    "shortTitle": "Exhaust & Header",
+    "category": "Exhaust & Tune",
+    "difficulty": "Beginner",
+    "estTime": "1.5–3 hrs",
+    "summary": "Install slip-ons or a full 2-into-1 / 2-into-1-into-2 header with new crush gaskets, tension-free clamp alignment, alternating flange nut torque, and clean chrome prep.",
+    "tools": [
+      "1/2\" deep socket with 6\" extension & swivel (exhaust flange nuts)",
+      "9/16\" deep socket (Torca muffler clamps)",
+      "Inch-pound torque wrench (flange nuts 100–120 in-lbs!) & Foot-pound wrench",
+      "Snap-ring pliers (transferring retaining rings & flanges to new header)",
+      "Pick tool (removing old crushed exhaust port gaskets)",
+      "Isopropyl alcohol & clean microfiber towels (wipe fingerprints BEFORE heat cycle!)"
+    ],
+    "parts": [
+      {
+        "name": "NEW Exhaust Port Crush Gaskets (×2)",
+        "specOrPart": "Flat-style (Screamin' Eagle 17048-98) or OEM tapered per header maker"
+      },
+      {
+        "name": "NEW Torca Muffler Clamps (×2) & Exhaust Flange Nuts (×4 optional)",
+        "specOrPart": "OEM Torca clamps are officially one-time-use"
+      },
+      {
+        "name": "Anti-Seize (O2 threads only) & Blue 243 (mounting brackets)",
+        "specOrPart": "Check O2 bung size (12 mm vs 18 mm) before bolting on!"
+      }
+    ],
+    "tips": [
+      "ALWAYS dig out the old crushed exhaust gaskets from the cylinder head ports — stacking a new gasket over an old flattened one causes immediate exhaust leaks and stud breakage.",
+      "Leave ALL flange nuts, transmission bracket bolts, and muffler clamps LOOSE until the entire exhaust sits completely relaxed and tension-free.",
+      "Tighten the 2 flange nuts on each head port ALTERNATING evenly to 100–120 in-lbs (8.3–10 ft-lbs) so the flange stays dead-square — over-tightening snaps cylinder head studs!",
+      "Wipe EVERY inch of chrome or brushed stainless with isopropyl alcohol before starting the engine — greasy fingerprints bake permanently into the finish on the first heat cycle!"
+    ],
+    "steps": [
+      "Let the exhaust cool completely. Unplug front and rear O2 sensor connectors and remove saddlebags / heat shields.",
+      "Loosen muffler clamps, rear hanger bolts, transmission support bracket, and the 4 exhaust port flange nuts; remove old exhaust.",
+      "Carefully pick out the old exhaust port crush gaskets from both cylinder heads and inspect all 4 head studs.",
+      "Press NEW exhaust port gaskets squarely into the front and rear ports. Transfer flanges & snap rings onto the new header if required.",
+      "Install O2 sensors into the new header (anti-seize on threads ONLY, 18–22 ft-lbs for 12 mm or 31–44 ft-lbs for 18 mm wideband).",
+      "Hang the new header, transmission bracket, crossover/mufflers, and rear hanger bolts LOOSELY — do not tighten anything yet!",
+      "Verify the entire system sits relaxed with good clearance to floorboards, oil lines, and frame.",
+      "Torque the 4 exhaust port flange nuts alternating top/bottom evenly in two passes to 100–120 in-lbs (do NOT exceed!).",
+      "Torque transmission/crossover support brackets (16–20 ft-lbs), rear muffler hanger bolts (15–18 ft-lbs), and Torca muffler clamps (38–43 ft-lbs).",
+      "Install heat shields, wipe ALL chrome/stainless surfaces spotless with isopropyl alcohol, start engine, check for leaks, and re-check flange nuts after 100 miles."
+    ],
+    "plate": {
+      "shape": "exhaust-header",
+      "title": "Exhaust Flanges, Brackets & Clamps",
+      "subtitle": "Alternate Flange Nuts (100–120 in-lbs) — Leave All Loose Until Aligned!",
+      "aspect": 1.45,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.86, -0.65], [-0.34, -0.65], [0.22, -0.24], [0.88, -0.24],
+        [0.88, 0.24], [0.22, 0.24], [-0.34, 0.65], [-0.86, 0.65]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.64, "y": -0.36, "r": 0.18, "rInner": 0.11, "label": "FRONT PORT", "accent": "bore" },
+        { "type": "ring", "x": -0.64, "y": 0.36, "r": 0.18, "rInner": 0.11, "label": "REAR PORT", "accent": "bore" },
+        { "type": "rect", "x": 0.12, "y": 0.0, "w": 0.26, "h": 0.22, "label": "TRANS BRKT", "accent": "machined" },
+        { "type": "rect", "x": 0.64, "y": 0.0, "w": 0.32, "h": 0.18, "label": "MUFFLER", "accent": "dark" }
+      ],
+      "bolts": [
+        { "id": "exh-ff-top", "order": 1, "group": "Front Port Flange", "label": "Front Upper Flange Nut", "x": -0.64, "y": -0.58, "shankRatio": 0.65, "shankNote": "5/16-24 locknut on head stud", "socket": "1/2\" Deep", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 100, "max": 120 }, "warning": "Alternate top & bottom evenly! Over-torquing snaps head studs." },
+        { "id": "exh-ff-bot", "order": 2, "group": "Front Port Flange", "label": "Front Lower Flange Nut", "x": -0.64, "y": -0.14, "shankRatio": 0.65, "shankNote": "5/16-24 locknut on head stud", "socket": "1/2\" Deep", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 100, "max": 120 } },
+        { "id": "exh-rf-top", "order": 3, "group": "Rear Port Flange", "label": "Rear Upper Flange Nut", "x": -0.64, "y": 0.14, "shankRatio": 0.65, "shankNote": "5/16-24 locknut on head stud", "socket": "1/2\" Deep", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 100, "max": 120 } },
+        { "id": "exh-rf-bot", "order": 4, "group": "Rear Port Flange", "label": "Rear Lower Flange Nut", "x": -0.64, "y": 0.58, "shankRatio": 0.65, "shankNote": "5/16-24 locknut on head stud", "socket": "1/2\" Deep", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 100, "max": 120 } },
+        { "id": "exh-trans-1", "order": 5, "group": "Trans Support Bracket", "label": "Trans Bracket Upper", "x": 0.12, "y": -0.18, "shankRatio": 1.0, "shankNote": "5/16\" bracket bolt", "socket": "1/2\" / 1/4\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 16, "max": 20 } },
+        { "id": "exh-trans-2", "order": 6, "group": "Trans Support Bracket", "label": "Trans Bracket Lower", "x": 0.12, "y": 0.18, "shankRatio": 1.0, "shankNote": "5/16\" bracket bolt", "socket": "1/2\" / 1/4\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 16, "max": 20 } },
+        { "id": "exh-torca", "order": 7, "group": "Muffler Clamps", "label": "Torca Muffler Clamp", "x": 0.48, "y": 0.0, "shankRatio": 1.15, "shankNote": "NEW Torca clamp nut", "socket": "9/16\" Deep", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 38, "max": 43 } },
+        { "id": "exh-hanger", "order": 8, "group": "Rear Muffler Hanger", "label": "Rear Hanger Bolts (×2)", "x": 0.78, "y": 0.0, "shankRatio": 0.85, "shankNote": "5/16\" hanger bolts", "socket": "1/2\" Hex", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 15, "max": 18 } }
+      ]
+    }
+  }
+]

@@ -1,0 +1,454 @@
+[
+  {
+    "id": "cam-pushrod-upgrade",
+    "number": 1,
+    "title": "Cam & Pushrod Upgrade",
+    "shortTitle": "Cam & Pushrods",
+    "category": "Engine & Power",
+    "difficulty": "Advanced",
+    "estTime": "4–7 hrs",
+    "summary": "Complete M8 cam chest teardown, crankshaft runout check, oil pump alignment, lifter & adjustable pushrod install, and perimeter cam cover torque sequence.",
+    "banner": {
+      "severity": "warning",
+      "title": "Check Crankshaft Runout & CVO 121 VVT Compatibility First",
+      "body": "Measure pinion shaft runout with a dial indicator before buying/installing gear-drive or billet components: H-D OEM limit <= 0.005\" (Feuling / performance billet plate recommendation <= 0.003\"). Note: 2023–2026 CVO 121 VVT models use a hydraulic cam phaser requiring VVT-specific procedures or a VVT-delete kit."
+    },
+    "tools": [
+      "Dial indicator & magnetic base (crank runout check)",
+      "3/16\" Allen, 5/16\" & 3/8\" 12-pt/hex sockets, T25/T27 Torx",
+      "Inch-pound torque wrench (20–150 in-lbs) & Foot-pound wrench (10–60 ft-lbs)",
+      "Inner cam bearing puller & installer tool (M8 specific — upgrade to Torrington/Koyo B-168)",
+      "Cam/crank sprocket locking tool",
+      "Heavy-duty bolt cutters (if cutting stock solid pushrods) & pushrod adjustment wrenches",
+      "Clean lint-free shop rags (to pack tappet bores!)",
+      "Assembly lube, Blue Loctite 243, Red Loctite 262"
+    ],
+    "parts": [
+      {
+        "name": "Engine Oil & Filter (drain & refill after job)",
+        "specOrPart": "20W-50 + 62700296A / 62700297A",
+        "bikeAwareKey": "oilFilter"
+      },
+      {
+        "name": "NEW Pinion (Crankshaft) Sprocket Bolt",
+        "specOrPart": "H-D P/N 1038 (ONE-TIME-USE — never reuse!)"
+      },
+      {
+        "name": "Cam Chest Gasket & O-Ring Kit",
+        "specOrPart": "Cam cover gasket, oil pump scavenge/feed O-rings, tappet cover gaskets, pushrod tube O-rings"
+      },
+      {
+        "name": "Upgraded Inner Cam Bearing",
+        "specOrPart": "Full-complement Koyo / Torrington B-168 (replace stock caged bearing)"
+      },
+      {
+        "name": "Aftermarket Cam, Lifters, Adjustable Pushrods & Cam Sprocket Bolt",
+        "specOrPart": "Match kit to displacement (107/114/117/121) & verify upgraded 8-lobe oil pump on '17–'19 M8s"
+      }
+    ],
+    "tips": [
+      "Stuff clean shop rags tightly around the tappet bores BEFORE pulling lifters or cutting pushrods — one dropped clip or bolt means splitting the cases.",
+      "Align oil pump inner gerotor flats VERTICALLY with the pinion shaft flats before sliding the pump on — never force it.",
+      "Install hydraulic lifters with their oil feed holes FACING EACH OTHER inside the tappet cuffs.",
+      "Press lifters firmly down onto the cam base circle and let each cylinder's lifters bleed down (until adjusted pushrods spin freely by finger) BEFORE rotating the engine to the next cylinder!",
+      "Center the oil pump carefully: rotate engine twice while bolts are finger-tight, then torque in 3 crisscross stages: 40 -> 80 -> 120 in-lbs."
+    ],
+    "steps": [
+      "Disconnect negative battery cable, remove spark plugs (4 plugs!) so engine spins effortlessly, and drain engine oil.",
+      "Remove exhaust header (or loosen/drop per clearance) and remove right-side floorboard/brake linkage to clear the cam cover.",
+      "Remove pushrod clips, collapse tubes, and either pull rocker boxes to remove stock pushrods OR bring each cylinder to TDC compression (both lifters on base circle) and cut stock pushrods with bolt cutters.",
+      "Pack clean shop rags around the tappet bores. Remove tappet covers, lifter cuffs, and lifters. Note lifter orientation.",
+      "Remove the 10 cam cover bolts and place each bolt into its matching slot on the Digital Pizza Box (note varying shank lengths!).",
+      "Use a cam/crank sprocket locking tool to remove the pinion bolt (1038) and cam sprocket bolt, then slide off the sprockets, chain, and hydraulic tensioner.",
+      "Remove cam support plate bolts and oil pump bolts; pull the cam plate & oil pump cleanly and check pinion shaft runout (<=0.005\" OEM / <=0.003\" Feuling).",
+      "Pull the stock inner cam bearing and press in a full-complement B-168 bearing with lettering facing outward, lubed with assembly lube.",
+      "Install the new cam with assembly lube, replace all oil pump O-rings, align gerotor flats VERTICALLY on crank flats, and install oil pump + cam support plate.",
+      "Center the oil pump: snug the 4 oil pump bolts finger-tight, rotate crankshaft 2 full turns, then torque crisscross in 3 stages: 40 -> 80 -> 120 in-lbs. Torque cam support plate bolts 90–120 in-lbs crisscross.",
+      "Align timing dots (cam sprocket dot to crank sprocket dot), install chain & tensioner, apply Red 262 to NEW pinion bolt 1038 (15 ft-lbs -> back off 1 turn -> 24 ft-lbs) and cam sprocket bolt (34 ft-lbs).",
+      "Install new pre-lubed lifters with oil holes FACING EACH OTHER, reinstall cuffs (90–120 in-lbs), and install cam cover with new gasket (120 in-lbs perimeter sequence).",
+      "Install adjustable pushrods on base circle per pushrod manufacturer turns (e.g., 3.5–4 turns / 24 flats), wait 15–20 min for lifters to bleed down until pushrods spin freely before rotating to the other cylinder.",
+      "Reassemble exhaust, tank, 4 spark plugs, fill oil, flash matching cam calibration map, and verify immediate oil pressure on first startup."
+    ],
+    "plate": {
+      "shape": "cam-plate",
+      "title": "M8 Cam Chest, Oil Pump & Cover",
+      "subtitle": "10 Perimeter Cover Bolts + 4 Oil Pump + 2 Sprocket + 4 Support Plate",
+      "aspect": 1.25,
+      "plateDepth": 0.22,
+      "outline": [
+        [-0.86, -0.45], [-0.55, -0.82], [0.15, -0.86], [0.72, -0.58],
+        [0.88, -0.05], [0.76, 0.56], [0.22, 0.84], [-0.48, 0.78], [-0.88, 0.32]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.22, "y": 0.08, "r": 0.24, "rInner": 0.11, "label": "CRANK / PUMP", "accent": "bore" },
+        { "type": "ring", "x": 0.34, "y": -0.06, "r": 0.2, "rInner": 0.09, "label": "CAM BORE", "accent": "bore" },
+        { "type": "slot", "x": 0.08, "y": 0.44, "w": 0.34, "h": 0.12, "label": "TENSIONER", "accent": "machined" },
+        { "type": "circle", "x": 0.48, "y": -0.48, "r": 0.09, "label": "TAPPETS", "accent": "dark" }
+      ],
+      "bolts": [
+        { "id": "cam-op-1", "order": 1, "group": "Oil Pump (3-Stage)", "label": "Oil Pump Upper-Left", "x": -0.38, "y": -0.1, "shankRatio": 1.25, "shankNote": "Long 1/4-20 SHCS", "socket": "3/16\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "stages": [{ "label": "Stage 1", "min": 40, "max": 40 }, { "label": "Stage 2", "min": 80, "max": 80 }, { "label": "Final", "min": 120, "max": 120 }], "displayNote": "Crisscross after crank-rotation centering" }, "warning": "Rotate crank 2 turns while finger-tight before Stage 1!" },
+        { "id": "cam-op-2", "order": 2, "group": "Oil Pump (3-Stage)", "label": "Oil Pump Lower-Right", "x": -0.04, "y": 0.26, "shankRatio": 1.25, "shankNote": "Long 1/4-20 SHCS", "socket": "3/16\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "stages": [{ "label": "Stage 1", "min": 40, "max": 40 }, { "label": "Stage 2", "min": 80, "max": 80 }, { "label": "Final", "min": 120, "max": 120 }] } },
+        { "id": "cam-op-3", "order": 3, "group": "Oil Pump (3-Stage)", "label": "Oil Pump Upper-Right", "x": -0.04, "y": -0.1, "shankRatio": 1.25, "shankNote": "Long 1/4-20 SHCS", "socket": "3/16\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "stages": [{ "label": "Stage 1", "min": 40, "max": 40 }, { "label": "Stage 2", "min": 80, "max": 80 }, { "label": "Final", "min": 120, "max": 120 }] } },
+        { "id": "cam-op-4", "order": 4, "group": "Oil Pump (3-Stage)", "label": "Oil Pump Lower-Left", "x": -0.38, "y": 0.26, "shankRatio": 1.25, "shankNote": "Long 1/4-20 SHCS", "socket": "3/16\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "stages": [{ "label": "Stage 1", "min": 40, "max": 40 }, { "label": "Stage 2", "min": 80, "max": 80 }, { "label": "Final", "min": 120, "max": 120 }] } },
+        { "id": "cam-plate-1", "order": 5, "group": "Cam Support Plate", "label": "Plate Top-Center", "x": 0.1, "y": -0.44, "shankRatio": 1.0, "shankNote": "Medium 1/4-20 SHCS", "socket": "3/16\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-plate-2", "order": 6, "group": "Cam Support Plate", "label": "Plate Lower-Right", "x": 0.44, "y": 0.28, "shankRatio": 1.0, "shankNote": "Medium 1/4-20 SHCS", "socket": "3/16\" Allen", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-pinion", "order": 7, "group": "Sprocket Drive", "label": "Pinion Bolt (P/N 1038)", "x": -0.22, "y": 0.08, "shankRatio": 1.15, "shankNote": "NEW flanged bolt w/ heavy washer", "socket": "1/2\" Hex", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Seat", "min": 15, "max": 15 }, { "action": "Back off 1 full turn" }, { "label": "Final", "min": 24, "max": 24 }] }, "warning": "ONE-TIME-USE P/N 1038! Lock sprockets before torquing." },
+        { "id": "cam-sprocket", "order": 8, "group": "Sprocket Drive", "label": "Cam Sprocket Bolt", "x": 0.34, "y": -0.06, "shankRatio": 1.15, "shankNote": "Flanged bolt w/ thick washer", "socket": "9/16\" Hex", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 34, "max": 34 }, "warning": "Verify timing dots aligned directly across before final torque!" },
+        { "id": "cam-cov-1", "order": 9, "group": "Cam Cover Perimeter", "label": "Cover Top-Center", "x": 0.06, "y": -0.76, "shankRatio": 0.9, "shankNote": "Standard cover bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120, "displayNote": "Target 120 in-lbs perimeter star" } },
+        { "id": "cam-cov-2", "order": 10, "group": "Cam Cover Perimeter", "label": "Cover Bottom-Center", "x": 0.12, "y": 0.74, "shankRatio": 0.9, "shankNote": "Standard cover bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-cov-3", "order": 11, "group": "Cam Cover Perimeter", "label": "Cover Front-Mid", "x": -0.76, "y": -0.06, "shankRatio": 1.15, "shankNote": "Longer cover bolt — check depth!", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-cov-4", "order": 12, "group": "Cam Cover Perimeter", "label": "Cover Rear-Mid", "x": 0.76, "y": -0.04, "shankRatio": 0.9, "shankNote": "Standard cover bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-cov-5", "order": 13, "group": "Cam Cover Perimeter", "label": "Cover Upper-Front", "x": -0.56, "y": -0.62, "shankRatio": 1.15, "shankNote": "Longer front cover bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-cov-6", "order": 14, "group": "Cam Cover Perimeter", "label": "Cover Lower-Rear", "x": 0.62, "y": 0.48, "shankRatio": 0.9, "shankNote": "Standard cover bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-cov-7", "order": 15, "group": "Cam Cover Perimeter", "label": "Cover Upper-Rear", "x": 0.6, "y": -0.52, "shankRatio": 0.9, "shankNote": "Standard cover bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cam-cov-8", "order": 16, "group": "Cam Cover Perimeter", "label": "Cover Lower-Front", "x": -0.64, "y": 0.46, "shankRatio": 1.15, "shankNote": "Longer lower-front bolt", "socket": "3/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } }
+      ]
+    }
+  },
+  {
+    "id": "throttle-body-intake",
+    "number": 2,
+    "title": "Throttle Body & Intake Manifold",
+    "shortTitle": "Throttle Body & Intake",
+    "category": "Engine & Power",
+    "difficulty": "Intermediate",
+    "estTime": "2–3.5 hrs",
+    "summary": "Upgrade the warped stock composite M8 manifold to a cast aluminum intake or 58–64 mm throttle body with leak-free flange alignment and backing plate sequence.",
+    "banner": {
+      "severity": "warning",
+      "title": "Mount Manifold LOOSELY First & Flash Matching Tune",
+      "body": "Never tighten intake manifold flanges before bolting the throttle body and air cleaner backing plate together, or you will distort the seals and trigger P0131/P0151 lean codes. Upgraded throttle bodies/injectors require a matching EFI calibration."
+    },
+    "tools": [
+      "1/4\" ball-end hex & stubby ratchet (tight space behind rear flange)",
+      "T27 Torx, 3/16\" & 5/16\" Allen sockets",
+      "Inch-pound torque wrench (40–250 in-lbs)",
+      "Clean pick (O-ring removal) & throttle body cleaner",
+      "Silicone grease / light engine oil (for manifold & injector O-rings)"
+    ],
+    "parts": [
+      {
+        "name": "Cast Aluminum Intake Manifold / Upgraded Throttle Body",
+        "specOrPart": "Replaces stock composite M8 manifold prone to heat warping"
+      },
+      {
+        "name": "NEW Intake Manifold Flange Seals (×2) & Throttle Body O-Ring",
+        "specOrPart": "Never reuse compressed intake seals"
+      },
+      {
+        "name": "NEW Injector O-Rings & Breather Bolt O-Rings",
+        "specOrPart": "Lube lightly with engine oil before pressing injectors in"
+      }
+    ],
+    "tips": [
+      "Always leave the 4 intake manifold flange bolts LOOSE until the fuel rail, throttle body, and air cleaner backing plate are all aligned.",
+      "Torque the 3 throttle body backing-plate screws (8–10 ft-lbs) BEFORE torquing the 2 cylinder head breather bolts (18 ft-lbs) so the backing plate pulls flush without stressing the throttle body.",
+      "After first startup, scan for P0131 / P0151 (front/rear O2 lean) or P0108 (high MAP) — classic signs of a pinched intake O-ring.",
+      "Verify TMAP sensor plug and 6-pin induction module plug click firmly locked."
+    ],
+    "steps": [
+      "Pull main fuse or disconnect negative battery terminal. Relieve fuel pressure (unplug fuel pump / run till stall) and remove fuel tank.",
+      "Remove air cleaner assembly, breather bolts, and backing plate. Unplug TMAP sensor, 6-pin throttle actuator, and both fuel injectors.",
+      "Remove fuel rail retaining bolts and lift out fuel rail + injectors as one unit.",
+      "Unbolt the 4 intake manifold flange bolts (ball-end 1/4\" Allen helps on tight inner bolts) and slide out throttle body + manifold.",
+      "Clean cylinder head intake mating faces thoroughly with brake/throttle cleaner; inspect studs and threads.",
+      "Install NEW flange seals onto the new aluminum manifold and mount the manifold LOOSELY to the cylinder heads (finger-tight only!).",
+      "Lubricate injector O-rings lightly, seat fuel rail & injectors cleanly into the manifold, and snug fuel rail bolts (60–84 in-lbs).",
+      "Mate throttle body to manifold with new seal, then install air cleaner backing plate: torque the 3 TB backing screws to 8–10 ft-lbs FIRST, THEN torque the 2 breather bolts to 18 ft-lbs.",
+      "With everything aligned square, torque the 4 intake manifold flange bolts evenly to 8–10 ft-lbs (96–120 in-lbs).",
+      "Reconnect TMAP, injectors, and 6-pin TB harness, reinstall tank & air cleaner, flash matching tune, and verify zero P0131/P0151 lean codes."
+    ],
+    "plate": {
+      "shape": "intake-manifold",
+      "title": "M8 Intake Manifold & TB Backing Plate",
+      "subtitle": "3 TB Screws (First) -> 2 Breather Bolts -> 4 Manifold Flanges",
+      "aspect": 1.35,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.86, -0.35], [-0.45, -0.72], [0.45, -0.72], [0.86, -0.35],
+        [0.86, 0.35], [0.42, 0.68], [-0.42, 0.68], [-0.86, 0.35]
+      ],
+      "features": [
+        { "type": "ring", "x": 0.0, "y": 0.08, "r": 0.32, "rInner": 0.22, "label": "TB BORE", "accent": "bore" },
+        { "type": "circle", "x": -0.62, "y": -0.02, "r": 0.16, "label": "FRONT PORT", "accent": "dark" },
+        { "type": "circle", "x": 0.62, "y": -0.02, "r": 0.16, "label": "REAR PORT", "accent": "dark" },
+        { "type": "rect", "x": 0.0, "y": -0.52, "w": 0.56, "h": 0.12, "label": "FUEL RAIL", "accent": "copper" }
+      ],
+      "bolts": [
+        { "id": "tb-back-1", "order": 1, "group": "TB Backing Plate (FIRST)", "label": "TB Screw Top", "x": 0.0, "y": -0.26, "shankRatio": 0.85, "shankNote": "1/4-20 backing screw", "socket": "3/16\" Allen / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 }, "warning": "Torque all 3 TB backing screws BEFORE the 2 breather bolts!" },
+        { "id": "tb-back-2", "order": 2, "group": "TB Backing Plate (FIRST)", "label": "TB Screw Lower-Left", "x": -0.26, "y": 0.3, "shankRatio": 0.85, "shankNote": "1/4-20 backing screw", "socket": "3/16\" Allen / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 } },
+        { "id": "tb-back-3", "order": 3, "group": "TB Backing Plate (FIRST)", "label": "TB Screw Lower-Right", "x": 0.26, "y": 0.3, "shankRatio": 0.85, "shankNote": "1/4-20 backing screw", "socket": "3/16\" Allen / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 } },
+        { "id": "tb-breath-1", "order": 4, "group": "Breather Bolts (SECOND)", "label": "Front Breather Bolt", "x": -0.44, "y": -0.32, "shankRatio": 1.35, "shankNote": "Hollow breather bolt w/ O-rings", "socket": "5/16\" Allen / 1/2\"", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 18, "max": 18, "varianceWarning": "OEM 18–20 ft-lbs; verify aftermarket air cleaner kit spec (often 12–18 ft-lbs)" } },
+        { "id": "tb-breath-2", "order": 5, "group": "Breather Bolts (SECOND)", "label": "Rear Breather Bolt", "x": 0.44, "y": -0.32, "shankRatio": 1.35, "shankNote": "Hollow breather bolt w/ O-rings", "socket": "5/16\" Allen / 1/2\"", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 18, "max": 18, "varianceWarning": "Verify aftermarket breather bolt torque" } },
+        { "id": "tb-rail-1", "order": 6, "group": "Fuel Rail", "label": "Fuel Rail Left Bolt", "x": -0.24, "y": -0.52, "shankRatio": 0.7, "shankNote": "Short M6 / 1/4\" rail bolt", "socket": "T27 / 3/16\"", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 84 } },
+        { "id": "tb-rail-2", "order": 7, "group": "Fuel Rail", "label": "Fuel Rail Right Bolt", "x": 0.24, "y": -0.52, "shankRatio": 0.7, "shankNote": "Short M6 / 1/4\" rail bolt", "socket": "T27 / 3/16\"", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 84 } },
+        { "id": "tb-flange-1", "order": 8, "group": "Manifold Flanges (LAST)", "label": "Front Upper Flange", "x": -0.74, "y": -0.24, "shankRatio": 1.1, "shankNote": "Flange 1/4-20 SHCS", "socket": "1/4\" Ball Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 }, "warning": "Keep loose until TB & rail are aligned!" },
+        { "id": "tb-flange-2", "order": 9, "group": "Manifold Flanges (LAST)", "label": "Front Lower Flange", "x": -0.74, "y": 0.22, "shankRatio": 1.1, "shankNote": "Flange 1/4-20 SHCS", "socket": "1/4\" Ball Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 } },
+        { "id": "tb-flange-3", "order": 10, "group": "Manifold Flanges (LAST)", "label": "Rear Upper Flange", "x": 0.74, "y": -0.24, "shankRatio": 1.1, "shankNote": "Flange 1/4-20 SHCS", "socket": "1/4\" Ball Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 } },
+        { "id": "tb-flange-4", "order": 11, "group": "Manifold Flanges (LAST)", "label": "Rear Lower Flange", "x": 0.74, "y": 0.22, "shankRatio": 1.1, "shankNote": "Flange 1/4-20 SHCS", "socket": "1/4\" Ball Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 8, "max": 10 } }
+      ]
+    }
+  },
+  {
+    "id": "compensator-primary",
+    "number": 3,
+    "title": "Compensator & Primary Drive",
+    "shortTitle": "Compensator & Primary",
+    "category": "Engine & Power",
+    "difficulty": "Advanced",
+    "estTime": "3–4.5 hrs",
+    "summary": "Full primary chaincase service, upgraded billet compensator ramp install, primary chain tensioner check, and high-torque compensator & LH clutch nut procedure.",
+    "banner": {
+      "severity": "critical",
+      "title": "Disconnect Negative Battery First — LH Clutch Nut & One-Time Comp Bolt!",
+      "body": "Always disconnect the NEGATIVE battery cable before opening the primary (starter jackshaft hazard). The clutch hub mainshaft nut is LEFT-HAND THREAD (turn CLOCKWISE to loosen!). The compensator bolt (P/N 10500031) is ONE-TIME-USE: torque 100 ft-lbs -> back off 1/2 turn -> final 175 ft-lbs."
+    },
+    "tools": [
+      "HD-48219 Primary Drive Locking Wedge (stepped nylon block)",
+      "T70 Torx bit (compensator bolt — verify head on aftermarket kits)",
+      "1-3/16\" deep socket (LH clutch hub mainshaft nut)",
+      "1/2\" heavy-duty torque wrench (up to 200+ ft-lbs) & breaker bar",
+      "T27 Torx & 1/4\" inch-pound torque wrench (outer primary & derby cover)",
+      "Red Loctite 262 & Blue Loctite 243"
+    ],
+    "parts": [
+      {
+        "name": "Primary Chaincase Lubricant",
+        "specOrPart": "Formula+ (30 oz Touring / 36 oz Std Softail / 40 oz Wide Softail)",
+        "bikeAwareKey": "primaryOil"
+      },
+      {
+        "name": "NEW Compensator Bolt",
+        "specOrPart": "H-D P/N 10500031 (ONE-TIME-USE — never reuse!)"
+      },
+      {
+        "name": "NEW Primary Cover Gasket, Derby Gasket & 11105 Drain O-Ring",
+        "specOrPart": "Match Touring vs Softail Std vs Softail Wide primary"
+      },
+      {
+        "name": "Upgraded Compensator Ramp / Spring Pack (optional)",
+        "specOrPart": "Billet steel ramp strongly recommended for Stage II+ torque"
+      }
+    ],
+    "tips": [
+      "Verify primary fluid capacity for YOUR bike: Touring 30 oz, Softail Standard 36 oz, Softail Wide Primary (Fat Boy/Breakout) 40 oz!",
+      "Wedge HD-48219 firmly between the primary chain and sprocket teeth — flip the wedge direction when switching from loosening to tightening.",
+      "Clean compensator crankshaft female threads thoroughly with brake cleaner and compressed air before applying Red 262.",
+      "Outer primary cover bolts have MULTIPLE different lengths — track every single bolt in the Digital Pizza Box!"
+    ],
+    "steps": [
+      "Disconnect NEGATIVE (−) battery cable first so the starter cannot accidentally engage.",
+      "Drain primary fluid (replace 11105 drain O-ring later), remove left floorboard/peg & shift linkage as needed, and remove outer primary cover bolts onto the Digital Pizza Box.",
+      "Insert HD-48219 locking wedge above the primary chain (for loosening). Break loose the compensator bolt (T70, standard RH thread).",
+      "Remember LEFT-HAND THREAD: turn the 1-3/16\" clutch hub mainshaft nut CLOCKWISE to loosen! Remove primary chain tensioner shoe.",
+      "Slide compensator assembly, clutch basket, and primary chain off together as a balanced unit.",
+      "Inspect compensator ramp for galling/cracks, inspect inner primary bearing, and clean crank/mainshaft threads spotless.",
+      "Reinstall compensator, primary chain, and clutch basket together. Reinstall primary chain tensioner (18–22 ft-lbs).",
+      "Position HD-48219 wedge underneath the primary chain (for tightening). Apply Red 262 to LH clutch hub nut and torque COUNTER-CLOCKWISE to 70–80 ft-lbs.",
+      "Apply Red 262 to NEW compensator bolt (10500031): Stage 1 torque to 100 ft-lbs -> Stage 2 back off 1/2 turn -> Stage 3 final torque to 175 ft-lbs!",
+      "Install new primary cover gasket, torque outer primary cover bolts in crisscross pattern (108–120 in-lbs), refill primary fluid to bottom edge of diaphragm spring upright, and torque derby cover (84–108 in-lbs)."
+    ],
+    "plate": {
+      "shape": "primary-cover",
+      "title": "M8 Primary Chaincase & Compensator",
+      "subtitle": "Comp Bolt 10500031 (100 -> -1/2 -> 175) + LH Clutch Nut + Cover",
+      "aspect": 1.65,
+      "plateDepth": 0.22,
+      "outline": [
+        [-0.92, -0.32], [-0.55, -0.58], [0.22, -0.78], [0.76, -0.62],
+        [0.94, -0.05], [0.82, 0.6], [0.28, 0.8], [-0.52, 0.56], [-0.92, 0.28]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.52, "y": 0.0, "r": 0.24, "rInner": 0.09, "label": "COMPENSATOR", "accent": "bore" },
+        { "type": "ring", "x": 0.42, "y": 0.02, "r": 0.36, "rInner": 0.14, "label": "CLUTCH BASKET", "accent": "bore" },
+        { "type": "slot", "x": -0.06, "y": 0.32, "w": 0.32, "h": 0.1, "label": "TENSIONER", "accent": "machined" },
+        { "type": "rect", "x": -0.1, "y": -0.22, "w": 0.24, "h": 0.09, "label": "HD-48219", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "pri-comp", "order": 1, "group": "Drive Sprockets", "label": "Compensator Bolt (10500031)", "x": -0.52, "y": 0.0, "shankRatio": 1.65, "shankNote": "Heavy ONE-TIME-USE bolt", "socket": "T70 Torx", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Stage 1", "min": 100, "max": 100 }, { "action": "Back off 1/2 turn" }, { "label": "Final", "min": 175, "max": 175 }] }, "warning": "NEVER reuse 10500031! Use HD-48219 wedge." },
+        { "id": "pri-clutch-nut", "order": 2, "group": "Drive Sprockets", "label": "Clutch Mainshaft Nut (LH)", "x": 0.42, "y": 0.02, "shankRatio": 0.8, "shankNote": "LEFT-HAND THREAD nut!", "socket": "1-3/16\" Deep", "threadlocker": "Red 262", "leftHandThread": true, "torque": { "baseUnit": "ft-lbs", "min": 70, "max": 80 }, "warning": "LEFT-HAND THREAD: Turn COUNTER-CLOCKWISE to tighten!" },
+        { "id": "pri-tens-1", "order": 3, "group": "Chain Tensioner", "label": "Tensioner Front Bolt", "x": -0.18, "y": 0.32, "shankRatio": 1.0, "shankNote": "5/16\" hex bolt", "socket": "1/2\" Hex", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 18, "max": 22 } },
+        { "id": "pri-tens-2", "order": 4, "group": "Chain Tensioner", "label": "Tensioner Rear Bolt", "x": 0.06, "y": 0.32, "shankRatio": 1.0, "shankNote": "5/16\" hex bolt", "socket": "1/2\" Hex", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 18, "max": 22 } },
+        { "id": "pri-cov-1", "order": 5, "group": "Outer Primary Cover", "label": "Cover Top-Center", "x": 0.0, "y": -0.62, "shankRatio": 1.3, "shankNote": "Longer upper bolt — verify length", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-cov-2", "order": 6, "group": "Outer Primary Cover", "label": "Cover Bottom-Center", "x": 0.04, "y": 0.64, "shankRatio": 0.95, "shankNote": "Medium lower bolt", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-cov-3", "order": 7, "group": "Outer Primary Cover", "label": "Cover Front-Top", "x": -0.78, "y": -0.3, "shankRatio": 1.15, "shankNote": "Medium-long front bolt", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-cov-4", "order": 8, "group": "Outer Primary Cover", "label": "Cover Rear-Bottom", "x": 0.72, "y": 0.54, "shankRatio": 0.95, "shankNote": "Medium rear bolt", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-cov-5", "order": 9, "group": "Outer Primary Cover", "label": "Cover Rear-Top", "x": 0.68, "y": -0.54, "shankRatio": 1.3, "shankNote": "Long rear-upper bolt", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-cov-6", "order": 10, "group": "Outer Primary Cover", "label": "Cover Front-Bottom", "x": -0.78, "y": 0.28, "shankRatio": 0.95, "shankNote": "Medium front-bottom bolt", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-cov-7", "order": 11, "group": "Outer Primary Cover", "label": "Cover Far-Rear Mid", "x": 0.86, "y": 0.0, "shankRatio": 0.95, "shankNote": "Medium rear bolt", "socket": "T27 / 3/16\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 108, "max": 120 } },
+        { "id": "pri-drain", "order": 12, "group": "Drain Plug", "label": "Primary Drain Plug (11105)", "x": -0.34, "y": 0.52, "shankRatio": 0.65, "shankNote": "Magnetic plug + NEW 11105 O-ring", "socket": "5/8\" Hex / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 14, "max": 21 } }
+      ]
+    }
+  },
+  {
+    "id": "clutch-pack-springs",
+    "number": 4,
+    "title": "Clutch Pack & Heavy-Duty Springs",
+    "shortTitle": "Clutch Pack & Springs",
+    "category": "Engine & Power",
+    "difficulty": "Intermediate",
+    "estTime": "1.5–2.5 hrs",
+    "summary": "Replace slipping friction plates or upgrade to high-capacity clutch springs (e.g., 1200N/1275N) directly through the derby cover without pulling the outer primary.",
+    "tools": [
+      "T27 Torx bit (derby cover — use a fresh, crisp bit so screws never strip)",
+      "10 mm or 3/8\" socket (3-spring pressure plate bolts)",
+      "Inch-pound torque wrench (30–150 in-lbs)",
+      "Flat glass/granite surface & feeler gauge (0.006\" steel plate flatness check)",
+      "Clean soaking pan for overnight friction plate soak",
+      "Magnetic pick / small curved hooks (lifting inner plates cleanly)"
+    ],
+    "parts": [
+      {
+        "name": "Primary Fluid (for soaking & top-off)",
+        "specOrPart": "Formula+ Primary Lube",
+        "bikeAwareKey": "primaryOil"
+      },
+      {
+        "name": "NEW Clutch Friction/Steel Pack & Heavy-Duty Springs",
+        "specOrPart": "M8 Assist-and-Slip 9- or 10-plate kit + 1200N / 1275N springs"
+      },
+      {
+        "name": "NEW Derby Cover Gasket",
+        "specOrPart": "Match Touring vs Softail derby gasket"
+      }
+    ],
+    "tips": [
+      "SOAK new friction plates overnight (or minimum 1–2 hrs) in fresh Formula+ primary lube before installation — dry plates burn instantly on first engagement.",
+      "Lay every steel drive plate on a flat piece of glass/granite and check with a 0.006\" feeler gauge; replace any blued or warped steels.",
+      "M8 Assist-and-Slip clutches use 3 coil springs — loosen and tighten the 3 pressure plate bolts alternating 1/2 turn at a time so the pressure plate never cocks sideways.",
+      "Keep the bike leaned on the jiffy stand if doing springs/plates without draining, OR drain cleanly if swapping full pack + fluid."
+    ],
+    "steps": [
+      "Soak new friction plates overnight in fresh Formula+ primary lubricant.",
+      "With bike cold, loosen clutch cable slack (collapse red clip on cable models; hydraulic models require no slack release) and remove the 5 derby cover bolts in star order.",
+      "Loosen the 3 clutch pressure plate spring bolts evenly, alternating 1/2 turn at a time until spring tension is released.",
+      "Lift off the 3 springs, retainers, and pressure plate. Note the exact plate stack order (narrow friction plate & damper/judder spring if equipped — verify kit instructions).",
+      "Pull out old friction and steel plates using two small hooks. Check steel plates for blue heat spots and flatness (<= 0.006\" warpage).",
+      "Install the pre-soaked friction and steel plates in exact alternating order, indexing the outermost friction plate into the offset outer basket slots if specified by the kit.",
+      "Reinstall pressure plate, upgraded springs, and retainers. Tighten the 3 bolts alternating evenly to 90–120 in-lbs.",
+      "On cable models, perform cold pushrod adjustment (~1/2 turn back from light seat) and set 1/16\"–1/8\" lever freeplay.",
+      "Verify primary oil level upright at bottom edge of clutch spring, install new derby gasket, and torque 5 derby bolts in star pattern to 84–108 in-lbs."
+    ],
+    "plate": {
+      "shape": "clutch-hub",
+      "title": "M8 Assist-and-Slip Clutch & Derby Ring",
+      "subtitle": "3 Alternating Pressure Plate Bolts (90–120 in-lbs) + 5 Derby Bolts",
+      "aspect": 1.0,
+      "plateDepth": 0.2,
+      "outline": [
+        [0.0, -0.88], [0.62, -0.62], [0.88, 0.0], [0.62, 0.62],
+        [0.0, 0.88], [-0.62, 0.62], [-0.88, 0.0], [-0.62, -0.62]
+      ],
+      "features": [
+        { "type": "ring", "x": 0.0, "y": 0.0, "r": 0.62, "rInner": 0.44, "label": "CLUTCH PACK", "accent": "machined" },
+        { "type": "ring", "x": 0.0, "y": 0.0, "r": 0.22, "rInner": 0.09, "label": "PUSHROD HUB", "accent": "bore" }
+      ],
+      "bolts": [
+        { "id": "cl-spr-1", "order": 1, "group": "3-Spring Pressure Plate", "label": "Spring Bolt 12:00", "x": 0.0, "y": -0.34, "shankRatio": 1.15, "shankNote": "Shoulder bolt w/ spring retainer", "socket": "10 mm / 3/8\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 }, "warning": "Tighten all 3 bolts alternating evenly!" },
+        { "id": "cl-spr-2", "order": 2, "group": "3-Spring Pressure Plate", "label": "Spring Bolt 4:00", "x": 0.3, "y": 0.18, "shankRatio": 1.15, "shankNote": "Shoulder bolt w/ spring retainer", "socket": "10 mm / 3/8\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cl-spr-3", "order": 3, "group": "3-Spring Pressure Plate", "label": "Spring Bolt 8:00", "x": -0.3, "y": 0.18, "shankRatio": 1.15, "shankNote": "Shoulder bolt w/ spring retainer", "socket": "10 mm / 3/8\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 120 } },
+        { "id": "cl-derby-1", "order": 4, "group": "Derby Cover (Star)", "label": "Derby 12:00", "x": 0.0, "y": -0.76, "shankRatio": 0.7, "shankNote": "T27 button head", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cl-derby-2", "order": 5, "group": "Derby Cover (Star)", "label": "Derby 5:00", "x": 0.45, "y": 0.62, "shankRatio": 0.7, "shankNote": "T27 button head", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cl-derby-3", "order": 6, "group": "Derby Cover (Star)", "label": "Derby 10:00", "x": -0.72, "y": -0.24, "shankRatio": 0.7, "shankNote": "T27 button head", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cl-derby-4", "order": 7, "group": "Derby Cover (Star)", "label": "Derby 2:00", "x": 0.72, "y": -0.24, "shankRatio": 0.7, "shankNote": "T27 button head", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cl-derby-5", "order": 8, "group": "Derby Cover (Star)", "label": "Derby 7:00", "x": -0.45, "y": 0.62, "shankRatio": 0.7, "shankNote": "T27 button head", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } }
+      ]
+    }
+  },
+  {
+    "id": "top-end-big-bore",
+    "number": 5,
+    "title": "Top End / Big-Bore Kit (124 / 128 / 131 / 132)",
+    "shortTitle": "Top End / Big-Bore",
+    "category": "Engine & Power",
+    "difficulty": "Advanced",
+    "estTime": "8–12 hrs",
+    "summary": "Cylinder & piston big-bore installation, ring end-gap filing, multi-stage TTY head bolt torque +90° angle sequence, rocker assembly, and 500-mile break-in.",
+    "banner": {
+      "severity": "critical",
+      "title": "NEVER Reuse TTY Head Bolts or Gaskets — Verify Big-Bore Kit Spec!",
+      "body": "OEM M8 cylinder head bolts are Torque-To-Yield (TTY) and stretch permanently — NEVER reuse them. Verify whether your kit uses OEM TTY bolts (10–12 -> 17–22 ft-lbs -> +90°) or aftermarket ARP studs/bolts (which follow ARP's own multi-step torque & lube spec)."
+    },
+    "tools": [
+      "1/2\" 12-point deep socket (head bolts) & Torque Angle Gauge",
+      "Feeler gauges & piston ring filer (ring end-gap setup)",
+      "Piston ring compressor & wrist-pin circlip installer",
+      "Inch-pound & foot-pound calibrated torque wrenches",
+      "14 mm thin-wall spark plug socket (4 plugs)",
+      "Clean lint-free rags to seal crankcase openings under pistons"
+    ],
+    "parts": [
+      {
+        "name": "Big-Bore Cylinders, Forged Pistons, Rings & Wrist-Pin Clips",
+        "specOrPart": "124\" (107 base) or 128\"/131\"/132\" (114/117 base)"
+      },
+      {
+        "name": "NEW Multi-Layer Steel (MLS) Head Gaskets, Base O-Rings & Top-End Gasket Kit",
+        "specOrPart": "Never reuse head, base, intake, or exhaust gaskets"
+      },
+      {
+        "name": "NEW OEM TTY Head Bolts (×8) or ARP Head Bolt Kit",
+        "specOrPart": "ONE-TIME-USE — replace all 8 bolts!"
+      },
+      {
+        "name": "Spark Plugs (×4)",
+        "specOrPart": "CR9EB / kit-specified heat range (gap 0.031–0.035\")",
+        "bikeAwareKey": "sparkPlugs"
+      },
+      {
+        "name": "Break-In Engine Oil & Filter",
+        "specOrPart": "20W-50 conventional/break-in oil + 62700296A filter",
+        "bikeAwareKey": "oilFilter"
+      }
+    ],
+    "tips": [
+      "Square each piston ring ~1\" down inside its matched cylinder bore using the piston crown, then measure and file ring end-gap per piston manufacturer spec!",
+      "Pack clean rags tightly around connecting rods before removing/installing wrist-pin circlips — a flying clip into the crankcase is a total teardown.",
+      "Apply a drop of clean engine oil ONLY under the head bolt flange/threads per manual, and follow the 3-stage crisscross sequence (10–12 ft-lbs -> 17–22 ft-lbs -> +90°).",
+      "Install all 4 spark plugs on a COLD engine to 89–133 in-lbs.",
+      "Break-in gently for the first 500 miles: heat-cycle cleanly, vary engine RPM continuously, avoid lugging below 2,500 RPM or sustained WOT, and change oil at 500 mi."
+    ],
+    "steps": [
+      "Disconnect battery, drain oil (and coolant on Twin-Cooled / Liquid-Cooled Heads models), remove fuel tank, exhaust, intake manifold, and all 4 spark plugs.",
+      "Remove upper and lower rocker covers, unload valve train (pushrods on base circle), and remove rocker arm support plates.",
+      "Loosen the 4 head bolts per cylinder in reverse crisscross order, lift off cylinder heads, and slide cylinders straight up while catching pistons with clean rags stuffed in the case mouth.",
+      "Check piston ring end-gaps in each new cylinder bore and stagger ring gaps per kit instructions.",
+      "Install new pistons onto connecting rods with arrow/valve-reliefs oriented properly, seat circlips with gaps away from removal notch, and install new cylinder base O-rings.",
+      "Compress rings, slide cylinders smoothly down over pistons, place NEW MLS head gaskets over dowels, and lower cylinder heads gently into place.",
+      "Install 4 NEW TTY head bolts per head (2 long inner, 2 short outer — verify position!) and torque in strict crisscross order: Stage 1: 10–12 ft-lbs -> Stage 2: 17–22 ft-lbs -> Stage 3: +90° angle turn.",
+      "Reinstall rocker support plates (120–168 in-lbs crisscross), pushrods, and upper rocker covers (120–156 in-lbs crisscross).",
+      "Reinstall intake manifold (loosely first!), exhaust with new crush gaskets, 4 cold spark plugs (89–133 in-lbs), tank, fluids, and flash your matching Big-Bore calibration BEFORE first start.",
+      "Complete controlled heat cycles, verify zero oil/coolant/exhaust leaks, and follow a gentle 500-mile break-in."
+    ],
+    "plate": {
+      "shape": "cylinder-head",
+      "title": "M8 4-Valve Cylinder Head (TTY Crisscross)",
+      "subtitle": "4 TTY Head Bolts (10–12 -> 17–22 -> +90°) + Rocker Plate + 2 Plugs",
+      "aspect": 1.15,
+      "plateDepth": 0.24,
+      "outline": [
+        [-0.84, -0.74], [0.84, -0.74], [0.9, -0.35], [0.9, 0.35],
+        [0.84, 0.74], [-0.84, 0.74], [-0.9, 0.35], [-0.9, -0.35]
+      ],
+      "features": [
+        { "type": "ring", "x": 0.0, "y": 0.0, "r": 0.44, "rInner": 0.36, "label": "BORE", "accent": "bore" },
+        { "type": "circle", "x": -0.15, "y": -0.14, "r": 0.09, "accent": "machined" },
+        { "type": "circle", "x": 0.15, "y": -0.14, "r": 0.09, "accent": "machined" },
+        { "type": "circle", "x": -0.15, "y": 0.14, "r": 0.09, "accent": "machined" },
+        { "type": "circle", "x": 0.15, "y": 0.14, "r": 0.09, "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "hd-tty-1", "order": 1, "group": "TTY Head Bolts (Crisscross)", "label": "Head Bolt #1 (Inner-Left)", "x": -0.52, "y": -0.46, "shankRatio": 1.7, "shankNote": "LONG inner TTY head bolt (NEW)", "socket": "1/2\" 12-pt Deep", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Stage 1", "min": 10, "max": 12 }, { "label": "Stage 2", "min": 17, "max": 22 }, { "action": "+90° angle turn" }], "varianceWarning": "OEM TTY spec; if using ARP bolts/studs follow ARP torque sheet!" }, "warning": "NEVER reuse OEM TTY head bolts!" },
+        { "id": "hd-tty-2", "order": 2, "group": "TTY Head Bolts (Crisscross)", "label": "Head Bolt #2 (Outer-Right)", "x": 0.52, "y": 0.46, "shankRatio": 1.45, "shankNote": "SHORT outer TTY head bolt (NEW)", "socket": "1/2\" 12-pt Deep", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Stage 1", "min": 10, "max": 12 }, { "label": "Stage 2", "min": 17, "max": 22 }, { "action": "+90° angle turn" }] } },
+        { "id": "hd-tty-3", "order": 3, "group": "TTY Head Bolts (Crisscross)", "label": "Head Bolt #3 (Inner-Right)", "x": 0.52, "y": -0.46, "shankRatio": 1.7, "shankNote": "LONG inner TTY head bolt (NEW)", "socket": "1/2\" 12-pt Deep", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Stage 1", "min": 10, "max": 12 }, { "label": "Stage 2", "min": 17, "max": 22 }, { "action": "+90° angle turn" }] } },
+        { "id": "hd-tty-4", "order": 4, "group": "TTY Head Bolts (Crisscross)", "label": "Head Bolt #4 (Outer-Left)", "x": -0.52, "y": 0.46, "shankRatio": 1.45, "shankNote": "SHORT outer TTY head bolt (NEW)", "socket": "1/2\" 12-pt Deep", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Stage 1", "min": 10, "max": 12 }, { "label": "Stage 2", "min": 17, "max": 22 }, { "action": "+90° angle turn" }] } },
+        { "id": "hd-rock-1", "order": 5, "group": "Rocker Support Plate", "label": "Rocker Plate NW", "x": -0.34, "y": -0.26, "shankRatio": 1.2, "shankNote": "Rocker support bolt", "socket": "1/2\" Hex", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 120, "max": 168 } },
+        { "id": "hd-rock-2", "order": 6, "group": "Rocker Support Plate", "label": "Rocker Plate SE", "x": 0.34, "y": 0.26, "shankRatio": 1.2, "shankNote": "Rocker support bolt", "socket": "1/2\" Hex", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 120, "max": 168 } },
+        { "id": "hd-rock-3", "order": 7, "group": "Rocker Support Plate", "label": "Rocker Plate NE", "x": 0.34, "y": -0.26, "shankRatio": 1.2, "shankNote": "Rocker support bolt", "socket": "1/2\" Hex", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 120, "max": 168 } },
+        { "id": "hd-rock-4", "order": 8, "group": "Rocker Support Plate", "label": "Rocker Plate SW", "x": -0.34, "y": 0.26, "shankRatio": 1.2, "shankNote": "Rocker support bolt", "socket": "1/2\" Hex", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 120, "max": 168 } },
+        { "id": "hd-plug-out", "order": 9, "group": "Spark Plugs (Cold)", "label": "Outer Spark Plug", "x": -0.74, "y": 0.0, "shankRatio": 1.0, "shankNote": "10 mm thread — COLD engine only", "socket": "14 mm Thin-Wall", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 89, "max": 133 }, "warning": "Install ONLY on a cold aluminum head!" },
+        { "id": "hd-plug-in", "order": 10, "group": "Spark Plugs (Cold)", "label": "Inner Spark Plug (Under Tank)", "x": 0.74, "y": 0.0, "shankRatio": 1.0, "shankNote": "10 mm thread — COLD engine only", "socket": "14 mm Thin-Wall", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 89, "max": 133 } }
+      ]
+    }
+  }
+]

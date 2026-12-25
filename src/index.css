@@ -1,109 +1,98 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. */
-
 @layer base {
-  :root {
-    --background: 210 20% 8%;
-    --foreground: 210 40% 98%;
-
-    --card: 210 20% 10%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 210 20% 10%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 25 95% 53%;
-    --primary-foreground: 210 20% 8%;
-
-    --secondary: 210 15% 15%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 210 15% 15%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 210 15% 20%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 210 15% 20%;
-    --input: 210 15% 20%;
-    --ring: 25 95% 53%;
-
-    --radius: 0.5rem;
-
-    --sidebar-background: 210 20% 8%;
-    --sidebar-foreground: 210 40% 98%;
-    --sidebar-primary: 25 95% 53%;
-    --sidebar-primary-foreground: 210 20% 8%;
-    --sidebar-accent: 210 15% 15%;
-    --sidebar-accent-foreground: 210 40% 98%;
-    --sidebar-border: 210 15% 20%;
-    --sidebar-ring: 25 95% 53%;
-
-    /* Harley-Davidson Color Palette */
-    --harley-orange: 25 95% 53%;
-    --harley-orange-dark: 25 85% 45%;
-    --harley-steel: 210 15% 25%;
-    --harley-steel-light: 210 15% 35%;
-    --harley-chrome: 210 40% 85%;
-    --harley-carbon: 210 20% 6%;
-  }
-}
-
-@layer base {
-  * {
-    @apply border-border;
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
   }
 
   body {
-    @apply bg-background text-foreground font-pt-sans;
+    background-color: #0b0d10;
+    color: #f3f5f8;
+    min-height: 100vh;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-playfair;
+  * {
+    border-color: #2a3342;
   }
 }
 
-@layer components {
-  .blueprint-overlay {
-    position: relative;
+/* Custom garage scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0d10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3342;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4a60;
+}
+
+/* Shop-sheet print styles: crisp black-on-white */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.45in;
   }
 
-  .blueprint-overlay::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-image: var(--blueprint-grid);
-    opacity: 0.1;
-    pointer-events: none;
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  .technical-callout {
-    @apply relative border border-harley-orange/30 bg-harley-steel/20 p-4 rounded-md;
+  .no-print {
+    display: none !important;
   }
 
-  .technical-callout::before {
-    content: '';
-    position: absolute;
-    top: -1px;
-    left: 20px;
-    width: 20px;
-    height: 2px;
-    background: theme('colors.harley.orange');
+  .print-only {
+    display: block !important;
   }
 
-  .shimmer-effect {
-    background: linear-gradient(90deg, transparent, rgba(255, 165, 0, 0.2), transparent);
-    background-size: 200% 100%;
-    animation: shimmer 2s infinite;
+  .print-surface {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-color: #222222 !important;
+    box-shadow: none !important;
   }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  .print-table th,
+  .print-table td {
+    border: 1px solid #333333 !important;
+    color: #000000 !important;
+    background: #ffffff !important;
+    padding: 4px 6px !important;
+  }
+
+  .print-table th {
+    background: #eeeeee !important;
+    font-weight: 700 !important;
+  }
+}
+
+.print-only {
+  display: none;
 }

@@ -1,0 +1,660 @@
+[
+  {
+    "id": "three-hole-oil-change",
+    "number": 8,
+    "title": "3-Hole Oil Change (Engine, Trans & Primary)",
+    "shortTitle": "3-Hole Oil Change",
+    "category": "Maintenance",
+    "difficulty": "Beginner",
+    "estTime": "45–75 min",
+    "summary": "Complete Milwaukee-Eight 3-hole fluid service with Bulletin M1510 upgraded oil filter, 3× new 11105 O-rings, star-pattern derby cover, and verified levels.",
+    "tools": [
+      "5/8\" hex socket & T40 Torx (drain plugs)",
+      "3/8\" Allen hex socket (transmission dipstick)",
+      "T27 Torx bit (derby cover — press squarely to avoid stripping)",
+      "End-cap oil filter wrench (76 mm / 14-flute with crank-sensor cutout)",
+      "Low-profile drain pan & oil filter drip funnel",
+      "Inch-pound & foot-pound torque wrenches"
+    ],
+    "parts": [
+      {
+        "name": "Engine Oil (20W-50)",
+        "specOrPart": "Start with 4.0 qt, warm up & top off to spec",
+        "bikeAwareKey": "engineOil"
+      },
+      {
+        "name": "Upgraded M8 Oil Filter (Bulletin M1510)",
+        "specOrPart": "62700296A (Black) / 62700297A (Chrome)",
+        "bikeAwareKey": "oilFilter"
+      },
+      {
+        "name": "Transmission Lubricant",
+        "specOrPart": "28 oz wet refill (Formula+ or 80W-140 Heavy Synthetic)",
+        "bikeAwareKey": "transmissionOil"
+      },
+      {
+        "name": "Primary Chaincase Lubricant",
+        "specOrPart": "30 oz Touring / 36 oz Softail Std / 40 oz Softail Wide",
+        "bikeAwareKey": "primaryOil"
+      },
+      {
+        "name": "Drain Plug O-Rings (×3) & Derby Cover Gasket",
+        "specOrPart": "H-D P/N 11105 (×3) + matching derby gasket",
+        "bikeAwareKey": "drainORings"
+      }
+    ],
+    "tips": [
+      "Per Bulletin M1510 (Mar 2020), ALL 2017+ M8s use the longer upgraded filter 62700296A (Black) / 62700297A (Chrome) replacing early 63731-99A.",
+      "Hand-tighten the new oil filter ONLY 1/2 to 3/4 turn after the oiled gasket touches the adapter — NEVER tighten with a wrench!",
+      "Always replace all 3 drain plug O-rings (11105) and torque all 3 plugs gently to 14–21 ft-lbs (aluminum pans strip easily!).",
+      "Check engine oil HOT on the jiffy stand (watch M1681 early '25 Softail overfill & M1697 '26 Softail revised dipstick check); check primary level UPRIGHT & LEVEL at the bottom edge of the clutch diaphragm spring."
+    ],
+    "steps": [
+      "Warm engine briefly (5–10 min ride) so fluids drain smoothly and carry out suspended debris.",
+      "Pull all 3 drain plugs (Engine Oil, Transmission, Primary) — wipe magnetic tips clean and inspect for abnormal metal chunks (light gray paste is normal).",
+      "Slip a drip funnel under the oil filter, unscrew the old filter, verify the old rubber gasket came off with it, and wipe the filter mount clean.",
+      "Pre-fill the new 62700296A/62700297A filter ~1/3 full (optional), film the gasket with fresh oil, spin on until contact, then HAND-TIGHTEN 1/2 to 3/4 turn ONLY.",
+      "Install 3 NEW 11105 O-rings on the drain plugs and torque all 3 drain plugs to 14–21 ft-lbs.",
+      "Fill Engine Oil with 4.0 qt first (never dump all 5 qt blind!).",
+      "Remove transmission dipstick, pour 28 oz transmission lube, check cold on jiffy stand (dipstick resting on threads — verify your year manual), and torque trans dipstick to 25–75 in-lbs.",
+      "Remove the 5 derby cover bolts, stand bike upright & level, pour your bike's exact primary capacity (30 oz Touring / 36 oz Softail Std / 40 oz Softail Wide) until fluid kisses the bottom edge of the clutch spring.",
+      "Install derby cover with new/inspected gasket and torque the 5 bolts in STAR pattern to 84–108 in-lbs.",
+      "Start engine, verify oil pressure light goes out immediately, warm to operating temp, check engine oil hot on jiffy stand, top off to spec, and check all 3 plugs for drips."
+    ],
+    "plate": {
+      "shape": "oil-pan-derby",
+      "title": "M8 3-Hole Drains, Filter & Derby Cover",
+      "subtitle": "3× Drain Plugs (14–21 ft-lbs) + Trans Dipstick + 5-Bolt Derby Star",
+      "aspect": 1.45,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.88, -0.64], [0.88, -0.64], [0.88, 0.64], [-0.88, 0.64]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.54, "y": -0.22, "r": 0.22, "rInner": 0.14, "label": "OIL FILTER", "accent": "copper" },
+        { "type": "ring", "x": 0.44, "y": 0.0, "r": 0.36, "rInner": 0.2, "label": "DERBY COVER", "accent": "bore" },
+        { "type": "rect", "x": -0.5, "y": 0.36, "w": 0.62, "h": 0.28, "label": "OIL & TRANS PAN", "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "oil-drain-eng", "order": 1, "group": "3-Hole Drain Plugs", "label": "Engine Oil Drain Plug", "x": -0.7, "y": 0.36, "shankRatio": 0.75, "shankNote": "Magnetic plug + NEW 11105 O-ring", "socket": "5/8\" Hex / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 14, "max": 21 } },
+        { "id": "oil-drain-tr", "order": 2, "group": "3-Hole Drain Plugs", "label": "Transmission Drain Plug", "x": -0.44, "y": 0.36, "shankRatio": 0.75, "shankNote": "Magnetic plug + NEW 11105 O-ring", "socket": "5/8\" Hex / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 14, "max": 21 } },
+        { "id": "oil-drain-pri", "order": 3, "group": "3-Hole Drain Plugs", "label": "Primary Drain Plug", "x": -0.18, "y": 0.36, "shankRatio": 0.75, "shankNote": "Magnetic plug + NEW 11105 O-ring", "socket": "5/8\" Hex / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 14, "max": 21 } },
+        { "id": "oil-filter", "order": 4, "group": "Oil Filter (M1510)", "label": "Oil Filter (62700296A)", "x": -0.54, "y": -0.22, "shankRatio": 1.1, "shankNote": "Hand tighten ONLY!", "socket": "Hand Only", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Hand tighten 1/2–3/4 turn after gasket contact" }] }, "warning": "Never use a wrench to tighten oil filter!" },
+        { "id": "oil-tr-dip", "order": 5, "group": "Transmission Fill", "label": "Trans Dipstick Plug", "x": -0.12, "y": -0.34, "shankRatio": 0.9, "shankNote": "O-ring dipstick — do not overtighten", "socket": "3/8\" Allen", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 25, "max": 75 } },
+        { "id": "oil-derby-1", "order": 6, "group": "Derby Cover (Star)", "label": "Derby Bolt #1 (12:00)", "x": 0.44, "y": -0.42, "shankRatio": 0.7, "shankNote": "T27 button screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "oil-derby-2", "order": 7, "group": "Derby Cover (Star)", "label": "Derby Bolt #2 (5:00)", "x": 0.68, "y": 0.34, "shankRatio": 0.7, "shankNote": "T27 button screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "oil-derby-3", "order": 8, "group": "Derby Cover (Star)", "label": "Derby Bolt #3 (10:00)", "x": 0.04, "y": -0.12, "shankRatio": 0.7, "shankNote": "T27 button screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "oil-derby-4", "order": 9, "group": "Derby Cover (Star)", "label": "Derby Bolt #4 (2:00)", "x": 0.84, "y": -0.12, "shankRatio": 0.7, "shankNote": "T27 button screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "oil-derby-5", "order": 10, "group": "Derby Cover (Star)", "label": "Derby Bolt #5 (7:00)", "x": 0.2, "y": 0.34, "shankRatio": 0.7, "shankNote": "T27 button screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } }
+      ]
+    }
+  },
+  {
+    "id": "battery-charging-check",
+    "number": 9,
+    "title": "Battery & Charging System Check",
+    "shortTitle": "Battery & Charging",
+    "category": "Maintenance",
+    "difficulty": "Beginner",
+    "estTime": "30–60 min",
+    "summary": "Safe battery R&R per H-D Bulletin M-1229 (60–70 in-lbs terminal torque) plus complete digital multimeter diagnostics for battery, regulator, and 3-phase stator.",
+    "specialWidget": "multimeter-table",
+    "tools": [
+      "Digital Multimeter (DC Volts, AC Volts, Ohms)",
+      "10 mm / 3/8\" socket & Phillips #3 (battery terminal bolts)",
+      "Inch-pound torque wrench (40–100 in-lbs)",
+      "Brass wire brush & dielectric grease",
+      "Smart AGM/Lithium battery charger/tender"
+    ],
+    "parts": [
+      {
+        "name": "AGM Battery (if load test fails)",
+        "specOrPart": "Touring: 66010-97E (30L-BS, ~400 CCA) / Softail: 66000207A (20HL-BS)"
+      },
+      {
+        "name": "Dielectric Grease & Anti-Corrosion Washers",
+        "specOrPart": "Apply AFTER tightening terminals cleanly"
+      }
+    ],
+    "tips": [
+      "H-D Bulletin M-1229 mandates torquing battery terminal bolts to 60–70 in-lbs — loose terminals are the #1 cause of mystery P0562 low-voltage codes and no-crank clicks.",
+      "Golden safety order: NEGATIVE (−) OFF FIRST; POSITIVE (+) ON FIRST so your wrench can never arc the positive post to the frame!",
+      "If bike has a security siren, turn Ignition ON (with fob present) and pull the 40A/50A main fuse BEFORE disconnecting the battery to avoid triggering the siren.",
+      "Always check stator AC output AND continuity to ground (must read OL / infinite) before replacing a voltage regulator."
+    ],
+    "steps": [
+      "With fob nearby, turn Ignition ON and pull the main fuse (silences security siren), then turn Ignition OFF.",
+      "Remove seat and battery hold-down strap. Disconnect NEGATIVE (−) black cable FIRST, then POSITIVE (+) red cable.",
+      "Inspect battery posts, cable lugs, and main crankcase ground strap for corrosion, green crust, or loose crimps; clean bright with a brass brush.",
+      "Measure resting battery voltage (>1 hr after charging): healthy AGM reads 12.5–13.2 V DC (<12.4V needs charging; <12.0V or dropping below 9.6V cranking = replace).",
+      "Reinstall battery: connect POSITIVE (+) cable FIRST, then NEGATIVE (−) cable. Torque both terminal bolts to 60–70 in-lbs (Bulletin M-1229) and coat externally with dielectric grease.",
+      "Reinstall main fuse, start bike, and measure DC charging voltage across battery at 2,000–2,500 RPM: healthy range is 13.2–15.0 V DC (shut down immediately if >15.2V!).",
+      "If charging is weak (<13.2V), unplug the 3-pin stator plug at the front lower frame: measure AC output across all 3 pin pairs (16–26 V AC per 1,000 RPM).",
+      "With engine OFF, measure stator phase-to-phase resistance (0.1–0.5 Ω) and each stator pin to engine ground (MUST read OL / infinite resistance)."
+    ],
+    "plate": {
+      "shape": "battery-tray",
+      "title": "Battery Tray, Terminals & Ground Stud",
+      "subtitle": "M-1229 Terminal Torque: 60–70 in-lbs (NEG Off First / POS On First)",
+      "aspect": 1.3,
+      "plateDepth": 0.22,
+      "outline": [
+        [-0.8, -0.62], [0.8, -0.62], [0.8, 0.62], [-0.8, 0.62]
+      ],
+      "features": [
+        { "type": "rect", "x": 0.0, "y": 0.0, "w": 1.24, "h": 0.84, "label": "AGM BATTERY", "accent": "dark" },
+        { "type": "circle", "x": -0.44, "y": -0.26, "r": 0.14, "label": "POS (+)", "accent": "warning" },
+        { "type": "circle", "x": 0.44, "y": -0.26, "r": 0.14, "label": "NEG (-)", "accent": "bore" }
+      ],
+      "bolts": [
+        { "id": "bat-pos", "order": 1, "group": "Battery Terminals (M-1229)", "label": "Positive (+) Terminal Bolt", "x": -0.44, "y": -0.26, "shankRatio": 0.85, "shankNote": "M6 terminal bolt (ON FIRST)", "socket": "10 mm / #3 Phillips", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 70 }, "warning": "Reconnect POSITIVE first; disconnect NEGATIVE first!" },
+        { "id": "bat-neg", "order": 2, "group": "Battery Terminals (M-1229)", "label": "Negative (−) Terminal Bolt", "x": 0.44, "y": -0.26, "shankRatio": 0.85, "shankNote": "M6 terminal bolt (OFF FIRST)", "socket": "10 mm / #3 Phillips", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 70 } },
+        { "id": "bat-strap-1", "order": 3, "group": "Hold-Down Strap", "label": "Strap Front Bolt", "x": 0.0, "y": -0.52, "shankRatio": 0.8, "shankNote": "Hold-down bracket bolt", "socket": "7/16\" / 10 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 80 } },
+        { "id": "bat-strap-2", "order": 4, "group": "Hold-Down Strap", "label": "Strap Rear Bolt", "x": 0.0, "y": 0.52, "shankRatio": 0.8, "shankNote": "Hold-down bracket bolt", "socket": "7/16\" / 10 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 80 } },
+        { "id": "bat-gnd", "order": 5, "group": "Chassis Ground", "label": "Main Ground Stud Nut", "x": 0.64, "y": 0.46, "shankRatio": 0.9, "shankNote": "Crankcase/frame ground stud", "socket": "1/2\" Hex", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 96, "max": 120, "displayNote": "Clean & tight; check manual" } },
+        { "id": "bat-reg", "order": 6, "group": "Voltage Regulator", "label": "Regulator Mount Bolts (×2)", "x": -0.64, "y": 0.46, "shankRatio": 1.0, "shankNote": "Front frame mount nuts", "socket": "7/16\" Deep", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 70, "max": 100 } }
+      ]
+    }
+  },
+  {
+    "id": "spark-plugs-4-plug",
+    "number": 10,
+    "title": "Spark Plugs — 4-Plug Tune-Up",
+    "shortTitle": "Spark Plugs (4-Plug)",
+    "category": "Maintenance",
+    "difficulty": "Beginner",
+    "estTime": "45–90 min",
+    "summary": "Standalone M8 dual-spark-plug service covering both visible outer plugs AND the 2 hidden inner plugs under the fuel tank, gap check, and cold aluminum-head torque.",
+    "banner": {
+      "severity": "warning",
+      "title": "M8 Has FOUR Spark Plugs — Cold Engine ONLY!",
+      "body": "Every Milwaukee-Eight engine uses 2 spark plugs per cylinder (4 total: 2 outer left-side + 2 hidden center/inner plugs under the fuel tank). NEVER remove or torque spark plugs on a warm/hot engine or you risk galling aluminum head threads."
+    },
+    "tools": [
+      "14 mm thin-wall magnetic spark plug socket (3/8\" drive) + 6\" extension",
+      "Wire spark plug gap gauge (0.031–0.035\")",
+      "Inch-pound torque wrench (50–150 in-lbs)",
+      "1/2\" socket & T40 Torx (fuel tank bolts / console)",
+      "Compressed air (blow debris out of deep center plug wells BEFORE removal!)",
+      "Dielectric grease (inside rubber boots ONLY)"
+    ],
+    "parts": [
+      {
+        "name": "Spark Plugs (×4 Required!)",
+        "specOrPart": "H-D 31600106 / NGK CR9EB ref (gap 0.031–0.035\")",
+        "bikeAwareKey": "sparkPlugs"
+      }
+    ],
+    "tips": [
+      "Blow compressed air into the deep center spark plug wells BEFORE unscrewing the inner plugs so sand and grit don't drop directly into the combustion chamber.",
+      "Do NOT put anti-seize on modern nickel-plated NGK/H-D plugs — it over-lubricates threads and can cause over-torquing/shearing.",
+      "Thread every plug down by hand using a rubber hose or socket extension before touching a ratchet so cross-threading is impossible.",
+      "Listen and feel for a crisp tactile CLICK as each of the 4 spark plug boots snaps onto its terminal (a half-seated inner boot causes P0301/P0302 misfires!)."
+    ],
+    "steps": [
+      "Verify the engine is 100% COLD to the touch.",
+      "Remove seat, unplug tank harness/crossover/quick-disconnect fuel line (push collar UP to release cleanly), remove front & rear tank bolts, and lift off the fuel tank (or prop safely on Touring/Softail per access).",
+      "Blow compressed air around all 4 spark plug wells (especially the 2 deep inner center wells) to clear grit.",
+      "Pull the 2 outer and 2 inner spark plug boots by twisting gently on the boot (never yank by the wire).",
+      "Remove all 4 old plugs with a 14 mm thin-wall socket and read tip color (light tan/gray = healthy; wet black = rich/oil; chalky white = lean).",
+      "Check gap on all 4 new plugs gently with a wire feeler gauge: 0.031–0.035\" (0.8–0.9 mm).",
+      "Thread each plug carefully by hand until seated against the crush washer, then torque all 4 plugs to 89–133 in-lbs.",
+      "Put a tiny smear of dielectric grease inside each boot rim and snap all 4 boots firmly until they click.",
+      "Reinstall fuel tank (torque front/rear tank bolts 15–20 ft-lbs), click quick-disconnect fuel line firmly until locked (tug to verify!), cycle key ON twice to prime fuel, and start."
+    ],
+    "plate": {
+      "shape": "spark-head",
+      "title": "M8 4-Plug Cylinder Heads & Fuel Tank Mounts",
+      "subtitle": "2 Outer + 2 Hidden Inner Plugs (89–133 in-lbs COLD ONLY)",
+      "aspect": 1.35,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.84, -0.66], [0.84, -0.66], [0.84, 0.66], [-0.84, 0.66]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.34, "y": 0.0, "r": 0.34, "rInner": 0.24, "label": "FRONT CYL", "accent": "bore" },
+        { "type": "ring", "x": 0.34, "y": 0.0, "r": 0.34, "rInner": 0.24, "label": "REAR CYL", "accent": "bore" },
+        { "type": "rect", "x": 0.0, "y": -0.5, "w": 1.2, "h": 0.14, "label": "TANK SPINE (REMOVE FOR INNER PLUGS)", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "sp-f-out", "order": 1, "group": "4 Spark Plugs (Cold)", "label": "Front Outer Spark Plug", "x": -0.62, "y": 0.24, "shankRatio": 1.0, "shankNote": "Gap 0.031–0.035\" (CR9EB ref)", "socket": "14 mm Thin-Wall", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 89, "max": 133 }, "warning": "COLD engine only! Blow out wells first." },
+        { "id": "sp-f-in", "order": 2, "group": "4 Spark Plugs (Cold)", "label": "Front Inner Plug (Under Tank)", "x": -0.24, "y": -0.1, "shankRatio": 1.0, "shankNote": "Deep center well under tank", "socket": "14 mm Thin-Wall", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 89, "max": 133 } },
+        { "id": "sp-r-out", "order": 3, "group": "4 Spark Plugs (Cold)", "label": "Rear Outer Spark Plug", "x": 0.62, "y": 0.24, "shankRatio": 1.0, "shankNote": "Gap 0.031–0.035\" (CR9EB ref)", "socket": "14 mm Thin-Wall", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 89, "max": 133 } },
+        { "id": "sp-r-in", "order": 4, "group": "4 Spark Plugs (Cold)", "label": "Rear Inner Plug (Under Tank)", "x": 0.24, "y": -0.1, "shankRatio": 1.0, "shankNote": "Deep center well under tank", "socket": "14 mm Thin-Wall", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 89, "max": 133 } },
+        { "id": "sp-tank-f", "order": 5, "group": "Fuel Tank Mounts", "label": "Front Tank Mount Bolts", "x": -0.64, "y": -0.5, "shankRatio": 1.2, "shankNote": "Tank front frame bolts", "socket": "1/2\" / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 15, "max": 20, "varianceWarning": "Verify exact Softail vs Touring tank bolt spec" } },
+        { "id": "sp-tank-r", "order": 6, "group": "Fuel Tank Mounts", "label": "Rear Tank Mount Bolt", "x": 0.64, "y": -0.5, "shankRatio": 1.1, "shankNote": "Under seat nose", "socket": "1/2\" / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 15, "max": 20 } }
+      ]
+    }
+  },
+  {
+    "id": "winterizing-spring-startup",
+    "number": 11,
+    "title": "Winterizing & Spring Startup",
+    "shortTitle": "Winterize & Spring",
+    "category": "Maintenance",
+    "difficulty": "Beginner",
+    "estTime": "1–1.5 hrs",
+    "summary": "Pre-storage oil change, stabilized full-tank circulation, smart float tender, mouse-proofing tagged exhaust rags, breathable cover, and complete Spring Wake-Up checklist.",
+    "tools": [
+      "3-hole oil change basics (engine oil + filter before storage)",
+      "Smart float battery tender (AGM/Lithium compatible)",
+      "Accurate tire pressure gauge & inflator",
+      "Bright ribbon/tape tags + clean rags (exhaust & intake mouse blocks)",
+      "Breathable cotton/microfiber indoor motorcycle cover"
+    ],
+    "parts": [
+      {
+        "name": "Fresh Engine Oil & M1510 Filter (change BEFORE storage!)",
+        "specOrPart": "20W-50 + 62700296A / 62700297A",
+        "bikeAwareKey": "oilFilter"
+      },
+      {
+        "name": "Fuel Stabilizer (ethanol-safe, e.g., Sta-Bil 360 / Star Tron)",
+        "specOrPart": "Dose for full tank & run engine 10 min to circulate"
+      }
+    ],
+    "tips": [
+      "ALWAYS change engine oil BEFORE winter storage — used oil contains corrosive combustion acids that etch bearings while sitting for months.",
+      "Do NOT periodically start your bike for 5 minutes in winter — short runs create massive condensation inside the crankcase and exhaust without getting hot enough to boil it off!",
+      "Attach bright warning tags (and hang a reminder tag on the ignition/handlebars) whenever you plug exhaust tips with rags against mice.",
+      "Use a BREATHABLE indoor cover — vinyl/plastic tarps trap condensation and pit chrome."
+    ],
+    "steps": [
+      "WINTERIZE: Change engine oil and oil filter (62700296A/297A) so fresh acid-free oil coats internal bearings all winter.",
+      "WINTERIZE: Fill the fuel tank to the brim with fresh premium (ethanol-free if available) fuel, add fuel stabilizer, and ride or run for 10 minutes so stabilized fuel fills the fuel rail and injectors.",
+      "WINTERIZE: Wash, dry completely (blow out switches/crevices), and apply wax/anti-corrosion protectant to chrome & exposed aluminum.",
+      "WINTERIZE: Inflate tires +2–3 psi above cold spec (or roll onto rubber mats / lift wheels slightly off cold concrete) to minimize flat-spotting.",
+      "WINTERIZE: Plug into a smart float battery tender (verify green float light) — or pull battery indoors if storing in extreme sub-zero temps.",
+      "WINTERIZE: Stuff clean oil-damped rags with BRIGHT TAGGED RIBBONS into exhaust outlets (and air cleaner inlet) to block mice, put a reminder tag on the handlebar, and drape a breathable cover.",
+      "SPRING WAKE-UP: Remove cover and pull ALL tagged exhaust/intake rags (count them! verify clear airways).",
+      "SPRING WAKE-UP: Inspect under bike for drips/rodent nests, verify battery tender green & resting voltage >= 12.6V, and set cold tire pressures (36 F / 40 R psi; 26 R on Trike).",
+      "SPRING WAKE-UP: Check oil level, brake fluid sight glasses, coolant level (if liquid-cooled), squeeze brake levers firm, verify all lights/horn/signals, then start cleanly and allow full warmup on your first ride."
+    ],
+    "plate": {
+      "shape": "oil-pan-derby",
+      "title": "Storage & Spring Wake-Up Checkpoints",
+      "subtitle": "Track Key Winterize & Spring Wake-Up Hardware Touchpoints",
+      "aspect": 1.4,
+      "plateDepth": 0.16,
+      "outline": [
+        [-0.86, -0.62], [0.86, -0.62], [0.86, 0.62], [-0.86, 0.62]
+      ],
+      "features": [
+        { "type": "rect", "x": -0.45, "y": -0.22, "w": 0.56, "h": 0.34, "label": "FUEL + STABILIZER", "accent": "copper" },
+        { "type": "rect", "x": 0.45, "y": -0.22, "w": 0.56, "h": 0.34, "label": "SMART TENDER", "accent": "bore" },
+        { "type": "rect", "x": 0.0, "y": 0.34, "w": 1.32, "h": 0.28, "label": "TAGGED EXHAUST RAGS + OIL", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "win-oil", "order": 1, "group": "Pre-Storage Oil", "label": "Engine Oil Drain (11105)", "x": -0.58, "y": 0.34, "shankRatio": 0.8, "shankNote": "Fresh oil BEFORE storage", "socket": "5/8\" / T40", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 14, "max": 21 } },
+        { "id": "win-filter", "order": 2, "group": "Pre-Storage Oil", "label": "Oil Filter (62700296A)", "x": -0.2, "y": 0.34, "shankRatio": 1.0, "shankNote": "Hand-tight 1/2–3/4 turn", "socket": "Hand Only", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Hand tighten 1/2–3/4 turn" }] } },
+        { "id": "win-bat-pos", "order": 3, "group": "Battery Tender", "label": "Tender Ring (+) Post", "x": 0.28, "y": -0.22, "shankRatio": 0.8, "shankNote": "M-1229 torque if adding pigtail", "socket": "10 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 70 } },
+        { "id": "win-bat-neg", "order": 4, "group": "Battery Tender", "label": "Tender Ring (−) Post", "x": 0.62, "y": -0.22, "shankRatio": 0.8, "shankNote": "M-1229 torque if adding pigtail", "socket": "10 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 70 } },
+        { "id": "win-rag-exh", "order": 5, "group": "Mouse Prevention", "label": "Tagged Exhaust Rags", "x": 0.42, "y": 0.34, "shankRatio": 0.9, "shankNote": "REMOVE BEFORE SPRING START!", "socket": "Hand + Tag", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Pull ALL tagged rags before cranking!" }] }, "warning": "Hang a tag on the handlebars so you never crank with rags in the mufflers!" }
+      ]
+    }
+  },
+  {
+    "id": "twin-cooled-coolant-service",
+    "number": 12,
+    "title": "Twin-Cooled / Liquid-Heads Coolant Service",
+    "shortTitle": "Coolant Service",
+    "category": "Maintenance",
+    "difficulty": "Intermediate",
+    "estTime": "1–1.5 hrs",
+    "summary": "Drain, refill (0.8 qt H-D Extended Life Coolant), and air-bleed Twin-Cooled ('17–'24) and Liquid-Cooled Heads ('23–'26) M8 cooling systems using built-in throttle bleed mode.",
+    "banner": {
+      "severity": "info",
+      "title": "Liquid Cooling Check",
+      "body": "Checks whether your selected bike uses Twin-Cooled / Liquid-Cooled Heads or is Oil-Cooled.",
+      "dynamicRule": "coolant-check"
+    },
+    "tools": [
+      "T25 / T27 Torx & 10 mm socket (lower fairing / pump shroud)",
+      "Spring hose-clamp pliers (or small screwdriver for worm clamps)",
+      "Clean coolant catch pan & narrow funnel",
+      "Inch-pound torque wrench (shroud & pump cover screws)"
+    ],
+    "parts": [
+      {
+        "name": "H-D Genuine Extended Life Antifreeze & Coolant (Pre-Mixed 50/50)",
+        "specOrPart": "0.8 qt (~25.6 oz) — silicate/nitrite/phosphate-free",
+        "bikeAwareKey": "coolant"
+      },
+      {
+        "name": "Replacement Hose Clamps (if removing crimped OEM ear clamps)",
+        "specOrPart": "Constant-tension spring clamps recommended"
+      }
+    ],
+    "tips": [
+      "FRAGILE PLASTIC PUMP BARB WARNING: Never yank or pry a stuck coolant hose straight off the electric water pump housing — gently twist the hose to break the seal (or carefully slit an old hose) so you don't snap the plastic barb!",
+      "Built-in Electronic Bleed Mode: Turn Ignition ON + RUN switch ON (do NOT start engine) -> hold throttle >50% open for 3 seconds -> pump and radiator fans run automatically to purge trapped air!",
+      "Turn the pressure cap clockwise until the locking tab hits the physical STOP — an unlocked cap boils over and sets P1019.",
+      "Use ONLY pre-mixed H-D Extended Life Coolant (0.8 qt total capacity) — never mix old green silicate coolant."
+    ],
+    "steps": [
+      "Ensure the engine and cooling system are 100% COLD before removing the pressure cap.",
+      "Remove lower coolant pump plastic shroud (and right lower fairing access panel on Twin-Cooled, or chin spoiler on '24+ center-radiator models).",
+      "Place catch pan under the coolant pump. Gently twist (do NOT pry!) the lower drain hose off the fragile plastic water-pump barb and remove the pressure cap to let all ~0.8 qt drain.",
+      "Reconnect the lower hose cleanly with a secure clamp and check all radiator hoses for chafing or cracks.",
+      "Fill slowly through the filler neck with H-D Extended Life 50/50 Coolant until level reaches the neck, and fill the recovery bottle to the COLD line.",
+      "Leave the pressure cap OFF and trigger Built-In Bleed Mode: Ignition ON + RUN switch ON (engine OFF) -> twist and hold throttle >50% open for 3 seconds until the pump & fans kick on.",
+      "Watch air bubbles purge at the filler neck and top off coolant continuously while the pump cycles (~1–2 minutes). Turn Ignition OFF to stop bleed mode.",
+      "Install the pressure cap and twist firmly until the safety tab clicks fully against the STOP. Top recovery bottle to the COLD line.",
+      "Reinstall shrouds/fairing panels, warm the bike up, verify fans cycle and zero P1019 codes, and re-check recovery bottle cold the next morning."
+    ],
+    "plate": {
+      "shape": "coolant-pump",
+      "title": "Coolant Pump, Radiator & Cap Checkpoints",
+      "subtitle": "0.8 qt Coolant — Fragile Plastic Barb Warning — Built-In Bleed Mode",
+      "aspect": 1.3,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.82, -0.62], [0.82, -0.62], [0.82, 0.62], [-0.82, 0.62]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.34, "y": 0.08, "r": 0.28, "rInner": 0.14, "label": "ELEC PUMP", "accent": "bore" },
+        { "type": "rect", "x": 0.42, "y": -0.18, "w": 0.56, "h": 0.48, "label": "RADIATOR", "accent": "machined" },
+        { "type": "circle", "x": 0.46, "y": 0.36, "r": 0.16, "label": "CAP STOP", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "cool-shroud-1", "order": 1, "group": "Pump Cover Shroud", "label": "Shroud Left Screw", "x": -0.64, "y": -0.36, "shankRatio": 0.75, "shankNote": "T25/T27 plastic cover screw", "socket": "T25 / T27", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 25, "max": 35 } },
+        { "id": "cool-shroud-2", "order": 2, "group": "Pump Cover Shroud", "label": "Shroud Right Screw", "x": -0.04, "y": -0.36, "shankRatio": 0.75, "shankNote": "T25/T27 plastic cover screw", "socket": "T25 / T27", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 25, "max": 35 } },
+        { "id": "cool-pump-1", "order": 3, "group": "Pump Mount", "label": "Pump Bracket Upper", "x": -0.56, "y": 0.32, "shankRatio": 0.9, "shankNote": "Isolator mount bolt", "socket": "10 mm", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 84 } },
+        { "id": "cool-pump-2", "order": 4, "group": "Pump Mount", "label": "Pump Bracket Lower", "x": -0.12, "y": 0.32, "shankRatio": 0.9, "shankNote": "Isolator mount bolt", "socket": "10 mm", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 84 } },
+        { "id": "cool-barb", "order": 5, "group": "Lower Drain Hose", "label": "Pump Hose Clamp (FRAGILE)", "x": -0.34, "y": 0.08, "shankRatio": 0.7, "shankNote": "Twist hose gently — DO NOT PRY!", "socket": "Hose Pliers", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Snug clamp firmly — protect plastic barb!" }] }, "warning": "Plastic water pump barbs snap easily if pried!" },
+        { "id": "cool-cap", "order": 6, "group": "Pressure Cap", "label": "Radiator Cap Locking Tab", "x": 0.46, "y": 0.36, "shankRatio": 0.6, "shankNote": "Turn fully clockwise to STOP", "socket": "Hand Only", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Turn until safety tab hits hard STOP" }] } }
+      ]
+    }
+  },
+  {
+    "id": "clutch-cable-lever-adjustment",
+    "number": 13,
+    "title": "Clutch Cable & Lever Adjustment",
+    "shortTitle": "Clutch Adjustment",
+    "category": "Maintenance",
+    "difficulty": "Beginner",
+    "estTime": "25–45 min",
+    "summary": "Cold clutch pushrod adjustment (~1/2 turn back from light seat), M8 2-piece cable red locking clip procedure, and 1/16\"–1/8\" nickel lever freeplay check.",
+    "banner": {
+      "severity": "warning",
+      "title": "Clutch System Check",
+      "body": "Checks whether your selected bike uses a mechanical cable clutch or a '17–'20 Touring hydraulic clutch.",
+      "dynamicRule": "clutch-hydraulic-check"
+    },
+    "tools": [
+      "T27 Torx bit (derby cover)",
+      "7/32\" Allen wrench & 11/16\" box wrench (pushrod adjuster & jam nut)",
+      "Small flathead screwdriver (popping M8 2-piece red locking clip)",
+      "Inch-pound torque wrench (derby cover & jam nut)",
+      "A US Nickel (~1/16\"–1/8\" lever freeplay gauge!)"
+    ],
+    "parts": [
+      {
+        "name": "Derby Cover Gasket (if worn/damaged)",
+        "specOrPart": "Match Softail vs Touring derby gasket"
+      },
+      {
+        "name": "DOT 4 Brake Fluid (ONLY on '17–'20 Hydraulic Clutch Touring)",
+        "specOrPart": "Flush hydraulic clutch fluid every 2 years",
+        "bikeAwareKey": "hydraulicClutch"
+      }
+    ],
+    "tips": [
+      "2017–2020 Touring, CVO & Trike models have a HYDRAULIC clutch — there is NO mechanical cable or pushrod adjustment! Flush DOT 4 fluid every 2 years instead.",
+      "ALWAYS perform the clutch pushrod adjustment with the engine & primary COLD (thermal expansion changes freeplay).",
+      "M8 2-piece clutch cable trick: pry open the RED locking clip on the mid-cable adjuster, compress the spring collar fully to give max slack, adjust pushrod cold, pump lever 3×, then snap the red clip closed to auto-set freeplay!",
+      "Final check: a nickel (~1/16\"–1/8\") should slip cleanly into the gap between the lever ferrule and perch when lightly pulling the lever."
+    ],
+    "steps": [
+      "Confirm bike has a mechanical cable clutch (2018+ Softail & 2021+ Touring/CVO/Trike). Ensure engine is COLD.",
+      "Slide rubber boot up the mid-cable adjuster along the front frame downtube. Pry open the RED locking clip gently, push the adjuster halves together to collapse spring slack, and re-latch clip temporarily to hold slack.",
+      "Stand bike upright (or keep leaned slightly on jiffy stand to keep fluid in) and remove the 5 T27 derby cover bolts in star order.",
+      "Loosen the 11/16\" pushrod locknut inside the center of the clutch pack. Turn the 7/32\" Allen adjuster screw inward clockwise ONLY until you feel very light resistance (do NOT push the diaphragm spring!).",
+      "Back the adjuster screw OUT (counter-clockwise) exactly 1/2 turn (verify your year manual — standard M8 is 1/2 turn out), hold the Allen dead-still, and torque the jam nut to 72–120 in-lbs.",
+      "Squeeze the clutch lever firmly 3 times to seat the ball-and-ramp mechanism cleanly.",
+      "Pop open the RED mid-cable locking clip so the internal spring automatically takes up cable slack, then press the red clip straight back in until locked and slide boot down.",
+      "Verify 1/16\"–1/8\" (thickness of a nickel) freeplay at the clutch lever perch — turn handlebars full left & full right to make sure freeplay never disappears.",
+      "Reinstall derby cover with gasket and torque the 5 bolts in star pattern to 84–108 in-lbs."
+    ],
+    "plate": {
+      "shape": "clutch-perch",
+      "title": "Clutch Pushrod Adjuster, Red Clip & Derby",
+      "subtitle": "Cold Pushrod (~1/2 Turn Out) + Red Clip Auto-Adjust + 1/16\"–1/8\" Freeplay",
+      "aspect": 1.35,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.86, -0.62], [0.86, -0.62], [0.86, 0.62], [-0.86, 0.62]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.34, "y": 0.0, "r": 0.44, "rInner": 0.18, "label": "PUSHROD HUB", "accent": "bore" },
+        { "type": "rect", "x": 0.48, "y": -0.26, "w": 0.52, "h": 0.24, "label": "RED CABLE CLIP", "accent": "warning" },
+        { "type": "rect", "x": 0.48, "y": 0.28, "w": 0.52, "h": 0.24, "label": "LEVER PERCH", "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "cladj-jam", "order": 1, "group": "Cold Pushrod", "label": "Pushrod Jam Nut (1/2 Turn Out)", "x": -0.34, "y": 0.0, "shankRatio": 0.8, "shankNote": "7/32\" Allen + 11/16\" jam nut", "socket": "11/16\" & 7/32\"", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 72, "max": 120 }, "warning": "Adjust COLD ONLY! Light seat, back out 1/2 turn, lock nut." },
+        { "id": "cladj-clip", "order": 2, "group": "2-Piece Cable", "label": "Red Locking Clip Adjuster", "x": 0.48, "y": -0.26, "shankRatio": 0.7, "shankNote": "Collapse to adjust -> release to tension", "socket": "Small Flathead", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Snap red clip fully closed -> check 1/16–1/8\" freeplay" }] } },
+        { "id": "cladj-perch", "order": 3, "group": "Handlebar Perch", "label": "Clutch Perch Clamp Bolts (×2)", "x": 0.48, "y": 0.28, "shankRatio": 0.85, "shankNote": "Verify if perch moved", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 60, "max": 80 } },
+        { "id": "cladj-d1", "order": 4, "group": "Derby Cover (Star)", "label": "Derby #1 (12:00)", "x": -0.34, "y": -0.48, "shankRatio": 0.7, "shankNote": "T27 screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cladj-d2", "order": 5, "group": "Derby Cover (Star)", "label": "Derby #2 (5:00)", "x": -0.06, "y": 0.38, "shankRatio": 0.7, "shankNote": "T27 screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cladj-d3", "order": 6, "group": "Derby Cover (Star)", "label": "Derby #3 (10:00)", "x": -0.78, "y": -0.14, "shankRatio": 0.7, "shankNote": "T27 screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cladj-d4", "order": 7, "group": "Derby Cover (Star)", "label": "Derby #4 (2:00)", "x": 0.1, "y": -0.14, "shankRatio": 0.7, "shankNote": "T27 screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } },
+        { "id": "cladj-d5", "order": 8, "group": "Derby Cover (Star)", "label": "Derby #5 (7:00)", "x": -0.62, "y": 0.38, "shankRatio": 0.7, "shankNote": "T27 screw", "socket": "T27 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 108 } }
+      ]
+    }
+  },
+  {
+    "id": "wheel-align-belt-tension",
+    "number": 14,
+    "title": "Rear Wheel Alignment & Belt Tension",
+    "shortTitle": "Wheel Align & Belt",
+    "category": "Maintenance",
+    "difficulty": "Intermediate",
+    "estTime": "30–60 min",
+    "summary": "Check and set drive belt deflection at 10 lb upward force, align rear axle evenly, reinstall the axle retaining E-clip, and verify early vs 2021+ rear axle torque.",
+    "banner": {
+      "severity": "warning",
+      "title": "Rear Axle Torque Split & Retaining E-Clip Reminder!",
+      "body": "Harley updated Touring rear axle torque from 95–105 ft-lbs ('17–'20 early M8) to 135–145 ft-lbs (2021+ Touring). Softails typically stay around 95–105 ft-lbs — ALWAYS verify your exact year/VIN service manual! Never forget to reinstall the axle retaining E-clip."
+    },
+    "tools": [
+      "H-D Belt Tension Gauge (10 lb calibrated plunger)",
+      "36 mm socket (Touring rear axle nut) OR 1-1/8\" / 29 mm (Softail — verify nut size)",
+      "1/2\" torque wrench (up to 150+ ft-lbs)",
+      "Needle-nose pliers (axle retaining E-clip)",
+      "Swingarm alignment gauge / wire ruler (swingarm pivot-to-axle check)"
+    ],
+    "parts": [
+      {
+        "name": "Spare Rear Axle Retaining E-Clip (if bent)",
+        "specOrPart": "Inspect E-clip groove cleanly before snapping on"
+      }
+    ],
+    "tips": [
+      "Check belt deflection COLD with the bike upright (or on jiffy stand per exact year manual — verify!) at the tightest spot in a full wheel rotation.",
+      "Deflection target at 10 lb upward force: 3/8–9/16\" (standard Touring/Softail ride height) OR 1/4–7/16\" (low-profile 12\" shock Touring specials). Confirm exact model spec in manual.",
+      "On cam-style Touring adjusters, rotating the axle head rotates BOTH cams together; on Softail jackscrew adjusters, turn left and right adjusters IDENTICAL flats and verify pivot-to-axle center distance on both sides.",
+      "Always re-check belt deflection AFTER torquing the rear axle nut — final torque often tightens the belt by 1/16\"!"
+    ],
+    "steps": [
+      "With transmission in NEUTRAL and belt cool, rotate the rear wheel and test deflection at 4 points around the belt to find the TIGHTEST spot.",
+      "Using a 10 lb belt tension gauge at the midpoint of the lower belt strand (use graduation marks on lower belt guard), compare against spec: 3/8–9/16\" (standard) or 1/4–7/16\" (low-profile).",
+      "If adjustment is needed, remove saddlebags/muffler (if blocking axle) and remove the retaining E-clip from the right end of the rear axle.",
+      "Loosen the rear axle nut (36 mm Touring / Softail axle nut) just enough for the cams or adjusters to move freely.",
+      "Adjust evenly: rotate cam adjuster (Touring) OR turn left & right adjuster screws equally (Softail), checking left vs right swingarm-pivot-to-axle center distance.",
+      "Verify belt tracks straight and centered on the rear pulley (not rubbing hard against flanges) while spinning the wheel forward.",
+      "Torque the rear axle nut to your bike's EXACT manual spec: 95–105 ft-lbs (early M8 / Softail) OR 135–145 ft-lbs (2021+ Touring — confirm year!).",
+      "Re-check belt deflection at 10 lb force after final torque, then snap the retaining E-clip securely into its axle groove and double-check it seats completely."
+    ],
+    "plate": {
+      "shape": "rear-swingarm",
+      "title": "Rear Swingarm, Axle Nut & Belt Adjuster",
+      "subtitle": "10 lb Deflection (3/8–9/16\" Std / 1/4–7/16\" Low) + E-Clip + Axle Split",
+      "aspect": 1.5,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.88, -0.44], [0.88, -0.58], [0.88, 0.58], [-0.88, 0.44]
+      ],
+      "features": [
+        { "type": "ring", "x": 0.48, "y": 0.0, "r": 0.28, "rInner": 0.14, "label": "REAR AXLE", "accent": "bore" },
+        { "type": "slot", "x": -0.22, "y": 0.0, "w": 0.82, "h": 0.16, "label": "DRIVE BELT (10 LB CHECK)", "accent": "machined" },
+        { "type": "circle", "x": 0.78, "y": 0.0, "r": 0.09, "label": "E-CLIP", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "aln-axle", "order": 1, "group": "Rear Axle (Year Split!)", "label": "Rear Axle Cone Nut", "x": 0.48, "y": 0.0, "shankRatio": 1.4, "shankNote": "Verify '17–'20 vs '21+ spec!", "socket": "36 mm / 1-1/8\"", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Early / Softail", "min": 95, "max": 105 }, { "label": "2021+ Touring", "min": 135, "max": 145 }], "varianceWarning": "CRITICAL SPLIT: Verify exact VIN/year manual before torquing!" }, "warning": "Re-check belt deflection AFTER final axle torque!" },
+        { "id": "aln-eclip", "order": 2, "group": "Safety Retainer", "label": "Axle Retaining E-Clip", "x": 0.78, "y": 0.0, "shankRatio": 0.5, "shankNote": "Must snap fully into groove", "socket": "Needle-Nose", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Snap fully into axle groove & verify spin" }] }, "warning": "Never ride without the axle E-clip installed!" },
+        { "id": "aln-adj-l", "order": 3, "group": "Belt Adjusters", "label": "Left Adjuster / Locknut", "x": 0.24, "y": -0.34, "shankRatio": 0.9, "shankNote": "Match right side equally", "socket": "1/2\" / 13 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 96, "max": 144, "displayNote": "Softail locknut; Touring uses cam" } },
+        { "id": "aln-adj-r", "order": 4, "group": "Belt Adjusters", "label": "Right Adjuster / Locknut", "x": 0.24, "y": 0.34, "shankRatio": 0.9, "shankNote": "Match left side equally", "socket": "1/2\" / 13 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 96, "max": 144 } },
+        { "id": "aln-guard-1", "order": 5, "group": "Belt Guard", "label": "Upper Belt Guard Front", "x": -0.58, "y": -0.32, "shankRatio": 0.75, "shankNote": "Guard mounting bolt", "socket": "7/16\" / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 120 } },
+        { "id": "aln-guard-2", "order": 6, "group": "Belt Guard", "label": "Upper Belt Guard Rear", "x": -0.08, "y": -0.38, "shankRatio": 0.75, "shankNote": "Guard mounting bolt", "socket": "7/16\" / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 84, "max": 120 } }
+      ]
+    }
+  },
+  {
+    "id": "drive-belt-sprockets",
+    "number": 15,
+    "title": "Final Drive Belt & Sprockets",
+    "shortTitle": "Drive Belt & Sprockets",
+    "category": "Maintenance",
+    "difficulty": "Advanced",
+    "estTime": "5–8 hrs",
+    "summary": "Final drive belt and front/rear pulley replacement featuring the 2-1/4\" LH-thread transmission sprocket nut, locking plate, and NEW one-time-use rear pulley bolts.",
+    "banner": {
+      "severity": "critical",
+      "title": "2-1/4\" LEFT-HAND Front Sprocket Nut & NEW Rear Pulley Bolts Only!",
+      "body": "The front transmission main drive gear nut (2-1/4\") is LEFT-HAND THREAD (turn CLOCKWISE to loosen, COUNTER-CLOCKWISE to tighten!). Rear sprocket/pulley bolts are ONE-TIME-USE — never reuse stretched pulley bolts, and torque them in strict star pattern."
+    },
+    "tools": [
+      "2-1/4\" deep transmission sprocket socket (with pilot sleeve)",
+      "Transmission pulley locking bar / tool",
+      "Primary teardown tools (inner & outer primary must come off to change belt!)",
+      "1/2\" torque wrench (up to 200 ft-lbs) & 5/8\" / 12-pt socket (rear pulley bolts)",
+      "Red Loctite 262 & Blue Loctite 243"
+    ],
+    "parts": [
+      {
+        "name": "NEW Final Drive Belt",
+        "specOrPart": "Verify exact tooth count (140T Touring / Softail width & length by model)"
+      },
+      {
+        "name": "NEW Rear Pulley Bolts (×5) — ONE-TIME-USE",
+        "specOrPart": "Replace all 5 bolts + verify lockplate/washers"
+      },
+      {
+        "name": "Inner Primary Seal, Main Drive Gear Seal & Primary Gaskets",
+        "specOrPart": "Replace seals while inner primary is off!"
+      },
+      {
+        "name": "Primary Fluid",
+        "specOrPart": "Formula+ (30 / 36 / 40 oz per bike)",
+        "bikeAwareKey": "primaryOil"
+      }
+    ],
+    "tips": [
+      "NEVER bend, twist, fold, or pry a carbon-fiber drive belt over pulley flanges — hidden snapped tensile cords cause sudden belt failure miles later.",
+      "Front transmission sprocket nut is 2-1/4\" LEFT-HAND THREAD — mark a paint line on the nut and shaft after seating to accurately verify the final angle turn (verify exact ft-lb + angle spec in manual!).",
+      "Clean wheel hub blind threads spotless with brake cleaner before installing 5 NEW rear pulley bolts in star pattern (55–65 ft-lbs standard / verify if your wheel uses 77–83 ft-lbs flange spec!).",
+      "Always inspect front & rear pulley teeth for sharp \"shark-fin\" hooking — a new belt on worn pulleys wears out rapidly."
+    ],
+    "steps": [
+      "Disconnect negative battery, drain primary, and remove outer primary cover, compensator, clutch assembly, and inner primary housing (plus swingarm pivot clearance on Touring if required).",
+      "Remove the 2 locking plate screws on the front transmission sprocket and slide off the lockplate.",
+      "Lock the front pulley and turn the 2-1/4\" LH-thread sprocket nut CLOCKWISE to loosen. Remove front pulley and inspect/replace transmission oil seals.",
+      "Remove the rear wheel, unbolt the 5 old rear pulley bolts (discard them!), and inspect hub threads.",
+      "Install rear sprocket with 5 NEW one-time-use pulley bolts (Red 262 if not pre-patched), torquing in strict STAR pattern to 55–65 ft-lbs (confirm exact wheel spec in manual!).",
+      "Loop the NEW drive belt carefully without kinking/creasing it onto the front transmission pulley and slide pulley onto main drive gear splines.",
+      "Apply Red 262 to the 2-1/4\" LH-thread sprocket nut; torque COUNTER-CLOCKWISE per manual (typically 100 ft-lbs + 35–45° angle — verify exact year manual!).",
+      "Install front pulley lockplate (flip plate if needed to align bolt holes without backing nut off!) and torque 2 lockplate screws (90–110 in-lbs w/ Blue 243).",
+      "Reinstall inner primary, compensator (NEW bolt 10500031), LH clutch nut, outer primary, and rear wheel. Set belt tension at 10 lb force and torque rear axle."
+    ],
+    "plate": {
+      "shape": "drive-sprocket",
+      "title": "Front Trans Sprocket (2-1/4\" LH) & Rear Pulley",
+      "subtitle": "LH Front Nut + Lockplate + 5 NEW Rear Pulley Bolts (Star Pattern)",
+      "aspect": 1.5,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.86, -0.58], [0.86, -0.58], [0.86, 0.58], [-0.86, 0.58]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.44, "y": 0.0, "r": 0.34, "rInner": 0.16, "label": "FRONT 2-1/4\" LH", "accent": "warning" },
+        { "type": "ring", "x": 0.4, "y": 0.0, "r": 0.44, "rInner": 0.2, "label": "REAR PULLEY", "accent": "bore" }
+      ],
+      "bolts": [
+        { "id": "belt-front-nut", "order": 1, "group": "Front Trans Sprocket", "label": "2-1/4\" Trans Sprocket Nut (LH)", "x": -0.44, "y": 0.0, "shankRatio": 0.9, "shankNote": "LEFT-HAND THREAD!", "socket": "2-1/4\" Deep", "threadlocker": "Red 262", "leftHandThread": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Seat", "min": 100, "max": 100 }, { "action": "+35° to 45° angle (verify manual)" }], "varianceWarning": "LEFT-HAND THREAD (tighten CCW). Verify exact year angle spec!" }, "warning": "LEFT-HAND THREAD: Turn COUNTER-CLOCKWISE to tighten!" },
+        { "id": "belt-lock-1", "order": 2, "group": "Front Lockplate", "label": "Lockplate Screw Upper", "x": -0.44, "y": -0.26, "shankRatio": 0.7, "shankNote": "1/4-20 lockplate screw", "socket": "3/16\" Allen / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 110 } },
+        { "id": "belt-lock-2", "order": 3, "group": "Front Lockplate", "label": "Lockplate Screw Lower", "x": -0.44, "y": 0.26, "shankRatio": 0.7, "shankNote": "1/4-20 lockplate screw", "socket": "3/16\" Allen / T27", "threadlocker": "Blue 243", "torque": { "baseUnit": "in-lbs", "min": 90, "max": 110 } },
+        { "id": "belt-rp-1", "order": 4, "group": "Rear Pulley (NEW Star)", "label": "Rear Pulley #1 (12:00)", "x": 0.4, "y": -0.34, "shankRatio": 1.3, "shankNote": "NEW Grade-8 pulley bolt", "socket": "5/8\" Hex / 12-pt", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 55, "max": 65, "varianceWarning": "55–65 ft-lbs typical; some Touring cast-wheel flange bolts spec 77–83 ft-lbs — verify year manual!" }, "warning": "ONE-TIME-USE! Never reuse rear pulley bolts." },
+        { "id": "belt-rp-2", "order": 5, "group": "Rear Pulley (NEW Star)", "label": "Rear Pulley #2 (5:00)", "x": 0.6, "y": 0.28, "shankRatio": 1.3, "shankNote": "NEW Grade-8 pulley bolt", "socket": "5/8\" Hex / 12-pt", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 55, "max": 65 } },
+        { "id": "belt-rp-3", "order": 6, "group": "Rear Pulley (NEW Star)", "label": "Rear Pulley #3 (10:00)", "x": 0.08, "y": -0.1, "shankRatio": 1.3, "shankNote": "NEW Grade-8 pulley bolt", "socket": "5/8\" Hex / 12-pt", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 55, "max": 65 } },
+        { "id": "belt-rp-4", "order": 7, "group": "Rear Pulley (NEW Star)", "label": "Rear Pulley #4 (2:00)", "x": 0.72, "y": -0.1, "shankRatio": 1.3, "shankNote": "NEW Grade-8 pulley bolt", "socket": "5/8\" Hex / 12-pt", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 55, "max": 65 } },
+        { "id": "belt-rp-5", "order": 8, "group": "Rear Pulley (NEW Star)", "label": "Rear Pulley #5 (7:00)", "x": 0.2, "y": 0.28, "shankRatio": 1.3, "shankNote": "NEW Grade-8 pulley bolt", "socket": "5/8\" Hex / 12-pt", "threadlocker": "Red 262", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "min": 55, "max": 65 } }
+      ]
+    }
+  },
+  {
+    "id": "tires-wear-date-balance",
+    "number": 16,
+    "title": "Tires: Wear, DOT Date & Balance",
+    "shortTitle": "Tires & DOT Decoder",
+    "category": "Maintenance",
+    "difficulty": "Beginner",
+    "estTime": "30–90 min",
+    "summary": "Cold tire pressure reference (36 F / 40 R psi), 1/32\" minimum tread inspection, valve-stem balance dot alignment, live 4-digit DOT WWYY date decoder, and ABS bearing check.",
+    "specialWidget": "dot-decoder",
+    "tools": [
+      "Calibrated tire pressure gauge & tread depth gauge (32nds of an inch)",
+      "Wheel removal sockets (front 15/16\"/24 mm + fork pinch, rear 36 mm)",
+      "Static wheel balancer & adhesive wheel weights (if mounting DIY)",
+      "Torque wrenches (front & rear axle, caliper bolts)"
+    ],
+    "parts": [
+      {
+        "name": "Matching Load-Rated Motorcycle Tires + NEW Valve Stems",
+        "specOrPart": "Always replace rubber/metal valve stems & O-rings on tire swap"
+      },
+      {
+        "name": "ABS Wheel Bearings (inspect every tire change!)",
+        "specOrPart": "Verify smooth spin — ABS magnetic encoder faces WSS sensor!"
+      }
+    ],
+    "tips": [
+      "Cold pressure reference: 36 psi Front / 40 psi Rear for 2-wheel M8s (Trike rear: 26 psi). Always verify your frame downtube label & tire sidewall max!",
+      "Minimum tread depth is 1/32\" (0.8 mm) — replace proactively at 2/32\" for rain traction, and replace any tire 5–6+ years old regardless of remaining tread.",
+      "Line up the tire's painted balance dot (lightest point) directly with the valve stem (heaviest point) to minimize stick-on wheel weights.",
+      "ABS WARNING: If replacing wheel bearings during a tire swap, the ABS bearing's magnetic encoder seal (olive/brown side) MUST face the wheel speed sensor or you will trigger C1021/C1023!"
+    ],
+    "steps": [
+      "Check cold tire pressures before riding (36 F / 40 R psi ref; 26 R psi on Trike) and inspect sidewalls for weather-checking or bulges.",
+      "Measure center and shoulder tread depth with a 32nds gauge: replace immediately if <= 1/32\" (or cupped/squared off).",
+      "Find the 4-digit DOT code (WWYY) on the sidewall and enter it into the live DOT Decoder below — plan replacement at 5–6+ years.",
+      "If removing wheels for tire mounting: note exact left/right spacer orientation and protect brake rotors.",
+      "While wheels are off, spin wheel bearings by finger to check for roughness/grittiness and confirm ABS encoder orientation.",
+      "During tire mounting, verify rotation directional arrow matches wheel travel and align the balance dot with the valve stem.",
+      "Static-balance wheel cleanly using adhesive weights centered on the rim spine.",
+      "Reinstall wheel: torque front axle nut (70–75 ft-lbs Touring / verify Softail), bounce forks twice, THEN torque lower fork axle pinch bolt (132–180 in-lbs). Pump brakes firm before moving!"
+    ],
+    "plate": {
+      "shape": "wheel-hub",
+      "title": "Wheel Hub, Front Axle & Balance Checkpoints",
+      "subtitle": "36 F / 40 R psi Cold — Align Balance Dot to Valve Stem — ABS Bearing Check",
+      "aspect": 1.0,
+      "plateDepth": 0.18,
+      "outline": [
+        [0.0, -0.88], [0.62, -0.62], [0.88, 0.0], [0.62, 0.62],
+        [0.0, 0.88], [-0.62, 0.62], [-0.88, 0.0], [-0.62, -0.62]
+      ],
+      "features": [
+        { "type": "ring", "x": 0.0, "y": 0.0, "r": 0.72, "rInner": 0.56, "label": "RIM & DOT", "accent": "machined" },
+        { "type": "ring", "x": 0.0, "y": 0.0, "r": 0.24, "rInner": 0.12, "label": "AXLE / ABS BRG", "accent": "bore" },
+        { "type": "circle", "x": 0.0, "y": -0.64, "r": 0.08, "label": "VALVE DOT", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "tir-f-axle", "order": 1, "group": "Front Wheel Axle", "label": "Front Axle Nut", "x": 0.0, "y": 0.0, "shankRatio": 1.35, "shankNote": "Verify exact Softail vs Touring spec", "socket": "15/16\" / 24 mm", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 70, "max": 75, "varianceWarning": "Touring 70–75 ft-lbs typical; Softail inverted/conventional forks vary (60–75 ft-lbs) — check manual!" } },
+        { "id": "tir-pinch", "order": 2, "group": "Fork Alignment", "label": "Lower Fork Axle Pinch Bolt", "x": -0.34, "y": 0.28, "shankRatio": 1.0, "shankNote": "Bounce forks twice FIRST!", "socket": "1/4\" Allen / 12 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 132, "max": 180 }, "warning": "Bounce front forks 2–3× (no front brake) BEFORE tightening pinch bolt!" },
+        { "id": "tir-cal-1", "order": 3, "group": "Brake Caliper", "label": "Caliper Mount Upper", "x": 0.44, "y": -0.22, "shankRatio": 1.15, "shankNote": "10 mm 12-pt caliper bolt", "socket": "10 mm 12-pt", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 28, "max": 38 } },
+        { "id": "tir-cal-2", "order": 4, "group": "Brake Caliper", "label": "Caliper Mount Lower", "x": 0.44, "y": 0.22, "shankRatio": 1.15, "shankNote": "10 mm 12-pt caliper bolt", "socket": "10 mm 12-pt", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 28, "max": 38 } },
+        { "id": "tir-valve", "order": 5, "group": "Balance Alignment", "label": "Valve Stem & Balance Dot", "x": 0.0, "y": -0.64, "shankRatio": 0.65, "shankNote": "Align painted tire dot here", "socket": "Valve Tool", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "36 F / 40 R psi cold (26 R Trike)" }] } }
+      ]
+    }
+  }
+]

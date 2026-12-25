@@ -1,0 +1,432 @@
+[
+  {
+    "id": "handlebars-risers",
+    "number": 17,
+    "title": "Handlebars & Risers",
+    "shortTitle": "Handlebars & Risers",
+    "category": "Controls & Chassis",
+    "difficulty": "Intermediate",
+    "estTime": "2.5–5 hrs",
+    "summary": "Swap handlebars or tall risers safely with ZERO-GAP FRONT clamp torque, Blue 243 riser base bolts, green TGS plug protection, and front brake switch wedge.",
+    "banner": {
+      "severity": "warning",
+      "title": "Zero-Gap Front Clamp, Green TGS Plug & Brake Lever Wedge!",
+      "body": "Always insert a 5/32\" cardboard wedge in the front brake lever BEFORE loosening the right switch housing (prevents snapping the brake light switch plunger -> B2262). Handle the green Twist Grip Sensor (TGS) plug inside bars ultra-gently (stressing it causes P1510/P2122 limp mode!)."
+    },
+    "tools": [
+      "5/32\" cardboard/plastic wedge (front brake lever switch protection!)",
+      "T25 & T27 Torx bits (switch housings & master cylinder/perch clamps)",
+      "5/16\" Allen & 3/4\" socket (riser top clamp & lower base bolts)",
+      "Inch-pound & foot-pound torque wrenches",
+      "Wire pulling lube / string (internal bar wiring) & Blue Loctite 243"
+    ],
+    "parts": [
+      {
+        "name": "Handlebars, Risers & Polyurethane Riser Bushings",
+        "specOrPart": "Poly bushings strongly recommended for tall bars/risers"
+      },
+      {
+        "name": "CAN-Bus Wire Extensions, Clutch Cable & Brake Line (if +2\" taller)",
+        "specOrPart": "Verify cable/hose slack at full left & right steering lock"
+      }
+    ],
+    "tips": [
+      "4-BOLT RISER CLAMP RULE: Tighten the TWO FRONT clamp bolts FIRST until the top clamp sits ZERO-GAP flush against the riser, THEN torque the two REAR bolts to 12–18 ft-lbs (the gap belongs ONLY at the rear!).",
+      "Apply Blue 243 to the 2 riser base bolts under the upper triple tree and torque to 30–40 ft-lbs.",
+      "NEVER yank on the throttle-by-wire green TGS plug inside the right bar — many DIYers replace it with a continuous one-piece TGS sensor (32700050A) during ape/T-bar swaps.",
+      "Torque T25 switch housing screws gently to 35–45 in-lbs while checking that ZERO CAN-bus wires are pinched at the housing seam."
+    ],
+    "steps": [
+      "Cover the fuel tank and front fender with thick moving blankets! Disconnect negative battery terminal.",
+      "Insert a 5/32\" cardboard wedge between the front brake lever and bracket BEFORE loosening the right switch housing or master cylinder clamp.",
+      "Loosen T25 switch housing screws (4 total) and T27 clutch/brake clamp bolts; drape master cylinder upright so air doesn't enter the line.",
+      "Unplug CAN-bus switch connectors and Twist Grip Sensor under tank/fairing, pull stock bars out, and install poly riser bushings if upgrading.",
+      "Bolt risers to upper triple tree using Blue 243 on the 2 riser base bolts: torque to 30–40 ft-lbs.",
+      "Route internal bar wiring carefully (be ultra-gentle with the green TGS connector!) and verify throttle grip snaps back crisply with zero bind.",
+      "Center new handlebars in risers and install 4-bolt top clamp: tighten FRONT 2 bolts FIRST to ZERO GAP, then torque REAR 2 bolts to 12–18 ft-lbs (and confirm front 2 at 12–18 ft-lbs).",
+      "Reinstall switch housings & perch clamps: verify zero pinched wires, torque T25 switch screws to 35–45 in-lbs, and T27 brake/clutch clamps to 60–80 in-lbs.",
+      "Remove the brake lever cardboard wedge LAST! Reconnect battery, test brake light, turn signals, throttle return, and full left/right steering lock clearance."
+    ],
+    "plate": {
+      "shape": "riser-clamp",
+      "title": "4-Bolt Riser Clamp, Base Bolts & T25 Switch Housings",
+      "subtitle": "ZERO-GAP FRONT First -> Rear 12–18 ft-lbs | Base 30–40 ft-lbs (Blue 243)",
+      "aspect": 1.35,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.84, -0.62], [0.84, -0.62], [0.84, 0.62], [-0.84, 0.62]
+      ],
+      "features": [
+        { "type": "rect", "x": -0.22, "y": 0.0, "w": 0.96, "h": 0.42, "label": "HANDLEBAR TUBE", "accent": "bore" },
+        { "type": "rect", "x": -0.22, "y": -0.44, "w": 0.62, "h": 0.14, "label": "FRONT = ZERO GAP", "accent": "warning" },
+        { "type": "circle", "x": 0.58, "y": 0.0, "r": 0.22, "label": "T25 SWITCH", "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "bar-top-fl", "order": 1, "group": "Top Clamp (ZERO-GAP FRONT)", "label": "Front-Left Clamp Bolt", "x": -0.46, "y": -0.26, "shankRatio": 1.1, "shankNote": "Tighten FIRST to zero gap", "socket": "5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 12, "max": 18 }, "warning": "Close FRONT gap to ZERO first; gap belongs at the REAR!" },
+        { "id": "bar-top-fr", "order": 2, "group": "Top Clamp (ZERO-GAP FRONT)", "label": "Front-Right Clamp Bolt", "x": 0.02, "y": -0.26, "shankRatio": 1.1, "shankNote": "Tighten FIRST to zero gap", "socket": "5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 12, "max": 18 } },
+        { "id": "bar-top-rl", "order": 3, "group": "Top Clamp (Rear Second)", "label": "Rear-Left Clamp Bolt", "x": -0.46, "y": 0.26, "shankRatio": 1.1, "shankNote": "Torque AFTER front is zero-gap", "socket": "5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 12, "max": 18 } },
+        { "id": "bar-top-rr", "order": 4, "group": "Top Clamp (Rear Second)", "label": "Rear-Right Clamp Bolt", "x": 0.02, "y": 0.26, "shankRatio": 1.1, "shankNote": "Torque AFTER front is zero-gap", "socket": "5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 12, "max": 18 } },
+        { "id": "bar-base-l", "order": 5, "group": "Riser Base (Under Tree)", "label": "Left Riser Base Bolt", "x": -0.46, "y": 0.52, "shankRatio": 1.5, "shankNote": "1/2-13 bolt w/ washer", "socket": "3/4\" Hex", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 40 } },
+        { "id": "bar-base-r", "order": 6, "group": "Riser Base (Under Tree)", "label": "Right Riser Base Bolt", "x": 0.02, "y": 0.52, "shankRatio": 1.5, "shankNote": "1/2-13 bolt w/ washer", "socket": "3/4\" Hex", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 40 } },
+        { "id": "bar-sw-top", "order": 7, "group": "Switch Housing", "label": "Switch Housing Upper T25", "x": 0.58, "y": -0.26, "shankRatio": 0.7, "shankNote": "Keep brake wedge in until done!", "socket": "T25 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 35, "max": 45 } },
+        { "id": "bar-sw-bot", "order": 8, "group": "Switch Housing", "label": "Switch Housing Lower T25", "x": 0.58, "y": 0.26, "shankRatio": 0.7, "shankNote": "Check zero pinched wires", "socket": "T25 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 35, "max": 45 } }
+      ]
+    }
+  },
+  {
+    "id": "brakes-pads-rotors",
+    "number": 18,
+    "title": "Brakes, Pads & Rotors",
+    "shortTitle": "Brakes & Rotors",
+    "category": "Controls & Chassis",
+    "difficulty": "Intermediate",
+    "estTime": "1–2.5 hrs",
+    "summary": "Safe brake pad swap, DOT 4 ABS-compatible flush, NEW one-time-use rotor bolts (front 16–24 vs rear 30–45 ft-lbs), and gentle reservoir screw torque.",
+    "banner": {
+      "severity": "critical",
+      "title": "DOT 4 ONLY — NEW Rotor Bolts Only — Pump Brakes Firm Before Rolling!",
+      "body": "NEVER mix DOT 5 silicone into DOT 4 ABS brake systems. Rotor bolts are ONE-TIME-USE (Front: 16–24 ft-lbs vs Rear: 30–45 ft-lbs, star pattern). Protect all paint from DOT 4, and pump BOTH brake lever and pedal rock-firm BEFORE rolling the bike off the lift!"
+    },
+    "tools": [
+      "10 mm 12-point socket (Brembo/M8 caliper mounting bolts)",
+      "T40 / T45 Torx bit (front & rear rotor bolts)",
+      "1/4\" 12-point / 5 mm Allen (pad retaining pins) & #2 Phillips (reservoir cap)",
+      "Inch-pound (6–120 in-lbs) & Foot-pound torque wrenches",
+      "Clean brake fluid syringe, clear bleed hose & fresh sealed bottle of DOT 4",
+      "Brake parts cleaner & lint-free towels (cover tank/fenders!)"
+    ],
+    "parts": [
+      {
+        "name": "DOT 4 Brake Fluid (Fresh Sealed Bottle — ABS Safe)",
+        "specOrPart": "H-D DOT 4 Platinum Label (NEVER DOT 5!)",
+        "bikeAwareKey": "brakeFluid"
+      },
+      {
+        "name": "Brake Pads (Front/Rear) & Rotors (if below min thickness)",
+        "specOrPart": "Check rotor min thickness stamped on rotor carrier"
+      },
+      {
+        "name": "NEW One-Time-Use Rotor Bolts (×5 per rotor)",
+        "specOrPart": "Front 5/16\" bolts (16–24 ft-lbs) vs Rear 3/8\" bolts (30–45 ft-lbs)"
+      }
+    ],
+    "tips": [
+      "Watch master cylinder fluid level when pushing caliper pistons back for new thick pads — siphon excess fluid out so DOT 4 doesn't overflow onto paint (DOT 4 eats paint immediately!).",
+      "Wash dirty caliper pistons with mild soapy water or brake-safe cleaner and an old toothbrush BEFORE pushing them back into the caliper seals.",
+      "Torque master cylinder reservoir cover screws gently to ONLY 6–8 in-lbs — they strip very easily.",
+      "On ABS models, a full internal ABS HCU valve bleed requires an ABS scan/bleed tool (Digital Tech / ITM / TechnoResearch) if air ever enters the pump."
+    ],
+    "steps": [
+      "Drape clean towels over the fuel tank, painted controls, and front fender (DOT 4 instantly damages paint).",
+      "Crack the master cylinder reservoir cap (or siphon a little fluid) so pushing pistons back won't overflow.",
+      "Break loose pad retaining pins BEFORE unbolting the caliper, then remove the 2 caliper mounting bolts (10 mm 12-pt) and slide caliper off rotor.",
+      "Remove old pads, clean exposed piston walls thoroughly, and gently press pistons flush back into the caliper.",
+      "If replacing rotors: remove wheel, discard all 5 old rotor bolts, clean rotor faces with brake cleaner, and torque 5 NEW rotor bolts in strict STAR pattern: FRONT 16–24 ft-lbs / REAR 30–45 ft-lbs!",
+      "Install new brake pads cleanly onto abutment clips, reinstall pad retaining pin (75–102 in-lbs), slide caliper over rotor, and torque caliper mounting bolts to 28–38 ft-lbs.",
+      "Flush fresh DOT 4 through bleeder screws until crystal clear (keep reservoir topped up so air never gets pulled into the ABS module!). Torque bleeders gently (35–60 in-lbs).",
+      "Set reservoir fluid to spec, seat rubber diaphragm, and torque reservoir cover screws to ONLY 6–8 in-lbs.",
+      "CRITICAL SAFETY CHECK: Pump the front brake lever and rear brake pedal repeatedly until rock-firm BEFORE rolling the bike off the lift, then bed new pads gently!"
+    ],
+    "plate": {
+      "shape": "brake-rotor",
+      "title": "Brake Rotor (Star Pattern), Caliper & Reservoir",
+      "subtitle": "NEW Rotor Bolts: Front 16–24 / Rear 30–45 ft-lbs | Reservoir: 6–8 in-lbs",
+      "aspect": 1.25,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.86, -0.66], [0.86, -0.66], [0.86, 0.66], [-0.86, 0.66]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.26, "y": 0.0, "r": 0.54, "rInner": 0.28, "label": "BRAKE ROTOR", "accent": "bore" },
+        { "type": "rect", "x": 0.54, "y": -0.14, "w": 0.42, "h": 0.56, "label": "CALIPER", "accent": "machined" },
+        { "type": "rect", "x": 0.54, "y": 0.44, "w": 0.42, "h": 0.22, "label": "RESERVOIR", "accent": "warning" }
+      ],
+      "bolts": [
+        { "id": "brk-rot-1", "order": 1, "group": "NEW Rotor Bolts (Star)", "label": "Rotor #1 (12:00)", "x": -0.26, "y": -0.34, "shankRatio": 0.9, "shankNote": "ONE-TIME-USE (Front 5/16\" / Rear 3/8\")", "socket": "T40 / T45 Torx", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Front Rotor", "min": 16, "max": 24 }, { "label": "Rear Rotor", "min": 30, "max": 45 }], "varianceWarning": "Front vs Rear bolts have DIFFERENT torque specs — never mix!" }, "warning": "ONE-TIME-USE bolts! Torque in star pattern." },
+        { "id": "brk-rot-2", "order": 2, "group": "NEW Rotor Bolts (Star)", "label": "Rotor #2 (5:00)", "x": -0.06, "y": 0.28, "shankRatio": 0.9, "shankNote": "NEW rotor bolt", "socket": "T40 / T45 Torx", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Front", "min": 16, "max": 24 }, { "label": "Rear", "min": 30, "max": 45 }] } },
+        { "id": "brk-rot-3", "order": 3, "group": "NEW Rotor Bolts (Star)", "label": "Rotor #3 (10:00)", "x": -0.58, "y": -0.1, "shankRatio": 0.9, "shankNote": "NEW rotor bolt", "socket": "T40 / T45 Torx", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Front", "min": 16, "max": 24 }, { "label": "Rear", "min": 30, "max": 45 }] } },
+        { "id": "brk-rot-4", "order": 4, "group": "NEW Rotor Bolts (Star)", "label": "Rotor #4 (2:00)", "x": 0.06, "y": -0.1, "shankRatio": 0.9, "shankNote": "NEW rotor bolt", "socket": "T40 / T45 Torx", "threadlocker": "None", "oneTimeUse": true, "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Front", "min": 16, "max": 24 }, { "label": "Rear", "min": 30, "max": 45 }] } },
+        { "id": "brk-rot-5", "order": 5, "group": "NEW Rotor Bolts (Star)", "label": "Rotor #5 (7:00)", "x": -0.46, "y": 0.28, "shankRatio": 0.9, "shankNote": "NEW rotor bolt", "socket": "T40 / T45 Torx", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "Front", "min": 16, "max": 24 }, { "label": "Rear", "min": 30, "max": 45 }] } },
+        { "id": "brk-cal-1", "order": 6, "group": "Brake Caliper", "label": "Caliper Mount Upper", "x": 0.54, "y": -0.32, "shankRatio": 1.25, "shankNote": "10 mm 12-pt caliper bolt", "socket": "10 mm 12-pt", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 28, "max": 38 } },
+        { "id": "brk-cal-2", "order": 7, "group": "Brake Caliper", "label": "Caliper Mount Lower", "x": 0.54, "y": 0.04, "shankRatio": 1.25, "shankNote": "10 mm 12-pt caliper bolt", "socket": "10 mm 12-pt", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 28, "max": 38 } },
+        { "id": "brk-pin", "order": 8, "group": "Brake Pads", "label": "Pad Retaining Pin", "x": 0.38, "y": -0.14, "shankRatio": 1.0, "shankNote": "Loosen before unbolting caliper", "socket": "1/4\" 12-pt / 5 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 75, "max": 102 } },
+        { "id": "brk-res", "order": 9, "group": "Master Cylinder", "label": "Reservoir Cover Screws (×2)", "x": 0.54, "y": 0.44, "shankRatio": 0.55, "shankNote": "VERY delicate aluminum threads!", "socket": "#2 Phillips", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 6, "max": 8 }, "warning": "ONLY 6–8 in-lbs! Do not overtighten." }
+      ]
+    }
+  },
+  {
+    "id": "front-fork-oil-springs",
+    "number": 19,
+    "title": "Front Fork Oil & Springs",
+    "shortTitle": "Front Fork Oil",
+    "category": "Controls & Chassis",
+    "difficulty": "Intermediate",
+    "estTime": "2.5–4 hrs",
+    "summary": "Safe fork cap removal under spring preload, precise mm air-gap fork oil measurement (collapsed & spring out), and fork-bounce lower slider alignment before pinching the axle.",
+    "banner": {
+      "severity": "warning",
+      "title": "SPRING PRELOAD CAP WARNING & Measure by mm Air Gap!",
+      "body": "Fork top caps are under heavy spring tension — wear safety glasses and maintain firm downward palm pressure on the last threads so the cap doesn't launch! Always measure fork oil by mm AIR GAP (fork leg fully compressed, spring REMOVED) rather than guessing bottle volume."
+    },
+    "tools": [
+      "Fork cap socket (1-3/8\" / 35 mm or inverted fork cap tool per model)",
+      "Fork oil level syringe with mm ruler gauge",
+      "T45 / 5/16\" Allen & 1/2\" sockets (triple tree pinch bolts)",
+      "Safety glasses & soft-jaw vise (or wrap tubes in leather)",
+      "Torque wrenches (inch-pound & foot-pound)"
+    ],
+    "parts": [
+      {
+        "name": "Hydraulic Fork Oil (Type E or cartridge kit spec)",
+        "specOrPart": "2 bottles (16 oz each) — set final level by exact mm air gap"
+      },
+      {
+        "name": "Upgraded Springs / Cartridges & Fork Cap O-Rings",
+        "specOrPart": "Inspect oil seals & dust wipers; replace if weeping"
+      }
+    ],
+    "tips": [
+      "Loosen the UPPER triple tree pinch bolt BEFORE cracking the fork cap loose (and leave the LOWER triple pinch bolt snug to hold the tube while breaking the cap free!).",
+      "Pump the damper rod slowly 10+ times after pouring fresh oil to bleed all trapped air before measuring your mm air gap.",
+      "Verify your exact bike's mm air-gap spec in the Service Manual (or aftermarket spring/cartridge sheet — inverted 43/47 mm forks differ from 49 mm conventional DBV forks).",
+      "FORK ALIGNMENT RULE: After torquing the front axle, set the bike on the floor and bounce the front forks hard 2–3 times (WITHOUT touching the front brake) so the lower slider self-centers BEFORE torquing the axle pinch bolt!"
+    ],
+    "steps": [
+      "Support bike securely on a level lift with front wheel completely off the ground. Cover front fender and fuel tank.",
+      "Remove front brake caliper(s), front fender, and front wheel. Loosen UPPER triple clamp pinch bolt, break fork cap loose 1/4 turn (do not remove yet!), then loosen LOWER triple clamp pinch bolts and slide fork leg out.",
+      "Wear safety glasses! Hold fork leg upright, press down firmly on the fork cap while unscrewing the last threads so spring preload cannot launch the cap.",
+      "Remove spacer, washer, and fork spring. Invert the fork leg over a drain pan and pump slowly 10–15 times to drain old fork oil completely.",
+      "If installing upgraded springs or drop-in cartridges, assemble per kit instructions.",
+      "Pour fresh fork oil into the tube (spring OUT, leg vertically upright & fully collapsed). Pump tube/damper 10 times slowly to purge all air bubbles.",
+      "Set the fork oil level gauge to your exact manual/kit mm AIR GAP from the top rim of the collapsed fork tube and siphon excess oil cleanly.",
+      "Install fork spring (tightly wound coils up or down per manual/kit), washer, spacer, and thread fork cap carefully with fresh O-ring; torque fork cap (30–50 ft-lbs per model manual).",
+      "Slide fork tubes to exact factory protrusion height in triple trees; torque lower triple pinch bolts (30–35 ft-lbs) and upper pinch bolts (30–35 ft-lbs — verify Softail vs Touring).",
+      "Reinstall fender, calipers (28–38 ft-lbs), and front wheel (axle 70–75 ft-lbs). Lower bike, bounce front forks 2–3 times WITHOUT front brake, THEN torque axle pinch bolt (132–180 in-lbs)."
+    ],
+    "plate": {
+      "shape": "fork-triple",
+      "title": "Front Fork Tubes, Triple Clamps & Axle Pinch",
+      "subtitle": "Preload Cap Warning — Measure mm Air Gap — Bounce Forks Before Pinch Bolt!",
+      "aspect": 1.15,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.78, -0.78], [0.78, -0.78], [0.78, 0.78], [-0.78, 0.78]
+      ],
+      "features": [
+        { "type": "rect", "x": -0.44, "y": 0.0, "w": 0.24, "h": 1.36, "label": "LEFT FORK", "accent": "bore" },
+        { "type": "rect", "x": 0.44, "y": 0.0, "w": 0.24, "h": 1.36, "label": "RIGHT FORK", "accent": "bore" },
+        { "type": "rect", "x": 0.0, "y": -0.44, "w": 1.34, "h": 0.2, "label": "UPPER TREE", "accent": "machined" },
+        { "type": "rect", "x": 0.0, "y": 0.1, "w": 1.34, "h": 0.22, "label": "LOWER TREE", "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "frk-cap-l", "order": 1, "group": "Fork Top Caps (PRELOAD!)", "label": "Left Fork Cap", "x": -0.44, "y": -0.68, "shankRatio": 0.85, "shankNote": "Under spring tension — wear glasses!", "socket": "35 mm / 1-3/8\"", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 50, "varianceWarning": "49 mm DBV vs 43/47 mm inverted cap torque varies — verify manual!" }, "warning": "Hold firm downward pressure on last threads!" },
+        { "id": "frk-cap-r", "order": 2, "group": "Fork Top Caps (PRELOAD!)", "label": "Right Fork Cap", "x": 0.44, "y": -0.68, "shankRatio": 0.85, "shankNote": "Under spring tension — wear glasses!", "socket": "35 mm / 1-3/8\"", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 50 } },
+        { "id": "frk-up-l", "order": 3, "group": "Upper Triple Clamp", "label": "Upper Tree Left Pinch", "x": -0.58, "y": -0.44, "shankRatio": 1.1, "shankNote": "Loosen BEFORE cracking fork cap", "socket": "T45 / 5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 35, "varianceWarning": "Verify exact Touring vs Softail inverted fork pinch spec!" } },
+        { "id": "frk-up-r", "order": 4, "group": "Upper Triple Clamp", "label": "Upper Tree Right Pinch", "x": 0.58, "y": -0.44, "shankRatio": 1.1, "shankNote": "Loosen BEFORE cracking fork cap", "socket": "T45 / 5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 35 } },
+        { "id": "frk-lo-l", "order": 5, "group": "Lower Triple Clamp", "label": "Lower Tree Left Pinch (×2)", "x": -0.58, "y": 0.1, "shankRatio": 1.2, "shankNote": "Tighten evenly in 2 passes", "socket": "T45 / 5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 35 } },
+        { "id": "frk-lo-r", "order": 6, "group": "Lower Triple Clamp", "label": "Lower Tree Right Pinch (×2)", "x": 0.58, "y": 0.1, "shankRatio": 1.2, "shankNote": "Tighten evenly in 2 passes", "socket": "T45 / 5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 35 } },
+        { "id": "frk-axle", "order": 7, "group": "Front Axle", "label": "Front Axle Nut", "x": 0.0, "y": 0.62, "shankRatio": 1.4, "shankNote": "Torque BEFORE bouncing forks", "socket": "15/16\" / 24 mm", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 70, "max": 75, "varianceWarning": "Verify Softail vs Touring spec" } },
+        { "id": "frk-pinch", "order": 8, "group": "Slider Alignment (LAST)", "label": "Lower Axle Pinch Bolt", "x": 0.44, "y": 0.62, "shankRatio": 1.0, "shankNote": "BOUNCE FORKS TWICE FIRST!", "socket": "1/4\" Allen / 12 mm", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 132, "max": 180 }, "warning": "Bounce front forks twice (no front brake) BEFORE torquing pinch bolt!" }
+      ]
+    }
+  },
+  {
+    "id": "steering-head-fall-away",
+    "number": 20,
+    "title": "Steering Head Bearings & Fall-Away",
+    "shortTitle": "Steering Fall-Away",
+    "category": "Controls & Chassis",
+    "difficulty": "Intermediate",
+    "estTime": "1–2 hrs",
+    "summary": "Check brinelled neck races and adjust steering head bearing preload (fall-away swing) on 2-wheel M8 motorcycles with level frame rails and upper stem pinch torque.",
+    "banner": {
+      "severity": "info",
+      "title": "2-Wheel Only — Trikes Use a Steering Damper",
+      "body": "Steering head fall-away adjustment applies ONLY to 2-wheel Softail, Touring, and CVO models. Trikes have a steering damper and follow a separate Trike manual procedure.",
+      "dynamicRule": "trike-fallaway-check"
+    },
+    "tools": [
+      "Motorcycle center lift + bubble level (frame rails MUST be dead-level!)",
+      "Steering stem adjuster wrench / spanner (and 1-1/2\" or stem cap socket)",
+      "T45 / 5/16\" Allen & Foot-pound torque wrench",
+      "Tape & pointer wire (marking swing distance on fender tip)"
+    ],
+    "parts": [
+      {
+        "name": "H-D Special Purpose Grease (if repacking/replacing neck bearings)",
+        "specOrPart": "Replace tapered roller bearings & races as a matched set if notched!"
+      }
+    ],
+    "tips": [
+      "2-WHEEL MOTORCYCLES ONLY: Trikes use a hydraulic steering damper — do NOT perform the fall-away test on a Trike.",
+      "Frame rails MUST be perfectly level side-to-side and front-to-rear on the lift with both wheels hanging completely free.",
+      "Disconnect the mechanical CLUTCH CABLE at the lever if cable drag pulls the bars to one side (leave hydraulic lines & wiring undisturbed unless dragging).",
+      "Slowly sweep the front wheel across dead-center: if you feel ANY subtle \"click\" or notch straight ahead, the races are brinelled and MUST be replaced (tightening won't cure a notched race!)."
+    ],
+    "steps": [
+      "Confirm bike is a 2-wheel model (NOT a Trike). Lift bike securely until both wheels are off the ground and verify frame rails are dead-level with a bubble level.",
+      "Disconnect mechanical clutch cable at the lever if it creates steering pull (leave hydraulic lines attached).",
+      "Slowly sweep the handlebars from lock to lock, paying close attention dead-center: check for any brinelled \"notch\" or gritty binding (replace bearings & races if felt).",
+      "Tape a reference strip on the front fender tip / floor pointer. Balance the front wheel dead straight ahead, then lightly tap one grip until the front end begins to fall on its own.",
+      "Measure the swing-back / fall-away window per your exact chassis manual (typical M8 target: gentle, smooth fall to full lock from ~1–2\" off center without bouncing sharply off the stop).",
+      "If adjustment is needed, loosen the upper steering stem pinch screw (and fork stem nut if equipped).",
+      "Turn the star adjuster nut in tiny increments (clockwise to tighten/slow fall-away; counter-clockwise to loosen).",
+      "Torque the upper steering stem pinch screw to 22–26 ft-lbs (confirm stem nut torque in manual, typically 70–80 ft-lbs where equipped) — final clamping slightly tightens preload, so ALWAYS re-test fall-away AFTER torquing!",
+      "Reconnect clutch cable, verify freeplay, and road-test for smooth tracking and zero front-end clunk over bumps."
+    ],
+    "plate": {
+      "shape": "steering-neck",
+      "title": "Steering Neck Stem & Upper Triple Clamp",
+      "subtitle": "2-Wheel Only — Level Frame Rails — Upper Stem Pinch: 22–26 ft-lbs",
+      "aspect": 1.2,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.84, -0.5], [0.0, -0.78], [0.84, -0.5], [0.84, 0.36],
+        [0.36, 0.72], [-0.36, 0.72], [-0.84, 0.36]
+      ],
+      "features": [
+        { "type": "ring", "x": 0.0, "y": -0.06, "r": 0.28, "rInner": 0.14, "label": "STEERING STEM", "accent": "bore" },
+        { "type": "circle", "x": -0.58, "y": 0.04, "r": 0.18, "label": "L FORK", "accent": "dark" },
+        { "type": "circle", "x": 0.58, "y": 0.04, "r": 0.18, "label": "R FORK", "accent": "dark" }
+      ],
+      "bolts": [
+        { "id": "str-pinch", "order": 1, "group": "Upper Steering Stem", "label": "Upper Stem Pinch Screw", "x": 0.0, "y": 0.44, "shankRatio": 1.15, "shankNote": "Clamps steering stem after adjustment", "socket": "5/16\" Allen / T45", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 22, "max": 26, "varianceWarning": "Re-check fall-away AFTER torquing pinch screw!" }, "warning": "Torque shifts preload slightly — always re-test fall-away after tightening!" },
+        { "id": "str-star", "order": 2, "group": "Bearing Preload", "label": "Star Adjuster Nut", "x": 0.0, "y": -0.06, "shankRatio": 0.7, "shankNote": "Tiny increments only!", "socket": "Spanner / Drift", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "stages": [{ "action": "Set to manual fall-away spec (no brinelled notch!)" }] } },
+        { "id": "str-fork-l", "order": 3, "group": "Upper Fork Pinch", "label": "Left Upper Fork Pinch", "x": -0.66, "y": -0.26, "shankRatio": 1.1, "shankNote": "Only if loosened for stem access", "socket": "T45 / 5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 35 } },
+        { "id": "str-fork-r", "order": 4, "group": "Upper Fork Pinch", "label": "Right Upper Fork Pinch", "x": 0.66, "y": -0.26, "shankRatio": 1.1, "shankNote": "Only if loosened for stem access", "socket": "T45 / 5/16\" Allen", "threadlocker": "None", "torque": { "baseUnit": "ft-lbs", "min": 30, "max": 35 } }
+      ]
+    }
+  },
+  {
+    "id": "rear-shocks-preload",
+    "number": 21,
+    "title": "Rear Shocks & Rider Sag Preload",
+    "shortTitle": "Rear Shocks & Sag",
+    "category": "Controls & Chassis",
+    "difficulty": "Beginner",
+    "estTime": "45–90 min",
+    "summary": "Upgrade rear shocks (Touring dual vs Softail mono-shock), respect aftermarket Legend 50 ft-lb aluminum spacer torque limits, and dial in 25–30% rider sag.",
+    "banner": {
+      "severity": "warning",
+      "title": "Chassis-Specific Rear Shock Spec & Legend 50 ft-lb Cap!",
+      "body": "Touring dual shocks use 63–70 ft-lbs OEM — BUT Legend Revo/Revo-A shocks with aluminum spherical spacers have a strict 50 ft-lb MAX cap! Softail mono-shocks use 80–90 ft-lbs upper / 70–75 ft-lbs lower / 12–15 ft-lbs clamp.",
+      "dynamicRule": "rear-shock-family"
+    },
+    "tools": [
+      "Motorcycle lift (to unload rear wheel cleanly)",
+      "3/4\" / 19 mm & T50 Torx / 3/8\" Allen sockets (shock bolts)",
+      "1/2\" torque wrench (10–100 ft-lbs)",
+      "Tape measure & helper (measuring 25–30% rider sag)",
+      "Blue Loctite 243"
+    ],
+    "parts": [
+      {
+        "name": "Replacement Rear Shock(s) & Model-Specific Spacers",
+        "specOrPart": "Dual shocks (Touring) or Mono-shock (Softail)"
+      }
+    ],
+    "tips": [
+      "AFTERMARKET WARNING (Touring): OEM Touring shock bolts torque to 63–70 ft-lbs, but Legend Revo/Revo-A aluminum spacer mounts MUST be capped at 50 ft-lbs max (over-torquing crushes the aluminum spacer!). Always read your shock box sheet.",
+      "Softail Mono-Shock torque specs: Upper mount 80–90 ft-lbs, Lower swingarm mount 70–75 ft-lbs, Lower preload clamp/bracket 12–15 ft-lbs.",
+      "Target 25–30% rider sag: measure axle-to-fender distance fully unloaded on lift (L1), then seated in normal riding gear with feet on pegs (L2). (L1 − L2) should equal ~25–30% of total shock travel!",
+      "Swap Touring dual shocks ONE SIDE AT A TIME if not using a full frame lift so the swingarm stays supported."
+    ],
+    "steps": [
+      "Place bike securely on a lift and raise just enough to unload the rear suspension without lifting the tire high off the floor.",
+      "Remove saddlebags (Touring) or seat & side covers (Softail) for clean access to upper/lower shock mounts.",
+      "Unbolt old shock(s) — note spacer thickness & orientation carefully so the shock body clears the belt guard and saddlebag mounts.",
+      "Apply Blue 243 to clean mounting bolt threads and install new shock(s) with proper spacers/washers.",
+      "TOURINGS (Dual): Torque OEM shock bolts to 63–70 ft-lbs — OR cap at 50 ft-lbs MAX for Legend shocks with aluminum spacers (check aftermarket manual!).",
+      "SOFTAILS (Mono-Shock): Torque Upper mount 80–90 ft-lbs, Lower mount 70–75 ft-lbs, and Lower remote preload clamp 12–15 ft-lbs.",
+      "Measure rider sag with a helper: measure straight vertical distance from rear axle center to a tape mark on the fender unloaded (L1), then seated in riding gear (L2).",
+      "Adjust preload knob or spring collar until sag (L1 − L2) sits right at 25–30% of total rear wheel travel (~3/4\"–1\" on 12\"–13\" Touring shocks). Verify belt guard clearance!"
+    ],
+    "plate": {
+      "shape": "shock-mount",
+      "title": "Rear Shock Mounts (Touring Dual & Softail Mono)",
+      "subtitle": "Touring: 63–70 OEM (50 MAX Legend!) | Softail: 80–90 / 70–75 / 12–15",
+      "aspect": 1.35,
+      "plateDepth": 0.2,
+      "outline": [
+        [-0.86, -0.64], [0.86, -0.64], [0.86, 0.64], [-0.86, 0.64]
+      ],
+      "features": [
+        { "type": "rect", "x": -0.44, "y": 0.0, "w": 0.54, "h": 0.94, "label": "TOURING DUAL", "accent": "bore" },
+        { "type": "rect", "x": 0.42, "y": 0.0, "w": 0.58, "h": 0.94, "label": "SOFTAIL MONO", "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "shk-t-up", "order": 1, "group": "Touring Dual Shocks", "label": "Touring Upper Shock Bolts (×2)", "x": -0.44, "y": -0.34, "shankRatio": 1.3, "shankNote": "1/2-13 shock bolt + spacer", "socket": "3/4\" / T50", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "OEM Touring", "min": 63, "max": 70 }, { "label": "Legend Al Spacer MAX", "min": 45, "max": 50 }], "varianceWarning": "CRITICAL: Cap at 50 ft-lbs MAX on Legend aluminum spacers!" }, "warning": "Do NOT crush aftermarket Legend aluminum spacers with 70 ft-lbs!" },
+        { "id": "shk-t-lo", "order": 2, "group": "Touring Dual Shocks", "label": "Touring Lower Shock Bolts (×2)", "x": -0.44, "y": 0.34, "shankRatio": 1.3, "shankNote": "1/2-13 lower swingarm bolt", "socket": "3/4\" / T50", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "stages": [{ "label": "OEM Touring", "min": 63, "max": 70 }, { "label": "Legend Al Spacer MAX", "min": 45, "max": 50 }] } },
+        { "id": "shk-s-up", "order": 3, "group": "Softail Mono-Shock", "label": "Softail Upper Mono Bolt", "x": 0.42, "y": -0.34, "shankRatio": 1.5, "shankNote": "Under-seat main mono bolt", "socket": "3/4\" / 19 mm", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 80, "max": 90 } },
+        { "id": "shk-s-lo", "order": 4, "group": "Softail Mono-Shock", "label": "Softail Lower Mono Bolt", "x": 0.42, "y": 0.14, "shankRatio": 1.4, "shankNote": "Swingarm lower clevis bolt", "socket": "3/4\" / 19 mm", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 70, "max": 75 } },
+        { "id": "shk-s-cl", "order": 5, "group": "Softail Mono-Shock", "label": "Softail Lower Clamp / Knob", "x": 0.42, "y": 0.44, "shankRatio": 0.85, "shankNote": "Preload bracket / clamp", "socket": "5/16\" Allen / 12 mm", "threadlocker": "Blue 243", "torque": { "baseUnit": "ft-lbs", "min": 12, "max": 15 } }
+      ]
+    }
+  },
+  {
+    "id": "lighting-accessory-wiring",
+    "number": 22,
+    "title": "Lighting & Accessory Wiring",
+    "shortTitle": "Lighting & Wiring",
+    "category": "Controls & Chassis",
+    "difficulty": "Beginner",
+    "estTime": "45–90 min",
+    "summary": "Clean P&A switched accessory wiring, CAN-bus LED hyper-flash hazard auto-learn, marine heat-shrink crimps, switch housing torque, and 25 ft headlight aiming.",
+    "tools": [
+      "Ratcheting crimper & heat gun (adhesive-lined marine heat-shrink butt connectors)",
+      "T25 / T27 Torx bits & #2 Phillips (headlight bezel & switch housings)",
+      "Inch-pound torque wrench (35–45 in-lbs switch housings)",
+      "25 ft tape measure & masking tape (headlight aiming wall test)",
+      "Test light / digital multimeter (verify switched 12V on P&A plug)"
+    ],
+    "parts": [
+      {
+        "name": "P&A Switched Power Harness Adapter (H-D 69201599A / model-matched)",
+        "specOrPart": "Plugs straight into factory switched P&A connector — zero wire splicing!"
+      },
+      {
+        "name": "Adhesive-Lined Heat-Shrink Crimp Connectors & Abrasion Loom",
+        "specOrPart": "Vibration-proof & waterproof (avoid Scotch-Locks!)"
+      }
+    ],
+    "tips": [
+      "ALWAYS tap switched accessories (heated grips, GPS, accent lights, amps) from the dedicated factory P&A switched connector under the seat/side cover — NEVER splice into CAN-bus data lines!",
+      "CAN-bus LED Hyper-Flash Fix: After swapping incandescent turn signals to LEDs, turn Ignition ON (engine off) and run the 4-way HAZARD flashers for 2–3 minutes — the BCM automatically learns the new LED resistance without needing load equalizers!",
+      "Use adhesive-lined heat-shrink crimps (not bare solder joints that fatigue-crack under V-twin vibration) and route harnesses away from steering-neck pinch points.",
+      "Aim headlights at 25 feet on level ground with the rider seated on the bike so oncoming drivers aren't blinded."
+    ],
+    "steps": [
+      "Pull main fuse or disconnect negative battery terminal before working on lighting or accessory harnesses.",
+      "Locate the dedicated factory P&A switched connector under the seat or left side cover (verify switched 12V + ground with a multimeter).",
+      "Crimp accessory leads cleanly using marine-grade adhesive heat-shrink connectors, shrink tight until sealant beads out, and wrap with braided abrasion loom.",
+      "Route wires along existing frame spines with zip-ties, checking full left and right steering lock so nothing pulls or pinches.",
+      "If servicing hand controls or auxiliary switch pods, torque T25 switch housing screws to 35–45 in-lbs with zero pinched wires.",
+      "Reconnect battery/main fuse. If you installed LED turn signals and the dash indicator blinks rapidly (hyper-flash), turn Ignition ON and let 4-WAY HAZARDS flash for 2–3 minutes until the BCM auto-learns!",
+      "Clear any historic B214x/B215x bulb-out BCM codes via DIAG -> BCM -> CLR.",
+      "Headlight Aim at 25 ft: Park bike upright on level floor with front axle 25 ft from a flat wall, rider seated in normal gear. Measure headlight center height and mark a horizontal tape line on the wall.",
+      "Adjust vertical & horizontal headlight aim screws so the top edge of the low-beam bright cutoff sits right on or slightly below the 25 ft centerline mark."
+    ],
+    "plate": {
+      "shape": "switch-housing",
+      "title": "P&A Power Block, Headlight Aim & Switch Housing",
+      "subtitle": "Dedicated P&A Plug — 2–3 Min Hazard LED Learn — 25 ft Headlight Aim",
+      "aspect": 1.35,
+      "plateDepth": 0.18,
+      "outline": [
+        [-0.86, -0.62], [0.86, -0.62], [0.86, 0.62], [-0.86, 0.62]
+      ],
+      "features": [
+        { "type": "ring", "x": -0.44, "y": 0.0, "r": 0.36, "rInner": 0.24, "label": "HEADLIGHT 25 FT", "accent": "bore" },
+        { "type": "rect", "x": 0.42, "y": -0.26, "w": 0.56, "h": 0.28, "label": "P&A PLUG", "accent": "warning" },
+        { "type": "rect", "x": 0.42, "y": 0.28, "w": 0.56, "h": 0.28, "label": "T25 SWITCH POD", "accent": "machined" }
+      ],
+      "bolts": [
+        { "id": "lgt-bezel", "order": 1, "group": "Headlight Trim", "label": "Headlight Trim Ring Screw", "x": -0.44, "y": 0.44, "shankRatio": 0.7, "shankNote": "Bottom trim clamp screw", "socket": "#2 Phillips / T25", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 18, "max": 24 } },
+        { "id": "lgt-aim-v", "order": 2, "group": "Headlight Aim (25 ft)", "label": "Vertical Aim Adjuster", "x": -0.44, "y": -0.44, "shankRatio": 0.85, "shankNote": "Set low-beam cutoff at 25 ft", "socket": "1/4\" / T25 / Knob", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Aim top of low-beam at/below center @ 25 ft" }] } },
+        { "id": "lgt-pa", "order": 3, "group": "Switched Power", "label": "P&A Switched Connector", "x": 0.42, "y": -0.26, "shankRatio": 0.75, "shankNote": "Use P&A adapter — never tap CAN-bus!", "socket": "Plug-in", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "stages": [{ "action": "Verify switched 12V + fused circuit" }] } },
+        { "id": "lgt-sw-1", "order": 4, "group": "Switch Housing", "label": "Switch Housing Upper T25", "x": 0.26, "y": 0.28, "shankRatio": 0.7, "shankNote": "Zero pinched wires!", "socket": "T25 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 35, "max": 45 } },
+        { "id": "lgt-sw-2", "order": 5, "group": "Switch Housing", "label": "Switch Housing Lower T25", "x": 0.58, "y": 0.28, "shankRatio": 0.7, "shankNote": "Zero pinched wires!", "socket": "T25 Torx", "threadlocker": "None", "torque": { "baseUnit": "in-lbs", "min": 35, "max": 45 } }
+      ]
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "M1510",
+    "code": "H-D M1510",
+    "title": "Upgraded M8 High-Flow Oil Filter (All 2017+ M8)",
+    "date": "March 2020",
+    "severity": "info",
+    "appliesSummary": "All 2017–2026 Milwaukee-Eight models",
+    "details": "All 2017+ M8 motorcycles now use the updated longer high-flow oil filter P/N 62700296A (Black) or 62700297A (Chrome), superseding the early 63731-99A Twin Cam/early M8 filter."
+  },
+  {
+    "id": "M1681",
+    "code": "H-D M1681",
+    "title": "Early 2025 Softail Factory Engine Oil Overfill",
+    "date": "2025",
+    "severity": "warning",
+    "appliesSummary": "2025 Softails built before April 7, 2025",
+    "details": "Early-production 2025 Softail 117 models (built prior to April 7, 2025) may have been overfilled with engine oil at the factory. Check oil level hot on the jiffy stand and extract excess oil if above the Full Hot mark to prevent breather blow-by."
+  },
+  {
+    "id": "M1697",
+    "code": "H-D M1697",
+    "title": "2026 Softail Revised Oil Dipstick Checking Procedure",
+    "date": "2026",
+    "severity": "warning",
+    "appliesSummary": "2026 Softail models",
+    "details": "2026 Softail models introduced a revised engine oil dipstick checking procedure. Always verify the exact stance (jiffy stand vs upright), temperature window, and dipstick markings in your 2026 Owner's or Service Manual before topping off."
+  },
+  {
+    "id": "TOUR-1720-HYD",
+    "code": "2017–2020 Touring",
+    "title": "Hydraulic Clutch & Gray 6-Pin CAN-bus Diag Port",
+    "date": "2017–2020",
+    "severity": "info",
+    "appliesSummary": "2017–2020 Touring, CVO & Trike",
+    "details": "Uses a hydraulic clutch actuated by DOT 4 brake fluid (flush every 2 years; no mechanical cable adjustment) and the legacy gray 6-pin CAN-bus diagnostic connector under the left side cover. Rear axle torque on early M8 Touring is 95–105 ft-lbs (confirm in year manual)."
+  },
+  {
+    "id": "TOUR-21PLUS-CABLE",
+    "code": "2021+ Touring/CVO",
+    "title": "Mechanical Cable Clutch & Red Euro-5 6-Pin Diag Port",
+    "date": "2021–2026",
+    "severity": "info",
+    "appliesSummary": "2021–2026 Touring, CVO & Trike",
+    "details": "Switched to a 2-piece mechanical clutch cable (with red spring-loaded locking clip) and the red Euro-5 6-pin diagnostic port (requires Euro-5 adapter cable for older tuners/scanners). Updated Touring rear axle torque is 135–145 ft-lbs (confirm in year manual)."
+  }
+]
